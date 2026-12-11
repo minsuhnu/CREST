@@ -1,12 +1,14 @@
-# CREST for Reliable Retrieval from Incomplete Memories
+# CREST
+
+**Coverage-Regularized Evidence Selection for Tabular Learning**
 
 [Yongchen Wang](https://github.com/minsuhnu) · [Xicheng Zeng](https://github.com/Helio-Gleamfield)
 
-[Read the paper](paper/CREST.pdf) · [LaTeX source](latex/main.tex) · [Reproduce the experiments](REPRODUCE.md) · [Cite this work](CITATION.cff)
+[Paper](paper/CREST.pdf) · [Reproduction guide](REPRODUCE.md) · [Frozen results](results/summary_for_paper.json) · [Citation](CITATION.cff)
 
-When a query and a memory row share only a few observed features, a small partial distance can be a coincidence. As more sparse rows enter the memory, such matches can displace better-supported neighbors. **CREST** tracks the support behind each partial distance and uses it when ranking candidates.
+When a query and a memory row share only a few observed features, a small distance can be a coincidence. CREST adjusts each partial distance for the number of shared coordinates. The adjustment matters as increasingly sparse records compete to become nearest neighbors.
 
-![CREST method overview. Panels A and B show how a candidate with five shared coordinates outranks a candidate with one shared coordinate after the coverage correction. Panel C shows aggregate test accuracy on six UCI datasets.](figures/crest_overview.png)
+[![The worked example shows CREST selecting a candidate that shares five coordinates over one that shares a single coordinate. The expansion curves compare test accuracy on Letter, Pendigits, and Sensorless.](figures/crest_overview.png)](figures/crest_overview.png)
 
 ## How CREST works
 
@@ -20,7 +22,26 @@ The correction decreases as overlap grows and vanishes at full overlap. The elig
 
 Proposition 1 in the [manuscript](paper/CREST.pdf) bounds the selected candidate’s complete-coordinate discrepancy under coordinate-homogeneous missing-completely-at-random (MCAR) masks and a conservative coefficient. The experiments select the coefficient, neighbor count, voting rule, and mixture weight on validation data.
 
-## Evidence
+## Results
+
+### What happens when the memory grows?
+
+The experiment starts with 512 rows at 10% missingness and adds nested batches at 80% missingness. Parameters are selected once at 1,024 rows. The curves in the overview show the mean and one standard deviation across three masks.
+
+| Dataset | Partial distance, first → last | CREST, first → last |
+| --- | ---: | ---: |
+| Letter | 43.49% → 19.09% | 50.40% → 51.18% |
+| Pendigits | 72.36% → 47.22% | 86.42% → 86.22% |
+| Sensorless | 43.71% → 41.42% | 48.27% → 70.62% |
+
+The final Sensorless CREST accuracy has a sample standard deviation of 11.12 percentage points. The full comparison includes FWPD and linear coverage penalties.
+
+<details>
+<summary>View all four memory-expansion curves</summary>
+
+![Test accuracy over nested memory sizes for Letter, Pendigits, and Sensorless. Each line is a three-mask mean with a one-standard-deviation band.](figures/expansion.png)
+
+</details>
 
 ### Heterogeneous missingness
 
@@ -35,13 +56,7 @@ Rows receive a missing-cell probability of 15% or 75% with equal probability. Re
 | FWPD + HGB | 77.89% |
 | CREST + HGB | **78.04%** |
 
-CREST improves on partial-distance retrieval by **12.46 percentage points** and on FWPD by **0.85 points**. CREST + HGB improves on HGB by **3.37 points** and on FWPD + HGB by **0.15 points**. The [frozen summary](results/summary_for_paper.json) includes per-dataset metrics, ablations, and the uniform and block missingness tests. HGB is stronger on Sensorless and under contiguous block missingness.
-
-### Memory expansion
-
-The study starts with 512 high-coverage rows and adds nested batches of sparse rows. Parameters are selected once at 1,024 rows. Partial-distance retrieval falls from 43.49% to 19.09% on Letter and from 72.36% to 47.22% on Pendigits. CREST changes from 50.40% to 51.18% and from 86.42% to 86.22%, respectively. On Sensorless, the final CREST accuracy is 70.62% with a sample standard deviation of 11.12 points across three masks. The figure shows the corresponding uncertainty bands and the FWPD and linear-penalty controls.
-
-![Three panels show test accuracy over nested memory sizes for Letter, Pendigits, and Sensorless. Each line is a three-mask mean with a one-standard-deviation band.](figures/expansion.png)
+CREST improves on partial-distance retrieval by **12.46 percentage points** and on FWPD by **0.85 points**. CREST + HGB improves on HGB by **3.37 points** and on FWPD + HGB by **0.15 points**. HGB outperforms standalone CREST on Sensorless and under contiguous block missingness. The [frozen summary](results/summary_for_paper.json) includes the per-dataset metrics and ablations.
 
 The evaluation uses numerical tables, controlled missingness, and exact memory scans. The manuscript discusses the limits of the selection guarantee and the scope of the empirical results.
 

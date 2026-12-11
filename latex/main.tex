@@ -209,16 +209,16 @@ provenance, and complete configurations accompany the paper. Runs use
 scikit-learn 1.8 and two computational threads per process.
 
 Figure~\ref{fig:overview} illustrates how the coverage correction can
-change the retrieval order and shows the primary benchmark averages.
+change the retrieval order and summarizes the memory-expansion results.
 
 \par\medskip
 \noindent\makebox[\linewidth][c]{%
   \includegraphics[width=0.92\linewidth]{../figures/crest_overview.pdf}}\par
 \crestcaption{fig:overview}{Coverage-aware evidence selection.
-(A) The query shares one coordinate with A and five with B.
-(B) The coverage correction ranks B first in this toy example.
-(C) Frozen test accuracy under heterogeneous missingness, averaged over
-five mask/scaler seeds per dataset and equally weighted across six datasets.}
+(A) The query shares one coordinate with X and five with Y.
+(B) The correction ranks Y first in this toy example.
+(C) Partial-distance and CREST test accuracy as sparse rows enter the memory.
+Figure~\ref{fig:expansion} gives the full baseline comparison.}
 
 \clearpage\section{Results}\label{results}
 

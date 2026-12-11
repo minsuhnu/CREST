@@ -55,7 +55,7 @@ The original runtime used Python 3.12.14. In the release check on Windows with P
 
 ## Rebuild figures and the manuscript
 
-From the published checkout, use the archived summaries to render both figures. The overview's worked example is synthetic, and its accuracy panel reads the frozen primary summary.
+From the published checkout, use the archived summaries to render both figures. The overview combines a synthetic ranking example with the partial-distance and CREST series from the frozen expansion summary.
 
 ```sh
 python code/make_overview_figure.py
@@ -65,7 +65,7 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The repository includes the resulting six-page manuscript at [paper/CREST.pdf](paper/CREST.pdf). The two figures use vector PDFs in LaTeX and PNG previews on the repository homepage.
+The repository includes the resulting six-page manuscript at [paper/CREST.pdf](paper/CREST.pdf). The overview generator produces a light vector PDF for the manuscript and a dark PNG for GitHub using the same example and experimental curves.
 
 ## Rebuild the source data
 
