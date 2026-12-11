@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="730" viewBox="0 0 880 730" role="img" aria-labelledby="title desc">
+<title id="title">CREST: A close match can be a coincidence</title>
+<desc id="desc">In an illustrative example, candidate X shares one of eight possible coordinates and candidate Y shares five. With a coverage correction, the top-ranked candidate changes from X to Y. In the Letter memory-expansion experiment, partial-distance accuracy goes from 43.49 to 19.09 percent; CREST goes from 50.40 to 51.18 percent.</desc>
+<defs><pattern id="missing" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#1B2D3E"/><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#526C84" stroke-width="1"/></pattern></defs>
+<g font-family="system-ui, -apple-system, Segoe UI, DejaVu Sans, sans-serif">
+<rect x="0.5" y="0.5" width="879" height="729" rx="17" fill="#101923" stroke="#344B60"/>
+<rect x="28" y="27" width="43" height="3" rx="1" fill="#75E4CB"/>
+<text x="28" y="54" font-size="14" font-weight="700" text-anchor="start" fill="#75E4CB" letter-spacing="1.45">CREST  /  INCOMPLETE TABULAR MEMORY</text>
+<text x="28" y="96" font-size="35" font-weight="750" text-anchor="start" fill="#F1F6FC">A close match can be a coincidence</text>
+<text x="29" y="124" font-size="18" font-weight="400" text-anchor="start" fill="#BAC9D9">CREST ranks neighbors by distance and shared evidence.</text>
+<rect x="20" y="149" width="840" height="263" rx="13" fill="#162332" stroke="#344B60"/>
+<text x="40" y="181" font-size="14" font-weight="700" text-anchor="start" fill="#75E4CB" letter-spacing="1.2">01  WORKED EXAMPLE</text>
+<text x="840" y="181" font-size="15" font-weight="400" text-anchor="end" fill="#BAC9D9">8 total features  ·  illustrative λ = 0.10</text>
+<line x1="40.00" y1="194.00" x2="840.00" y2="194.00" stroke="#344B60" stroke-width="1"/>
+<text x="40" y="221" font-size="16" font-weight="650" text-anchor="start" fill="#F1F6FC">Feature availability</text>
+<text x="403" y="221" font-size="15" font-weight="600" text-anchor="end" fill="#BAC9D9">Overlap</text>
+<line x1="425.00" y1="206.00" x2="425.00" y2="358.00" stroke="#344B60" stroke-width="1"/>
+<text x="40" y="252" font-size="17" font-weight="700" text-anchor="start" fill="#F1F6FC">Query</text>
+<rect x="109" y="234" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="139" y="234" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="169" y="234" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="199" y="234" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="229" y="234" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="259" y="234" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="289" y="234" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="319" y="234" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<text x="40" y="288" font-size="17" font-weight="700" text-anchor="start" fill="#FFAD82">X</text>
+<rect x="109" y="270" width="24" height="24" rx="4" fill="#419984"/>
+<rect x="139" y="270" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="169" y="270" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="199" y="270" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="229" y="270" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="259" y="270" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="289" y="270" width="24" height="24" rx="4" fill="#63809A"/>
+<rect x="319" y="270" width="24" height="24" rx="4" fill="#63809A"/>
+<text x="403" y="288" font-size="17" font-weight="700" text-anchor="end" fill="#FFAD82">1/8</text>
+<text x="40" y="324" font-size="17" font-weight="700" text-anchor="start" fill="#75E4CB">Y</text>
+<rect x="109" y="306" width="24" height="24" rx="4" fill="#419984"/>
+<rect x="139" y="306" width="24" height="24" rx="4" fill="#419984"/>
+<rect x="169" y="306" width="24" height="24" rx="4" fill="#419984"/>
+<rect x="199" y="306" width="24" height="24" rx="4" fill="#419984"/>
+<rect x="229" y="306" width="24" height="24" rx="4" fill="#419984"/>
+<rect x="259" y="306" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="289" y="306" width="24" height="24" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<rect x="319" y="306" width="24" height="24" rx="4" fill="#63809A"/>
+<text x="403" y="324" font-size="17" font-weight="700" text-anchor="end" fill="#75E4CB">5/8</text>
+<rect x="40" y="343" width="15" height="15" rx="4" fill="#419984"/>
+<text x="62" y="356" font-size="14" font-weight="400" text-anchor="start" fill="#BAC9D9">Shared</text>
+<rect x="124" y="343" width="15" height="15" rx="4" fill="#63809A"/>
+<text x="146" y="356" font-size="14" font-weight="400" text-anchor="start" fill="#BAC9D9">Other observed</text>
+<rect x="271" y="343" width="15" height="15" rx="4" fill="url(#missing)" stroke="#344B60"/>
+<text x="293" y="356" font-size="14" font-weight="400" text-anchor="start" fill="#BAC9D9">Missing</text>
+<text x="446" y="221" font-size="16" font-weight="650" text-anchor="start" fill="#F1F6FC">Partial distance</text>
+<text x="644" y="221" font-size="16" font-weight="650" text-anchor="start" fill="#F1F6FC">CREST score</text>
+<text x="840" y="243" font-size="14" font-weight="400" text-anchor="end" fill="#BAC9D9">Lower ranks first</text>
+<text x="446" y="288" font-size="16" font-weight="700" text-anchor="start" fill="#FFAD82">X</text>
+<rect x="473" y="269" width="76" height="26" rx="5" fill="#1B2D3E"/>
+<text x="485" y="288" font-size="19" font-weight="700" text-anchor="start" fill="#FFAD82">0.005</text>
+<text x="590" y="288" font-size="20" font-weight="400" text-anchor="start" fill="#BAC9D9">→</text>
+<text x="654" y="288" font-size="19" font-weight="500" text-anchor="start" fill="#FFAD82">0.099</text>
+<text x="557" y="288" font-size="14" font-weight="650" text-anchor="start" fill="#FFAD82">1st</text>
+<text x="446" y="324" font-size="16" font-weight="700" text-anchor="start" fill="#75E4CB">Y</text>
+<rect x="642" y="305" width="76" height="26" rx="5" fill="#193C3A"/>
+<text x="485" y="324" font-size="19" font-weight="500" text-anchor="start" fill="#75E4CB">0.024</text>
+<text x="590" y="324" font-size="20" font-weight="400" text-anchor="start" fill="#BAC9D9">→</text>
+<text x="654" y="324" font-size="19" font-weight="700" text-anchor="start" fill="#75E4CB">0.051</text>
+<text x="722" y="324" font-size="14" font-weight="650" text-anchor="start" fill="#75E4CB">1st</text>
+<text x="446" y="356" font-size="16" font-weight="650" text-anchor="start" fill="#75E4CB">Less overlap → larger correction</text>
+<line x1="40.00" y1="369.00" x2="840.00" y2="369.00" stroke="#344B60" stroke-width="1"/>
+<text x="40" y="394" font-size="16" font-weight="650" text-anchor="start" fill="#F1F6FC">CREST score = partial distance + coverage correction</text>
+<text x="840" y="394" font-size="15" font-weight="400" text-anchor="end" fill="#BAC9D9">Correction is zero at full overlap.</text>
+<rect x="20" y="425" width="840" height="285" rx="13" fill="#162332" stroke="#344B60"/>
+<text x="40" y="456" font-size="14" font-weight="700" text-anchor="start" fill="#75E4CB" letter-spacing="1.2">02  MEASURED RESULT  /  LETTER</text>
+<text x="40" y="482" font-size="18" font-weight="650" text-anchor="start" fill="#F1F6FC">When sparse rows enter the memory</text>
+<text x="840" y="482" font-size="15" font-weight="400" text-anchor="end" fill="#BAC9D9">Mean ± 1 SD · three masks</text>
+<text x="40" y="509" font-size="14" font-weight="600" text-anchor="start" fill="#BAC9D9">Test accuracy (%)</text>
+<line x1="93.00" y1="643.00" x2="624.00" y2="643.00" stroke="#344B60" stroke-width="1"/>
+<text x="81" y="648.0" font-size="14" font-weight="400" text-anchor="end" fill="#BAC9D9">0</text>
+<line x1="93.00" y1="601.67" x2="624.00" y2="601.67" stroke="#344B60" stroke-width="1"/>
+<text x="81" y="606.67" font-size="14" font-weight="400" text-anchor="end" fill="#BAC9D9">20</text>
+<line x1="93.00" y1="560.33" x2="624.00" y2="560.33" stroke="#344B60" stroke-width="1"/>
+<text x="81" y="565.33" font-size="14" font-weight="400" text-anchor="end" fill="#BAC9D9">40</text>
+<line x1="93.00" y1="519.00" x2="624.00" y2="519.00" stroke="#344B60" stroke-width="1"/>
+<text x="81" y="524.0" font-size="14" font-weight="400" text-anchor="end" fill="#BAC9D9">60</text>
+<line x1="222.91" y1="519.00" x2="222.91" y2="643.00" stroke="#BAC9D9" stroke-width="1" stroke-dasharray="2 4"/>
+<polygon points="93.00,537.39 168.99,537.30 222.91,537.27 298.90,537.14 394.64,536.83 504.80,536.31 624.00,535.35 624.00,539.11 504.80,539.35 394.64,539.75 298.90,540.17 222.91,540.50 168.99,539.83 93.00,540.29" fill="#75E4CB" opacity="0.18"/>
+<polyline points="93.00,538.84 168.99,538.56 222.91,538.89 298.90,538.66 394.64,538.29 504.80,537.83 624.00,537.23" fill="none" stroke="#75E4CB" stroke-width="2.5"/>
+<circle cx="93.00" cy="538.84" r="3.4" fill="#75E4CB"/>
+<circle cx="168.99" cy="538.56" r="3.4" fill="#75E4CB"/>
+<circle cx="222.91" cy="538.89" r="3.4" fill="#75E4CB"/>
+<circle cx="298.90" cy="538.66" r="3.4" fill="#75E4CB"/>
+<circle cx="394.64" cy="538.29" r="3.4" fill="#75E4CB"/>
+<circle cx="504.80" cy="537.83" r="3.4" fill="#75E4CB"/>
+<circle cx="624.00" cy="537.23" r="3.4" fill="#75E4CB"/>
+<line x1="629.00" y1="537.23" x2="642.00" y2="537.23" stroke="#75E4CB" stroke-width="1.25"/>
+<text x="647" y="542.23" font-size="15" font-weight="700" text-anchor="start" fill="#75E4CB">51.18%  CREST</text>
+<polygon points="93.00,550.49 168.99,604.76 222.91,602.47 298.90,599.08 394.64,596.47 504.80,599.71 624.00,600.44 624.00,606.66 504.80,605.36 394.64,604.20 298.90,604.34 222.91,607.02 168.99,608.68 93.00,555.75" fill="#FFAD82" opacity="0.18"/>
+<polyline points="93.00,553.12 168.99,606.72 222.91,604.74 298.90,601.71 394.64,600.33 504.80,602.54 624.00,603.55" fill="none" stroke="#FFAD82" stroke-width="2.5" stroke-dasharray="8 5"/>
+<rect x="90.0" y="550.12" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<rect x="165.99" y="603.72" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<rect x="219.91" y="601.74" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<rect x="295.9" y="598.71" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<rect x="391.64" y="597.33" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<rect x="501.8" y="599.54" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<rect x="621.0" y="600.55" width="6" height="6" rx="0.6" fill="#FFAD82"/>
+<line x1="629.00" y1="603.55" x2="642.00" y2="603.55" stroke="#FFAD82" stroke-width="1.25"/>
+<text x="647" y="608.55" font-size="15" font-weight="700" text-anchor="start" fill="#FFAD82">19.09%  Partial distance</text>
+<text x="93.0" y="663" font-size="14" font-weight="400" text-anchor="middle" fill="#BAC9D9">512</text>
+<text x="222.91" y="663" font-size="14" font-weight="400" text-anchor="middle" fill="#BAC9D9">1,024</text>
+<text x="394.64" y="663" font-size="14" font-weight="400" text-anchor="middle" fill="#BAC9D9">2,560</text>
+<text x="624.0" y="663" font-size="14" font-weight="400" text-anchor="middle" fill="#BAC9D9">8,704</text>
+<text x="40" y="690" font-size="14" font-weight="400" text-anchor="start" fill="#BAC9D9">Memory rows (log scale) · 512 at 10% missing; added rows at 80% missing.</text>
+<text x="840" y="690" font-size="14" font-weight="400" text-anchor="end" fill="#BAC9D9">Tuned once at 1,024 (dotted).</text>
+</g></svg>

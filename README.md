@@ -8,7 +8,10 @@
 
 When a query and a memory row share only a few observed features, a small distance can be a coincidence. CREST adjusts each partial distance for the number of shared coordinates. The adjustment matters as increasingly sparse records compete to become nearest neighbors.
 
-[![The worked example shows CREST selecting a candidate that shares five coordinates over one that shares a single coordinate. The expansion curves compare test accuracy on Letter, Pendigits, and Sensorless.](figures/crest_overview.png)](figures/crest_overview.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/crest-readme-dark.svg">
+  <img alt="CREST ranks the illustrative 5-of-8 overlap candidate ahead of the 1-of-8 candidate after correcting partial distance. At the final Letter memory size, CREST reaches 51.18% accuracy versus 19.09% for partial distance." src="figures/crest-readme.svg">
+</picture>
 
 ## How CREST works
 
@@ -26,7 +29,7 @@ Proposition 1 in the [manuscript](paper/CREST.pdf) bounds the selected candidate
 
 ### What happens when the memory grows?
 
-The experiment starts with 512 rows at 10% missingness and adds nested batches at 80% missingness. Parameters are selected once at 1,024 rows. The curves in the overview show the mean and one standard deviation across three masks.
+The experiment starts with 512 rows at 10% missingness and adds nested batches at 80% missingness. Parameters are selected once at 1,024 rows. The README figure shows the Letter sweep; lines and bands represent the mean and one sample standard deviation across three masks. The full plot below includes Pendigits, Sensorless, and the other retrieval baselines.
 
 | Dataset | Partial distance, first → last | CREST, first → last |
 | --- | ---: | ---: |
@@ -69,6 +72,6 @@ The evaluation uses numerical tables, controlled missingness, and exact memory s
 | Data provenance, train/test partitions, and dataset attribution | [Data documentation](data/DATA_README.md) |
 | Exact predictions, masks, validation selections, and neighbor indices | [Frozen study artifacts](results/frozen/) · [Expansion summary](results/expansion_summary.json) |
 | Independent metric-recount scripts and reports | [Verification scripts](review/) |
-| Figure and manuscript sources | [Overview generator](code/make_overview_figure.py) · [Expansion generator](code/make_expansion_figure.py) · [LaTeX source](latex/main.tex) |
+| Figure and manuscript sources | [README SVG generator](code/make_readme_hero.py) · [Manuscript overview generator](code/make_overview_figure.py) · [Expansion generator](code/make_expansion_figure.py) · [LaTeX source](latex/main.tex) |
 
 The manuscript includes the original AI assistance disclosure. The six prepared datasets retain their UCI attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [data documentation](data/DATA_README.md) for sources and preparation details.
