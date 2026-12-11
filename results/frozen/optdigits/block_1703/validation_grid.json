@@ -1,0 +1,2090 @@
+{
+  "partial": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.19
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.19833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.21333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.24333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.30666666666666664
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.245
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.3516666666666667
+    }
+  ],
+  "crest": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.19
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.19833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.21333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.24333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.30666666666666664
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.245
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.3516666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.41
+    },
+    {
+      "parameter": 0.01,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.3983333333333333
+    },
+    {
+      "parameter": 0.01,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.44
+    },
+    {
+      "parameter": 0.01,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.4083333333333333
+    },
+    {
+      "parameter": 0.01,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.44333333333333336
+    },
+    {
+      "parameter": 0.01,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.43
+    },
+    {
+      "parameter": 0.01,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.455
+    },
+    {
+      "parameter": 0.01,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.4483333333333333
+    },
+    {
+      "parameter": 0.01,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.5083333333333333
+    },
+    {
+      "parameter": 0.01,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.5
+    },
+    {
+      "parameter": 0.03,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.5616666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.5683333333333334
+    },
+    {
+      "parameter": 0.03,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.61
+    },
+    {
+      "parameter": 0.03,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.6116666666666667
+    },
+    {
+      "parameter": 0.03,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.655
+    },
+    {
+      "parameter": 0.03,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.6433333333333333
+    },
+    {
+      "parameter": 0.03,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.6333333333333333
+    },
+    {
+      "parameter": 0.03,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.625
+    },
+    {
+      "parameter": 0.03,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.6533333333333333
+    },
+    {
+      "parameter": 0.03,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.6483333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.745
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.7266666666666667
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.7766666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.775
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.7816666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7733333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.7933333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.785
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7716666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.77
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.8083333333333333
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.81
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.835
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.8233333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.8383333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.8116666666666666
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.8066666666666666
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.81
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.8016666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.8166666666666667
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.8233333333333334
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.825
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.83
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.815
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.8166666666666667
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.8183333333333334
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.8166666666666667
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.785
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.78
+    }
+  ],
+  "linear": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.19
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.19833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.21333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.24333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.30666666666666664
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.245
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.3516666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.3383333333333333
+    },
+    {
+      "parameter": 0.01,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.29833333333333334
+    },
+    {
+      "parameter": 0.01,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "parameter": 0.01,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.32666666666666666
+    },
+    {
+      "parameter": 0.01,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.33166666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.31833333333333336
+    },
+    {
+      "parameter": 0.01,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.36333333333333334
+    },
+    {
+      "parameter": 0.01,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.3516666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.39666666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.38666666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.5766666666666667
+    },
+    {
+      "parameter": 0.03,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.5616666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.575
+    },
+    {
+      "parameter": 0.03,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.5516666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.5466666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.5216666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.5466666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.5383333333333333
+    },
+    {
+      "parameter": 0.03,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.55
+    },
+    {
+      "parameter": 0.03,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.5483333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.8083333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.8066666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.8166666666666667
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.8083333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.8
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7933333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.7883333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7816666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7783333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7716666666666666
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.82
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.8183333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.8233333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.83
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.815
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.8133333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.815
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.815
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7933333333333333
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7883333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.77
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.7716666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.7816666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.7816666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7733333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.7766666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7666666666666667
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7633333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7566666666666667
+    }
+  ],
+  "query_radius": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.19
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.19833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.21333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.24333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.30666666666666664
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.245
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.3516666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.4266666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.41
+    },
+    {
+      "parameter": 0.01,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.43
+    },
+    {
+      "parameter": 0.01,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.4116666666666667
+    },
+    {
+      "parameter": 0.01,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.455
+    },
+    {
+      "parameter": 0.01,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.44166666666666665
+    },
+    {
+      "parameter": 0.01,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.46
+    },
+    {
+      "parameter": 0.01,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.445
+    },
+    {
+      "parameter": 0.01,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.515
+    },
+    {
+      "parameter": 0.01,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.51
+    },
+    {
+      "parameter": 0.03,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.5866666666666667
+    },
+    {
+      "parameter": 0.03,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.5866666666666667
+    },
+    {
+      "parameter": 0.03,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.6266666666666667
+    },
+    {
+      "parameter": 0.03,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.63
+    },
+    {
+      "parameter": 0.03,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.6733333333333333
+    },
+    {
+      "parameter": 0.03,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.665
+    },
+    {
+      "parameter": 0.03,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.6416666666666667
+    },
+    {
+      "parameter": 0.03,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.6383333333333333
+    },
+    {
+      "parameter": 0.03,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.6766666666666666
+    },
+    {
+      "parameter": 0.03,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.7766666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.7666666666666667
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.8016666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.795
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.8066666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7966666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.81
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7983333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7883333333333333
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.8133333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.81
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.8266666666666667
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.825
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.8283333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.82
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.8383333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.8233333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.8
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.79
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.7533333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.74
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.7816666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.765
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.78
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.78
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.795
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7816666666666666
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7833333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7766666666666666
+    }
+  ],
+  "variance": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.19
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.19833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.21333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.24333333333333335
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.30666666666666664
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.245
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.3516666666666667
+    },
+    {
+      "parameter": 0.25,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.195
+    },
+    {
+      "parameter": 0.25,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.20333333333333334
+    },
+    {
+      "parameter": 0.25,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.225
+    },
+    {
+      "parameter": 0.25,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.23833333333333334
+    },
+    {
+      "parameter": 0.25,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.25
+    },
+    {
+      "parameter": 0.25,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.2833333333333333
+    },
+    {
+      "parameter": 0.25,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.2816666666666667
+    },
+    {
+      "parameter": 0.25,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.345
+    },
+    {
+      "parameter": 0.25,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.30833333333333335
+    },
+    {
+      "parameter": 0.25,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.44166666666666665
+    },
+    {
+      "parameter": 0.5,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.17166666666666666
+    },
+    {
+      "parameter": 0.5,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.18166666666666667
+    },
+    {
+      "parameter": 0.5,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.21333333333333335
+    },
+    {
+      "parameter": 0.5,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.22666666666666666
+    },
+    {
+      "parameter": 0.5,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.2683333333333333
+    },
+    {
+      "parameter": 0.5,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.29833333333333334
+    },
+    {
+      "parameter": 0.5,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.2816666666666667
+    },
+    {
+      "parameter": 0.5,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.3383333333333333
+    },
+    {
+      "parameter": 0.5,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.315
+    },
+    {
+      "parameter": 0.5,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.44333333333333336
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.21666666666666667
+    },
+    {
+      "parameter": 1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.22333333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.24
+    },
+    {
+      "parameter": 1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.255
+    },
+    {
+      "parameter": 1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.28833333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.2866666666666667
+    },
+    {
+      "parameter": 1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.3433333333333333
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.305
+    },
+    {
+      "parameter": 1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.43666666666666665
+    },
+    {
+      "parameter": 2,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.20333333333333334
+    },
+    {
+      "parameter": 2,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.205
+    },
+    {
+      "parameter": 2,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.24
+    },
+    {
+      "parameter": 2,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.255
+    },
+    {
+      "parameter": 2,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.26
+    },
+    {
+      "parameter": 2,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.295
+    },
+    {
+      "parameter": 2,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.2916666666666667
+    },
+    {
+      "parameter": 2,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.3566666666666667
+    },
+    {
+      "parameter": 2,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.31333333333333335
+    },
+    {
+      "parameter": 2,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.455
+    },
+    {
+      "parameter": 4,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.18833333333333332
+    },
+    {
+      "parameter": 4,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.195
+    },
+    {
+      "parameter": 4,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.24
+    },
+    {
+      "parameter": 4,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.25833333333333336
+    },
+    {
+      "parameter": 4,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.245
+    },
+    {
+      "parameter": 4,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.275
+    },
+    {
+      "parameter": 4,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.2683333333333333
+    },
+    {
+      "parameter": 4,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.34
+    },
+    {
+      "parameter": 4,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.31666666666666665
+    },
+    {
+      "parameter": 4,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.46166666666666667
+    }
+  ],
+  "heom": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.7416666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.7366666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.7616666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.7516666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.7466666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7433333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.735
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7366666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.6933333333333334
+    }
+  ],
+  "fwpd": [
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.13166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.13166666666666665
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.14833333333333334
+    },
+    {
+      "parameter": 0,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.14833333333333334
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.11666666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.11666666666666667
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.16833333333333333
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.18666666666666668
+    },
+    {
+      "parameter": 0,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.21166666666666667
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.27166666666666667
+    },
+    {
+      "parameter": 0.1,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.25333333333333335
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.2633333333333333
+    },
+    {
+      "parameter": 0.1,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.25166666666666665
+    },
+    {
+      "parameter": 0.1,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.225
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.23833333333333334
+    },
+    {
+      "parameter": 0.1,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.22666666666666666
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.235
+    },
+    {
+      "parameter": 0.1,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.23833333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.6366666666666667
+    },
+    {
+      "parameter": 0.3,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.6116666666666667
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.6383333333333333
+    },
+    {
+      "parameter": 0.3,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.6116666666666667
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.63
+    },
+    {
+      "parameter": 0.3,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.6083333333333333
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.5983333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.5783333333333334
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.565
+    },
+    {
+      "parameter": 0.3,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.5516666666666666
+    },
+    {
+      "parameter": 0.5,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.82
+    },
+    {
+      "parameter": 0.5,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.82
+    },
+    {
+      "parameter": 0.5,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "parameter": 0.5,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.8316666666666667
+    },
+    {
+      "parameter": 0.5,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.8366666666666667
+    },
+    {
+      "parameter": 0.5,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.8283333333333334
+    },
+    {
+      "parameter": 0.5,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.8266666666666667
+    },
+    {
+      "parameter": 0.5,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.82
+    },
+    {
+      "parameter": 0.5,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.81
+    },
+    {
+      "parameter": 0.5,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.8033333333333333
+    },
+    {
+      "parameter": 0.7,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.815
+    },
+    {
+      "parameter": 0.7,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.8066666666666666
+    },
+    {
+      "parameter": 0.7,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.815
+    },
+    {
+      "parameter": 0.7,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.8066666666666666
+    },
+    {
+      "parameter": 0.7,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.8016666666666666
+    },
+    {
+      "parameter": 0.7,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7916666666666666
+    },
+    {
+      "parameter": 0.7,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.785
+    },
+    {
+      "parameter": 0.7,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7833333333333333
+    },
+    {
+      "parameter": 0.7,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7766666666666666
+    },
+    {
+      "parameter": 0.7,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7716666666666666
+    },
+    {
+      "parameter": 0.9,
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.725
+    },
+    {
+      "parameter": 0.9,
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.7116666666666667
+    },
+    {
+      "parameter": 0.9,
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.72
+    },
+    {
+      "parameter": 0.9,
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.7233333333333334
+    },
+    {
+      "parameter": 0.9,
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.7183333333333334
+    },
+    {
+      "parameter": 0.9,
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.7033333333333334
+    },
+    {
+      "parameter": 0.9,
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.695
+    },
+    {
+      "parameter": 0.9,
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.6816666666666666
+    },
+    {
+      "parameter": 0.9,
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.6516666666666666
+    },
+    {
+      "parameter": 0.9,
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.635
+    }
+  ],
+  "hgb": [
+    {
+      "leaves": 15,
+      "l2": 0.0,
+      "accuracy": 0.8566666666666667,
+      "seconds": 1.496629806000783
+    },
+    {
+      "leaves": 15,
+      "l2": 1.0,
+      "accuracy": 0.85,
+      "seconds": 1.5966338029993494
+    },
+    {
+      "leaves": 31,
+      "l2": 0.0,
+      "accuracy": 0.855,
+      "seconds": 2.326280757000859
+    },
+    {
+      "leaves": 31,
+      "l2": 1.0,
+      "accuracy": 0.86,
+      "seconds": 2.4063911020002706
+    },
+    {
+      "leaves": 63,
+      "l2": 0.0,
+      "accuracy": 0.8616666666666667,
+      "seconds": 2.8568730179995327
+    },
+    {
+      "leaves": 63,
+      "l2": 1.0,
+      "accuracy": 0.8616666666666667,
+      "seconds": 2.6092504970001755
+    }
+  ],
+  "extra_trees": [
+    {
+      "max_features": "sqrt",
+      "accuracy": 0.85,
+      "seconds": 0.4363128049990337
+    },
+    {
+      "max_features": 1.0,
+      "accuracy": 0.8483333333333334,
+      "seconds": 2.4363897439998254
+    }
+  ],
+  "mean_impute": [
+    {
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.845
+    },
+    {
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.8383333333333334
+    },
+    {
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.84
+    },
+    {
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.8283333333333334
+    },
+    {
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.835
+    },
+    {
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.8233333333333334
+    },
+    {
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.8133333333333334
+    },
+    {
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.8183333333333334
+    },
+    {
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.8166666666666667
+    }
+  ],
+  "knn_impute": [
+    {
+      "k": 3,
+      "voting": "distance",
+      "accuracy": 0.79
+    },
+    {
+      "k": 3,
+      "voting": "uniform",
+      "accuracy": 0.775
+    },
+    {
+      "k": 7,
+      "voting": "distance",
+      "accuracy": 0.8016666666666666
+    },
+    {
+      "k": 7,
+      "voting": "uniform",
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "k": 15,
+      "voting": "distance",
+      "accuracy": 0.81
+    },
+    {
+      "k": 15,
+      "voting": "uniform",
+      "accuracy": 0.8116666666666666
+    },
+    {
+      "k": 31,
+      "voting": "distance",
+      "accuracy": 0.7916666666666666
+    },
+    {
+      "k": 31,
+      "voting": "uniform",
+      "accuracy": 0.7866666666666666
+    },
+    {
+      "k": 63,
+      "voting": "distance",
+      "accuracy": 0.7883333333333333
+    },
+    {
+      "k": 63,
+      "voting": "uniform",
+      "accuracy": 0.7816666666666666
+    }
+  ]
+}

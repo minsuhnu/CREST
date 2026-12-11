@@ -1,0 +1,23 @@
+{
+  "draft": false,
+  "primary_cases": 30,
+  "all_cases": 120,
+  "values": {
+    "MAIN_CREST": "74.02",
+    "MAIN_PARTIAL": "61.56",
+    "MAIN_HYBRID": "78.04",
+    "MAIN_HGB": "74.67",
+    "MAIN_FWPD_HYBRID": "77.89",
+    "GAIN_PARTIAL": "12.46",
+    "GAIN_FWPD_SIGNED": "+0.85",
+    "F1_PARTIAL": "0.606",
+    "F1_CREST": "0.738",
+    "OPT_TRAIN": "2802",
+    "WINS_PARTIAL": "6",
+    "RESULT_COMPLEMENT": "HGB supplies strong global evidence on Sensorless, while retrieval contributes local discrimination on the image- and shape-feature tasks. The selected mixture adapts this balance using validation observations.",
+    "TABLE_MAIN": "**Table 1. Test accuracy (%) under heterogeneous missingness, mean \u00b1 sample SD over five mask/scaler repetitions. Mean gives equal dataset weights.**\n\n| Dataset | Partial | FWPD | HGB | CREST | CREST + HGB |\n|---|---|---|---|---|---|\n| Pendigits | 58.43 \u00b1 0.87 | 77.15 \u00b1 1.30 | 72.28 \u00b1 0.87 | 77.97 \u00b1 1.01 | 77.92 \u00b1 0.84 |\n| Letter | 32.35 \u00b1 1.09 | 49.40 \u00b1 1.87 | 46.40 \u00b1 1.55 | 49.56 \u00b1 1.86 | 51.57 \u00b1 2.23 |\n| Dry Bean | 80.45 \u00b1 1.04 | 86.13 \u00b1 0.69 | 84.83 \u00b1 0.94 | 86.13 \u00b1 0.39 | 86.04 \u00b1 0.80 |\n| Satimage | 79.93 \u00b1 1.04 | 84.72 \u00b1 0.73 | 84.37 \u00b1 0.70 | 85.36 \u00b1 0.54 | 85.96 \u00b1 0.48 |\n| Optdigits | 64.35 \u00b1 1.40 | 84.48 \u00b1 1.12 | 79.97 \u00b1 1.68 | 84.67 \u00b1 0.54 | 85.57 \u00b1 0.65 |\n| Sensorless | 53.84 \u00b1 1.92 | 57.13 \u00b1 1.23 | 80.17 \u00b1 0.55 | 60.41 \u00b1 1.35 | 81.17 \u00b1 0.26 |\n| Mean | 61.56 | 73.17 | 74.67 | 74.02 | 78.04 |",
+    "TABLE_ABLATION": "**Table 2. Aggregate controls on the primary benchmark. Neighbor purity uses a common 15-neighbor budget and excludes queries with no observed feature.**\n\n| Method | Accuracy (%) | Macro-F1 (%) | Purity at 15 (%) |\n|---|---|---|---|\n| HEOM | 63.55 | 62.88 | 48.26 |\n| Linear support | 73.44 | 73.17 | 59.80 |\n| Variance only | 68.19 | 67.72 | 42.15 |\n| Query radius | 73.86 | 73.59 | 59.73 |\n| CREST | 74.02 | 73.80 | 60.38 |\n| Mean impute + kNN | 59.52 | 59.16 | -- |\n| kNN impute + kNN | 60.36 | 60.34 | -- |\n| ExtraTrees | 71.09 | 70.49 | -- |",
+    "FIXED_K_MECHANISM": "The fixed-budget audit uses 15 neighbors for every method. At maximum Letter memory, partial retrieval shares only 1.18 coordinates per neighbor and reaches 6.72% neighbor-label purity. CREST raises these to 7.93 coordinates and 24.28% purity. On Pendigits, purity increases from 22.27% to 70.97%, while complete-feature mean squared discrepancy falls from 0.1353 to 0.0385. On Sensorless, 73.23% of CREST-selected neighbors come from the sparse additions, showing that useful incomplete evidence remains accessible.",
+    "SECONDARY_RESULTS": "Across uniform missing-cell probabilities 0, 0.2, 0.5, and 0.7, CREST mean accuracy is 88.86%, 85.43%, 75.75%, 63.98%. The corresponding FWPD results are 88.86%, 85.38%, 75.89%, 63.62%. Under contiguous half-feature deletion, CREST, FWPD, and HGB obtain 73.77%, 74.01%, 79.35%, respectively. All 90 secondary cases are retained in the reproducibility package."
+  }
+}

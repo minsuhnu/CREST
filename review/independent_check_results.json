@@ -1,0 +1,147 @@
+{
+  "reviewed_source_sha256": "5f13c83ab5c1d05e14853886461676815fa096f88a1b75ff6802936836091261",
+  "checks": {
+    "finite_population_exhaustive": [
+      {
+        "s": 2,
+        "mean_error": 5.551115123125783e-17,
+        "sample_variance_expectation_error": 0.0,
+        "mean_variance_error": 1.3877787807814457e-17
+      },
+      {
+        "s": 3,
+        "mean_error": 0.0,
+        "sample_variance_expectation_error": 0.0,
+        "mean_variance_error": 6.938893903907228e-18
+      },
+      {
+        "s": 4,
+        "mean_error": 0.0,
+        "sample_variance_expectation_error": 2.7755575615628914e-17,
+        "mean_variance_error": 6.938893903907228e-18
+      },
+      {
+        "s": 5,
+        "mean_error": 5.551115123125783e-17,
+        "sample_variance_expectation_error": 0.0,
+        "mean_variance_error": 1.734723475976807e-18
+      },
+      {
+        "s": 6,
+        "mean_error": 0.0,
+        "sample_variance_expectation_error": 2.7755575615628914e-17,
+        "mean_variance_error": 1.734723475976807e-18
+      },
+      {
+        "s": 7,
+        "mean_error": 0.0,
+        "sample_variance_expectation_error": 0.0,
+        "mean_variance_error": 0.0
+      }
+    ],
+    "direct_coordinate_comparison": {
+      "overlap_exact": true,
+      "infinite_distance_exact": true,
+      "max_distance_error": 2.24504423940175e-08,
+      "max_se_error": 1.4594021213731878e-08
+    },
+    "complete_observation": {
+      "max_distance_error": 1.4119797164813264e-08,
+      "penalty_all_zero": true,
+      "all_s_equals_d": true
+    },
+    "no_overlap_fallback": {
+      "all_distance_infinite": true,
+      "all_se_zero": true,
+      "probability": [
+        [
+          0.6666666666666666,
+          0.3333333333333333
+        ]
+      ],
+      "equals_training_prior": true
+    },
+    "one_overlap_variance_bound": {
+      "d": 2,
+      "s": 1,
+      "true_max_variance": 0.25,
+      "implemented_se_squared": 0.25,
+      "is_valid_worst_case_bound": true,
+      "recommended_se": 0.5
+    },
+    "empirical_variance_is_not_coverage": {
+      "population": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "s": 2,
+      "lambda": 100,
+      "undercoverage_probability": 0.16666666666666666,
+      "reason": "sample (0,0) has zero variance, zero mean, but population mean .5"
+    },
+    "count_denominator_should_be_dimension": {
+      "same_pair_overlap": 4.0,
+      "true_dimension": 16,
+      "penalty_when_Smax_is_8": 0.3535533905932738,
+      "penalty_when_Smax_is_16": 0.4330127018922193,
+      "source_uses_Smax": false
+    },
+    "small_distance_cancellation": {
+      "maximum_distance_error": 3.66549259694926e-10,
+      "maximum_se_error": 1.0428639223047127e-09,
+      "diagonal_direct_mean": [
+        1.2531978083282647e-08,
+        1.0273464449520967e-08,
+        9.063159003331674e-09,
+        9.905485837254123e-09,
+        1.2150868190407105e-08,
+        1.2394483187942266e-08,
+        1.0727687775139808e-08,
+        9.97323773788139e-09
+      ],
+      "diagonal_implementation_mean": [
+        1.2531978121899101e-08,
+        1.027346474558044e-08,
+        9.063159112088215e-09,
+        9.905485320871321e-09,
+        1.2150867867433135e-08,
+        1.2394483661637423e-08,
+        1.0727688071199282e-08,
+        9.973237347082886e-09
+      ],
+      "diagonal_direct_se": [
+        1.1720338336698127e-09,
+        9.07553947432897e-10,
+        6.909031264331411e-10,
+        1.1556124417890699e-09,
+        1.4345680500417498e-09,
+        1.3799968340036389e-09,
+        1.1622395532750458e-09,
+        1.0428639223047127e-09
+      ],
+      "diagonal_implementation_se": [
+        1.6970798100146567e-09,
+        0.0,
+        1.5592059865454644e-09,
+        2.0969683767191327e-09,
+        1.902997093239378e-09,
+        1.7958122766614792e-09,
+        2.077437111225322e-09,
+        0.0
+      ]
+    }
+  },
+  "checks_passed": {
+    "population_identities": true,
+    "pair_distance_direct": true,
+    "pair_se_direct": true,
+    "complete_observation": true,
+    "prior_fallback": true,
+    "s1_bound": true,
+    "variance_counterexample_confirmed": true,
+    "count_normalizer_corrected": true,
+    "small_distance_numerics": true
+  }
+}

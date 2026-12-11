@@ -1,0 +1,77 @@
+{
+  "partial": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "crest": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "linear": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "query_radius": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "variance": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "heom": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "fwpd": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "hgb": {
+    "leaves": 31,
+    "l2": 0.0,
+    "accuracy": 0.92,
+    "seconds": 0.8409577700003865
+  },
+  "extra_trees": {
+    "max_features": 1.0,
+    "accuracy": 0.91,
+    "seconds": 0.7941624729992327
+  },
+  "mean_impute": {
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "knn_impute": {
+    "k": 3,
+    "voting": "uniform",
+    "accuracy": 0.895
+  },
+  "partial_hgb": {
+    "retrieval_weight": 0,
+    "accuracy": 0.92
+  },
+  "fwpd_hgb": {
+    "retrieval_weight": 0,
+    "accuracy": 0.92
+  },
+  "crest_hgb": {
+    "retrieval_weight": 0,
+    "accuracy": 0.92
+  }
+}

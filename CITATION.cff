@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the CREST manuscript."
+title: "CREST for Reliable Retrieval from Incomplete Memories"
+type: software
+authors:
+  - given-names: Yongchen
+    family-names: Wang
+    website: "https://github.com/minsuhnu"
+  - given-names: Xicheng
+    family-names: Zeng
+    website: "https://github.com/Helio-Gleamfield"
+repository-code: "https://github.com/minsuhnu/CREST"
+preferred-citation:
+  type: unpublished
+  title: "CREST for Reliable Retrieval from Incomplete Memories"
+  authors:
+    - given-names: Yongchen
+      family-names: Wang
+      website: "https://github.com/minsuhnu"
+    - given-names: Xicheng
+      family-names: Zeng
+      website: "https://github.com/Helio-Gleamfield"
+  year: 2026
+  url: "https://github.com/minsuhnu/CREST/blob/main/paper/CREST.pdf"

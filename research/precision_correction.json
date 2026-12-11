@@ -1,0 +1,8 @@
+{
+  "type": "Evidence serialization and geometry accounting correction",
+  "cause": "Independent audit found that converting float64 probabilities to float32 before saving could create class-probability ties and change argmax on later replay. Original reported accuracy used correct full precision.",
+  "changes": ["Preserve float64 probabilities", "Save exact evaluated class predictions separately", "Exclude all-missing queries from retrieval-geometry diagnostics while retaining them in prediction accuracy"],
+  "unchanged": ["Datasets", "splits", "masks", "feature scaling", "model definitions", "hyperparameter grids", "validation selection rules", "test prediction algorithms"],
+  "action": "Interrupted runners and deterministically reran all completed cases under identical scientific protocol; retained original summaries and verified metric equality for accuracy.",
+  "output_format_version": 2
+}

@@ -1,0 +1,1388 @@
+{
+  "purpose": "post-hoc mechanism diagnostic at largest memory; no model changes or retuning",
+  "fixed_k": 15,
+  "excluded_queries": "zero observed features",
+  "parameters": "frozen validation-selected lambda/alpha from the expansion anchor",
+  "datasets": {
+    "letter": {
+      "features": 16,
+      "largest_memory": 8704,
+      "runs": [
+        {
+          "seed": 1801,
+          "memory_n": 8704,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 1.1828888888888887,
+                "neighbor_label_purity": 0.06811111111111111,
+                "neighbor_clean_mse": 0.08098944483862984,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 1.1865333333333332,
+                "neighbor_label_purity": 0.06693333333333333,
+                "neighbor_clean_mse": 0.08147838012377422,
+                "neighbor_lowcoverage_fraction": 0.9999555555555556,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.835444444444444,
+                "neighbor_label_purity": 0.24922222222222218,
+                "neighbor_clean_mse": 0.03511872537102965,
+                "neighbor_lowcoverage_fraction": 0.212,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.865955555555556,
+                "neighbor_label_purity": 0.24084444444444444,
+                "neighbor_clean_mse": 0.035917183983988236,
+                "neighbor_lowcoverage_fraction": 0.20884444444444444,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 6.856333333333334,
+                "neighbor_label_purity": 0.24588888888888888,
+                "neighbor_clean_mse": 0.04047088888535897,
+                "neighbor_lowcoverage_fraction": 0.3957777777777778,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 6.8867111111111114,
+                "neighbor_label_purity": 0.2384888888888889,
+                "neighbor_clean_mse": 0.04082299879656898,
+                "neighbor_lowcoverage_fraction": 0.3873777777777778,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 4.820666666666668,
+                "neighbor_label_purity": 0.2308888888888889,
+                "neighbor_clean_mse": 0.04950237004210552,
+                "neighbor_lowcoverage_fraction": 0.7165555555555556,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 4.785066666666667,
+                "neighbor_label_purity": 0.22173333333333334,
+                "neighbor_clean_mse": 0.049493487543529925,
+                "neighbor_lowcoverage_fraction": 0.7214222222222222,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1802,
+          "memory_n": 8704,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 1.1828888888888889,
+                "neighbor_label_purity": 0.06111111111111111,
+                "neighbor_clean_mse": 0.08038516882393094,
+                "neighbor_lowcoverage_fraction": 0.9998888888888889,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 1.1852444444444443,
+                "neighbor_label_purity": 0.06879999999999999,
+                "neighbor_clean_mse": 0.08098476718001896,
+                "neighbor_lowcoverage_fraction": 0.9999111111111112,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.937444444444445,
+                "neighbor_label_purity": 0.24333333333333335,
+                "neighbor_clean_mse": 0.03483159014830986,
+                "neighbor_lowcoverage_fraction": 0.21122222222222223,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.990577777777779,
+                "neighbor_label_purity": 0.2475111111111111,
+                "neighbor_clean_mse": 0.03520079261064529,
+                "neighbor_lowcoverage_fraction": 0.2149777777777778,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 6.9303333333333335,
+                "neighbor_label_purity": 0.24277777777777776,
+                "neighbor_clean_mse": 0.04022833242019017,
+                "neighbor_lowcoverage_fraction": 0.39122222222222225,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 6.968888888888889,
+                "neighbor_label_purity": 0.2435111111111111,
+                "neighbor_clean_mse": 0.040612613853149945,
+                "neighbor_lowcoverage_fraction": 0.3949777777777778,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 4.9831111111111115,
+                "neighbor_label_purity": 0.23422222222222222,
+                "neighbor_clean_mse": 0.04788859647346867,
+                "neighbor_lowcoverage_fraction": 0.6987777777777777,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 4.926266666666667,
+                "neighbor_label_purity": 0.22911111111111113,
+                "neighbor_clean_mse": 0.04873468816677729,
+                "neighbor_lowcoverage_fraction": 0.7126666666666667,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1803,
+          "memory_n": 8704,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 1.1808888888888889,
+                "neighbor_label_purity": 0.06622222222222222,
+                "neighbor_clean_mse": 0.08017568904823727,
+                "neighbor_lowcoverage_fraction": 0.9997777777777778,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 1.1828444444444444,
+                "neighbor_label_purity": 0.066,
+                "neighbor_clean_mse": 0.08079314012130102,
+                "neighbor_lowcoverage_fraction": 0.9999111111111112,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.778333333333333,
+                "neighbor_label_purity": 0.2396666666666667,
+                "neighbor_clean_mse": 0.03623707097603215,
+                "neighbor_lowcoverage_fraction": 0.20977777777777779,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.925866666666666,
+                "neighbor_label_purity": 0.24017777777777777,
+                "neighbor_clean_mse": 0.0361118834733963,
+                "neighbor_lowcoverage_fraction": 0.21466666666666667,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 6.274555555555555,
+                "neighbor_label_purity": 0.23655555555555557,
+                "neighbor_clean_mse": 0.043391726851463315,
+                "neighbor_lowcoverage_fraction": 0.4770000000000001,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 6.454,
+                "neighbor_label_purity": 0.22897777777777775,
+                "neighbor_clean_mse": 0.043380532423655194,
+                "neighbor_lowcoverage_fraction": 0.4673777777777777,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 4.762555555555555,
+                "neighbor_label_purity": 0.22866666666666666,
+                "neighbor_clean_mse": 0.049850410815742284,
+                "neighbor_lowcoverage_fraction": 0.7198888888888889,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 4.814133333333333,
+                "neighbor_label_purity": 0.22115555555555558,
+                "neighbor_clean_mse": 0.04983990387651655,
+                "neighbor_lowcoverage_fraction": 0.7263555555555555,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        }
+      ],
+      "test_summary": {
+        "partial": {
+          "neighbor_overlap_mean": {
+            "mean": 1.184874074074074,
+            "sd": 0.0018721260553387193,
+            "per_seed": [
+              1.1865333333333332,
+              1.1852444444444443,
+              1.1828444444444444
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.06724444444444444,
+            "sd": 0.001425690216208475,
+            "per_seed": [
+              0.06693333333333333,
+              0.06879999999999999,
+              0.066
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.08108542914169807,
+            "sd": 0.0003535365442838686,
+            "per_seed": [
+              0.08147838012377422,
+              0.08098476718001896,
+              0.08079314012130102
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.999925925925926,
+            "sd": 2.5660011963959173e-05,
+            "per_seed": [
+              0.9999555555555556,
+              0.9999111111111112,
+              0.9999111111111112
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "crest": {
+          "neighbor_overlap_mean": {
+            "mean": 7.9274666666666675,
+            "sd": 0.06232651576898313,
+            "per_seed": [
+              7.865955555555556,
+              7.990577777777779,
+              7.925866666666666
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.24284444444444442,
+            "sd": 0.004055175020198809,
+            "per_seed": [
+              0.24084444444444444,
+              0.2475111111111111,
+              0.24017777777777777
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.03574328668934328,
+            "sd": 0.00047979354087015406,
+            "per_seed": [
+              0.035917183983988236,
+              0.03520079261064529,
+              0.0361118834733963
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.21282962962962962,
+            "sd": 0.0034547754270037377,
+            "per_seed": [
+              0.20884444444444444,
+              0.2149777777777778,
+              0.21466666666666667
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "fwpd": {
+          "neighbor_overlap_mean": {
+            "mean": 6.769866666666666,
+            "sd": 0.27661726288042293,
+            "per_seed": [
+              6.8867111111111114,
+              6.968888888888889,
+              6.454
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.23699259259259256,
+            "sd": 0.007381302147939552,
+            "per_seed": [
+              0.2384888888888889,
+              0.2435111111111111,
+              0.22897777777777775
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.0416053816911247,
+            "sd": 0.001540920357613269,
+            "per_seed": [
+              0.04082299879656898,
+              0.040612613853149945,
+              0.043380532423655194
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.41657777777777777,
+            "sd": 0.044157898500721195,
+            "per_seed": [
+              0.3873777777777778,
+              0.3949777777777778,
+              0.4673777777777777
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "linear": {
+          "neighbor_overlap_mean": {
+            "mean": 4.8418222222222225,
+            "sd": 0.07456115561018285,
+            "per_seed": [
+              4.785066666666667,
+              4.926266666666667,
+              4.814133333333333
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.224,
+            "sd": 0.004435769311260005,
+            "per_seed": [
+              0.22173333333333334,
+              0.22911111111111113,
+              0.22115555555555558
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.049356026528941256,
+            "sd": 0.0005652849627952471,
+            "per_seed": [
+              0.049493487543529925,
+              0.04873468816677729,
+              0.04983990387651655
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.7201481481481481,
+            "sd": 0.006932810996468675,
+            "per_seed": [
+              0.7214222222222222,
+              0.7126666666666667,
+              0.7263555555555555
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        }
+      }
+    },
+    "pendigits": {
+      "features": 16,
+      "largest_memory": 6638,
+      "runs": [
+        {
+          "seed": 1801,
+          "memory_n": 6638,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 1.0726666666666664,
+                "neighbor_label_purity": 0.24188888888888888,
+                "neighbor_clean_mse": 0.13477214456929099,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 1.0673333333333332,
+                "neighbor_label_purity": 0.2220888888888889,
+                "neighbor_clean_mse": 0.13614799891312918,
+                "neighbor_lowcoverage_fraction": 0.9999555555555556,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.875666666666666,
+                "neighbor_label_purity": 0.7733333333333333,
+                "neighbor_clean_mse": 0.03570929624719753,
+                "neighbor_lowcoverage_fraction": 0.025666666666666667,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 8.893244444444443,
+                "neighbor_label_purity": 0.7116,
+                "neighbor_clean_mse": 0.03784029432369603,
+                "neighbor_lowcoverage_fraction": 0.02395555555555556,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.661444444444444,
+                "neighbor_label_purity": 0.7556666666666666,
+                "neighbor_clean_mse": 0.04114254842533006,
+                "neighbor_lowcoverage_fraction": 0.24699999999999997,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.578444444444445,
+                "neighbor_label_purity": 0.6963111111111111,
+                "neighbor_clean_mse": 0.043592683475216235,
+                "neighbor_lowcoverage_fraction": 0.2624,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.222666666666667,
+                "neighbor_label_purity": 0.7717777777777778,
+                "neighbor_clean_mse": 0.0378568199293481,
+                "neighbor_lowcoverage_fraction": 0.1501111111111111,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 8.179511111111111,
+                "neighbor_label_purity": 0.712,
+                "neighbor_clean_mse": 0.04008883490595553,
+                "neighbor_lowcoverage_fraction": 0.15968888888888888,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1802,
+          "memory_n": 6638,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 1.068111111111111,
+                "neighbor_label_purity": 0.23755555555555555,
+                "neighbor_clean_mse": 0.13421244829230838,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 1.064311111111111,
+                "neighbor_label_purity": 0.22435555555555553,
+                "neighbor_clean_mse": 0.133480584748586,
+                "neighbor_lowcoverage_fraction": 0.9999555555555556,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.925444444444445,
+                "neighbor_label_purity": 0.7623333333333333,
+                "neighbor_clean_mse": 0.035719742462038996,
+                "neighbor_lowcoverage_fraction": 0.02666666666666667,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 9.035955555555555,
+                "neighbor_label_purity": 0.7122222222222223,
+                "neighbor_clean_mse": 0.03673459297319253,
+                "neighbor_lowcoverage_fraction": 0.02191111111111111,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.724555555555556,
+                "neighbor_label_purity": 0.7526666666666667,
+                "neighbor_clean_mse": 0.0393188854224152,
+                "neighbor_lowcoverage_fraction": 0.2454444444444444,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.724444444444444,
+                "neighbor_label_purity": 0.6963555555555555,
+                "neighbor_clean_mse": 0.04194096086919308,
+                "neighbor_lowcoverage_fraction": 0.25982222222222223,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.34311111111111,
+                "neighbor_label_purity": 0.7656666666666666,
+                "neighbor_clean_mse": 0.03666530016561349,
+                "neighbor_lowcoverage_fraction": 0.13933333333333334,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 8.389955555555556,
+                "neighbor_label_purity": 0.7109333333333334,
+                "neighbor_clean_mse": 0.03886950267950694,
+                "neighbor_lowcoverage_fraction": 0.14706666666666665,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1803,
+          "memory_n": 6638,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 1.0655555555555554,
+                "neighbor_label_purity": 0.2428888888888889,
+                "neighbor_clean_mse": 0.13468140664365558,
+                "neighbor_lowcoverage_fraction": 0.9998888888888889,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 1.0713333333333332,
+                "neighbor_label_purity": 0.22168888888888888,
+                "neighbor_clean_mse": 0.13615774153603447,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.586666666666667,
+                "neighbor_label_purity": 0.7425555555555556,
+                "neighbor_clean_mse": 0.040043367241819706,
+                "neighbor_lowcoverage_fraction": 0.23177777777777778,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.589333333333333,
+                "neighbor_label_purity": 0.7051555555555555,
+                "neighbor_clean_mse": 0.041013125090135466,
+                "neighbor_lowcoverage_fraction": 0.26026666666666665,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 7.509666666666665,
+                "neighbor_label_purity": 0.7307777777777777,
+                "neighbor_clean_mse": 0.04211818565924962,
+                "neighbor_lowcoverage_fraction": 0.25833333333333336,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 7.5268444444444444,
+                "neighbor_label_purity": 0.6926666666666667,
+                "neighbor_clean_mse": 0.04366628541317251,
+                "neighbor_lowcoverage_fraction": 0.2786222222222222,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.20722222222222,
+                "neighbor_label_purity": 0.7470000000000001,
+                "neighbor_clean_mse": 0.039183422883351644,
+                "neighbor_lowcoverage_fraction": 0.13322222222222224,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 8.320933333333334,
+                "neighbor_label_purity": 0.7082222222222223,
+                "neighbor_clean_mse": 0.03934452754325337,
+                "neighbor_lowcoverage_fraction": 0.14426666666666668,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        }
+      ],
+      "test_summary": {
+        "partial": {
+          "neighbor_overlap_mean": {
+            "mean": 1.0676592592592593,
+            "sd": 0.0035224383623366703,
+            "per_seed": [
+              1.0673333333333332,
+              1.064311111111111,
+              1.0713333333333332
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.22271111111111108,
+            "sd": 0.0014381057499878492,
+            "per_seed": [
+              0.2220888888888889,
+              0.22435555555555553,
+              0.22168888888888888
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.13526210839924988,
+            "sd": 0.0015428524291329088,
+            "per_seed": [
+              0.13614799891312918,
+              0.133480584748586,
+              0.13615774153603447
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.9999703703703705,
+            "sd": 2.5660011963959173e-05,
+            "per_seed": [
+              0.9999555555555556,
+              0.9999555555555556,
+              1.0
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "crest": {
+          "neighbor_overlap_mean": {
+            "mean": 8.506177777777777,
+            "sd": 0.797210396815121,
+            "per_seed": [
+              8.893244444444443,
+              9.035955555555555,
+              7.589333333333333
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.7096592592592593,
+            "sd": 0.0039127101108468254,
+            "per_seed": [
+              0.7116,
+              0.7122222222222223,
+              0.7051555555555555
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.03852933746234134,
+            "sd": 0.0022209332732240484,
+            "per_seed": [
+              0.03784029432369603,
+              0.03673459297319253,
+              0.041013125090135466
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.10204444444444444,
+            "sd": 0.1370282767970732,
+            "per_seed": [
+              0.02395555555555556,
+              0.02191111111111111,
+              0.26026666666666665
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "fwpd": {
+          "neighbor_overlap_mean": {
+            "mean": 7.609911111111111,
+            "sd": 0.10248928399268514,
+            "per_seed": [
+              7.578444444444445,
+              7.724444444444444,
+              7.5268444444444444
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.6951111111111111,
+            "sd": 0.0021170676202336893,
+            "per_seed": [
+              0.6963111111111111,
+              0.6963555555555555,
+              0.6926666666666667
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.04306664325252727,
+            "sd": 0.0009755639048414237,
+            "per_seed": [
+              0.043592683475216235,
+              0.04194096086919308,
+              0.04366628541317251
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.26694814814814816,
+            "sd": 0.010191871206168539,
+            "per_seed": [
+              0.2624,
+              0.25982222222222223,
+              0.2786222222222222
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "linear": {
+          "neighbor_overlap_mean": {
+            "mean": 8.2968,
+            "sd": 0.1072778140284192,
+            "per_seed": [
+              8.179511111111111,
+              8.389955555555556,
+              8.320933333333334
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.7103851851851853,
+            "sd": 0.0019476270250759998,
+            "per_seed": [
+              0.712,
+              0.7109333333333334,
+              0.7082222222222223
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.039434288376238615,
+            "sd": 0.00061460192398631,
+            "per_seed": [
+              0.04008883490595553,
+              0.03886950267950694,
+              0.03934452754325337
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.15034074074074075,
+            "sd": 0.008215893460226595,
+            "per_seed": [
+              0.15968888888888888,
+              0.14706666666666665,
+              0.14426666666666668
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        }
+      }
+    },
+    "sensorless": {
+      "features": 48,
+      "largest_memory": 8704,
+      "runs": [
+        {
+          "seed": 1801,
+          "memory_n": 8704,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 2.064222222222222,
+                "neighbor_label_purity": 0.22788888888888886,
+                "neighbor_clean_mse": 0.07341360541847017,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 2.0304444444444445,
+                "neighbor_label_purity": 0.23817777777777777,
+                "neighbor_clean_mse": 0.07304357783529493,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.846666666666666,
+                "neighbor_label_purity": 0.4053333333333333,
+                "neighbor_clean_mse": 0.03792579596655236,
+                "neighbor_lowcoverage_fraction": 0.9018888888888889,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 8.870800000000001,
+                "neighbor_label_purity": 0.4114666666666667,
+                "neighbor_clean_mse": 0.0385262658947044,
+                "neighbor_lowcoverage_fraction": 0.8966222222222222,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 18.783333333333335,
+                "neighbor_label_purity": 0.35122222222222227,
+                "neighbor_clean_mse": 0.03176277358167701,
+                "neighbor_lowcoverage_fraction": 0.3988888888888889,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 18.484622222222225,
+                "neighbor_label_purity": 0.34755555555555556,
+                "neighbor_clean_mse": 0.03248169545763069,
+                "neighbor_lowcoverage_fraction": 0.40320000000000006,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 11.349444444444444,
+                "neighbor_label_purity": 0.38622222222222224,
+                "neighbor_clean_mse": 0.040306460750599696,
+                "neighbor_lowcoverage_fraction": 0.735,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 11.439244444444446,
+                "neighbor_label_purity": 0.3884,
+                "neighbor_clean_mse": 0.03999068265358607,
+                "neighbor_lowcoverage_fraction": 0.7258222222222223,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1802,
+          "memory_n": 8704,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 2.053777777777778,
+                "neighbor_label_purity": 0.24088888888888887,
+                "neighbor_clean_mse": 0.07005145288176008,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 2.0482222222222224,
+                "neighbor_label_purity": 0.24208888888888888,
+                "neighbor_clean_mse": 0.07114667337735495,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.1,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 19.05377777777778,
+                "neighbor_label_purity": 0.33699999999999997,
+                "neighbor_clean_mse": 0.02893255955311987,
+                "neighbor_lowcoverage_fraction": 0.4074444444444444,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 19.13,
+                "neighbor_label_purity": 0.342,
+                "neighbor_clean_mse": 0.02887965277863874,
+                "neighbor_lowcoverage_fraction": 0.40782222222222225,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 19.721333333333334,
+                "neighbor_label_purity": 0.3428888888888889,
+                "neighbor_clean_mse": 0.02989537335518334,
+                "neighbor_lowcoverage_fraction": 0.35133333333333333,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 19.69782222222222,
+                "neighbor_label_purity": 0.3504444444444444,
+                "neighbor_clean_mse": 0.030099364984697768,
+                "neighbor_lowcoverage_fraction": 0.3570222222222222,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 12.178222222222221,
+                "neighbor_label_purity": 0.3907777777777778,
+                "neighbor_clean_mse": 0.03717301490985685,
+                "neighbor_lowcoverage_fraction": 0.6983333333333334,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 12.225422222222223,
+                "neighbor_label_purity": 0.39071111111111106,
+                "neighbor_clean_mse": 0.03762110432551967,
+                "neighbor_lowcoverage_fraction": 0.6985333333333333,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1803,
+          "memory_n": 8704,
+          "excluded_q0_val": 0,
+          "excluded_q0_test": 0,
+          "methods": {
+            "partial": {
+              "frozen_parameter": 0.0,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 2.050666666666667,
+                "neighbor_label_purity": 0.23355555555555554,
+                "neighbor_clean_mse": 0.07154662147164345,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 2.0846222222222224,
+                "neighbor_label_purity": 0.23502222222222222,
+                "neighbor_clean_mse": 0.07160475974347856,
+                "neighbor_lowcoverage_fraction": 1.0,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "crest": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 8.958111111111112,
+                "neighbor_label_purity": 0.4101111111111111,
+                "neighbor_clean_mse": 0.03714030241386758,
+                "neighbor_lowcoverage_fraction": 0.8921111111111111,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 8.997644444444443,
+                "neighbor_label_purity": 0.40777777777777785,
+                "neighbor_clean_mse": 0.03728874299691783,
+                "neighbor_lowcoverage_fraction": 0.8924,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "fwpd": {
+              "frozen_parameter": 0.3,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 19.613666666666667,
+                "neighbor_label_purity": 0.34855555555555556,
+                "neighbor_clean_mse": 0.030491031288272807,
+                "neighbor_lowcoverage_fraction": 0.3461111111111111,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 19.840311111111113,
+                "neighbor_label_purity": 0.34631111111111107,
+                "neighbor_clean_mse": 0.03055150609811147,
+                "neighbor_lowcoverage_fraction": 0.3392,
+                "valid_neighbor_count": 15.0
+              }
+            },
+            "linear": {
+              "frozen_parameter": 0.03,
+              "k": 15,
+              "validation": {
+                "queries_included": 600,
+                "neighbor_overlap_mean": 11.368777777777778,
+                "neighbor_label_purity": 0.38822222222222225,
+                "neighbor_clean_mse": 0.038579301681783466,
+                "neighbor_lowcoverage_fraction": 0.7285555555555555,
+                "valid_neighbor_count": 15.0
+              },
+              "test": {
+                "queries_included": 1500,
+                "neighbor_overlap_mean": 11.761288888888886,
+                "neighbor_label_purity": 0.38524444444444444,
+                "neighbor_clean_mse": 0.038630574379033514,
+                "neighbor_lowcoverage_fraction": 0.7145777777777779,
+                "valid_neighbor_count": 15.0
+              }
+            }
+          }
+        }
+      ],
+      "test_summary": {
+        "partial": {
+          "neighbor_overlap_mean": {
+            "mean": 2.0544296296296296,
+            "sd": 0.02761714741380294,
+            "per_seed": [
+              2.0304444444444445,
+              2.0482222222222224,
+              2.0846222222222224
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.23842962962962963,
+            "sd": 0.003540058821673073,
+            "per_seed": [
+              0.23817777777777777,
+              0.24208888888888888,
+              0.23502222222222222
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.07193167031870949,
+            "sd": 0.000989805295897381,
+            "per_seed": [
+              0.07304357783529493,
+              0.07114667337735495,
+              0.07160475974347856
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 1.0,
+            "sd": 0.0,
+            "per_seed": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "crest": {
+          "neighbor_overlap_mean": {
+            "mean": 12.332814814814816,
+            "sd": 5.886876693930944,
+            "per_seed": [
+              8.870800000000001,
+              19.13,
+              8.997644444444443
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.3870814814814815,
+            "sd": 0.039085252394381584,
+            "per_seed": [
+              0.4114666666666667,
+              0.342,
+              0.40777777777777785
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.03489822055675366,
+            "sd": 0.0052488317086242025,
+            "per_seed": [
+              0.0385262658947044,
+              0.02887965277863874,
+              0.03728874299691783
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.7322814814814814,
+            "sd": 0.2809978914145511,
+            "per_seed": [
+              0.8966222222222222,
+              0.40782222222222225,
+              0.8924
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "fwpd": {
+          "neighbor_overlap_mean": {
+            "mean": 19.340918518518517,
+            "sd": 0.7449887792123194,
+            "per_seed": [
+              18.484622222222225,
+              19.69782222222222,
+              19.840311111111113
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.34810370370370364,
+            "sd": 0.0021204860068743067,
+            "per_seed": [
+              0.34755555555555556,
+              0.3504444444444444,
+              0.34631111111111107
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.03104418884681331,
+            "sd": 0.0012652773761976058,
+            "per_seed": [
+              0.03248169545763069,
+              0.030099364984697768,
+              0.03055150609811147
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.3664740740740741,
+            "sd": 0.03303033647379359,
+            "per_seed": [
+              0.40320000000000006,
+              0.3570222222222222,
+              0.3392
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        },
+        "linear": {
+          "neighbor_overlap_mean": {
+            "mean": 11.80865185185185,
+            "sd": 0.39522311706601154,
+            "per_seed": [
+              11.439244444444446,
+              12.225422222222223,
+              11.761288888888886
+            ]
+          },
+          "neighbor_label_purity": {
+            "mean": 0.38811851851851853,
+            "sd": 0.0027441820237410915,
+            "per_seed": [
+              0.3884,
+              0.39071111111111106,
+              0.38524444444444444
+            ]
+          },
+          "neighbor_clean_mse": {
+            "mean": 0.03874745378604642,
+            "sd": 0.0011891051089152093,
+            "per_seed": [
+              0.03999068265358607,
+              0.03762110432551967,
+              0.038630574379033514
+            ]
+          },
+          "neighbor_lowcoverage_fraction": {
+            "mean": 0.7129777777777778,
+            "sd": 0.013714622276881392,
+            "per_seed": [
+              0.7258222222222223,
+              0.6985333333333333,
+              0.7145777777777779
+            ]
+          },
+          "valid_neighbor_count": {
+            "mean": 15.0,
+            "sd": 0.0,
+            "per_seed": [
+              15.0,
+              15.0,
+              15.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

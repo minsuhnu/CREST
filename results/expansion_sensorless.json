@@ -1,0 +1,4772 @@
+[
+  {
+    "dataset": "sensorless",
+    "source_path": "/workspace/scratch/f0c1f05f714d/icbar_new/data/sensorless.npz",
+    "source_sha256": "5b4a0d159afe7dd45f958468bd62775590a3cbb30393031a376024440b669d82",
+    "source_rows": 58509,
+    "deduplicated_rows": 58509,
+    "features": 48,
+    "classes": 11,
+    "core_count": 512,
+    "scaler_count": 256,
+    "validation_count": 600,
+    "test_count": 1500,
+    "low_pool_count": 8192,
+    "requested_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "actual_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "partition_seed": 407,
+    "validation_seed": 408,
+    "test_seed": 409,
+    "scaler_seed": 410,
+    "memory_order": "random within class and proportional class interleaving",
+    "original_official_test": false,
+    "indices_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_indices.npz",
+    "indices_sha256": "7e3674204e4a0d91727e0b4e263df7f39430b331a5e5026ef8f8e53eeeee6555",
+    "seed": 1801,
+    "frozen_parameters": {
+      "partial": {
+        "parameter": 0.0,
+        "k": 63,
+        "accuracy": 0.38166666666666665,
+        "macro_f1": 0.3783537562448908,
+        "balanced_accuracy": 0.38166513621059067
+      },
+      "crest": {
+        "parameter": 0.03,
+        "k": 31,
+        "accuracy": 0.56,
+        "macro_f1": 0.5652811677870877,
+        "balanced_accuracy": 0.5601469237832875
+      },
+      "linear": {
+        "parameter": 0.03,
+        "k": 15,
+        "accuracy": 0.5133333333333333,
+        "macro_f1": 0.5170669549983437,
+        "balanced_accuracy": 0.5134374043464953
+      },
+      "fwpd": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.51,
+        "macro_f1": 0.5115317417170544,
+        "balanced_accuracy": 0.5107438016528927
+      },
+      "crest_logn": {
+        "parameter": 0.03,
+        "k": 31,
+        "accuracy": 0.56,
+        "macro_f1": 0.5652811677870877,
+        "balanced_accuracy": 0.5601469237832875
+      }
+    },
+    "freeze_record_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_1801_frozen.json",
+    "freeze_record_sha256": "6f351faf7e3ae325da7a992c6b627603af2fc40ddccf84668593b54169f1c368",
+    "predictions_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_1801_predictions.npz",
+    "predictions_sha256": "84649f56edab88ad43fb47f8c4480d9ce80af331a50f12d51fa9324bd94e1530",
+    "elapsed_seconds": 2.82448944799944,
+    "sweep": [
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.4533333333333333,
+          "macro_f1": 0.45042216383621925,
+          "balanced_accuracy": 0.4537802265074993
+        },
+        "test": {
+          "accuracy": 0.42333333333333334,
+          "macro_f1": 0.4263411472502034,
+          "balanced_accuracy": 0.4230893087161872
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.08161375661376,
+            "test_mean": 25.86746031746032
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.16698412698412696,
+            "test_mean": 0.1675026455026455
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04330821035242585,
+            "test_mean": 0.04368629658726788
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.455,
+          "macro_f1": 0.4582966040115441,
+          "balanced_accuracy": 0.4554025099479645
+        },
+        "test": {
+          "accuracy": 0.444,
+          "macro_f1": 0.44710111677636083,
+          "balanced_accuracy": 0.44381123384987703
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.094784946236558,
+            "test_mean": 25.882430107526883
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.21091397849462365,
+            "test_mean": 0.2118064516129032
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.035494188727230154,
+            "test_mean": 0.03571448016903734
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.46166666666666667,
+          "macro_f1": 0.46564156407766855,
+          "balanced_accuracy": 0.4620752984389348
+        },
+        "test": {
+          "accuracy": 0.45866666666666667,
+          "macro_f1": 0.4610165239151957,
+          "balanced_accuracy": 0.4585171162028182
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.184888888888892,
+            "test_mean": 25.99151111111111
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2763333333333334,
+            "test_mean": 0.2727111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02915092954619063,
+            "test_mean": 0.029254495217402778
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.505,
+          "macro_f1": 0.5070449938500535,
+          "balanced_accuracy": 0.5057239057239058
+        },
+        "test": {
+          "accuracy": 0.492,
+          "macro_f1": 0.4938297847256838,
+          "balanced_accuracy": 0.49178832116788324
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.444444444444446,
+            "test_mean": 26.262666666666668
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.4205555555555555,
+            "test_mean": 0.4151111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.020304262577038674,
+            "test_mean": 0.020505861104879942
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.02860387767736777,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.455,
+          "macro_f1": 0.4583953332978475,
+          "balanced_accuracy": 0.4554025099479645
+        },
+        "test": {
+          "accuracy": 0.44266666666666665,
+          "macro_f1": 0.4460283718842403,
+          "balanced_accuracy": 0.4424743354541551
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.092634408602148,
+            "test_mean": 25.880344086021505
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.21080645161290323,
+            "test_mean": 0.2117849462365591
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.035488113870704045,
+            "test_mean": 0.03571330800460231
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.4083333333333333,
+          "macro_f1": 0.40543434297043385,
+          "balanced_accuracy": 0.4087235996326905
+        },
+        "test": {
+          "accuracy": 0.392,
+          "macro_f1": 0.3895509391817797,
+          "balanced_accuracy": 0.39193079355166094
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.262804232804234,
+            "test_mean": 11.124772486772486
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.16812169312169312,
+            "test_mean": 0.16857142857142857
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05850115841500974,
+            "test_mean": 0.05891339273175235
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7005026455026455,
+            "test_mean": 0.7013121693121693
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5,
+          "macro_f1": 0.5036239686224389,
+          "balanced_accuracy": 0.5002448729721457
+        },
+        "test": {
+          "accuracy": 0.4886666666666667,
+          "macro_f1": 0.4921668005234134,
+          "balanced_accuracy": 0.48854365900308366
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.681075268817203,
+            "test_mean": 13.641892473118277
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2095698924731183,
+            "test_mean": 0.20776344086021503
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.050231883510626775,
+            "test_mean": 0.050454670539786736
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5923118279569892,
+            "test_mean": 0.5866021505376344
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.49,
+          "macro_f1": 0.4929810572296604,
+          "balanced_accuracy": 0.49032751760024484
+        },
+        "test": {
+          "accuracy": 0.4713333333333333,
+          "macro_f1": 0.472339999625415,
+          "balanced_accuracy": 0.4711834966235997
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 15.503444444444446,
+            "test_mean": 15.324088888888888
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2474444444444444,
+            "test_mean": 0.24635555555555552
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04723838474104802,
+            "test_mean": 0.047401199034187526
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.4957777777777778,
+            "test_mean": 0.49613333333333337
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5083333333333333,
+          "macro_f1": 0.5101630609342124,
+          "balanced_accuracy": 0.5090296908478728
+        },
+        "test": {
+          "accuracy": 0.49533333333333335,
+          "macro_f1": 0.49687118525178847,
+          "balanced_accuracy": 0.49513056715718806
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 25.330555555555556,
+            "test_mean": 24.964666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.4172222222222222,
+            "test_mean": 0.4086666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022644052220404977,
+            "test_mean": 0.023563846485999723
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.05722222222222222,
+            "test_mean": 0.06355555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.029428598104949546,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5016666666666667,
+          "macro_f1": 0.5047002619494599,
+          "balanced_accuracy": 0.5018977655341291
+        },
+        "test": {
+          "accuracy": 0.48533333333333334,
+          "macro_f1": 0.488759207225575,
+          "balanced_accuracy": 0.4852014130137788
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.585967741935484,
+            "test_mean": 13.541548387096773
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.20940860215053766,
+            "test_mean": 0.20744086021505373
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05039569861225543,
+            "test_mean": 0.05062629116639014
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5965053763440861,
+            "test_mean": 0.5910537634408602
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.38166666666666665,
+          "macro_f1": 0.3783537562448908,
+          "balanced_accuracy": 0.38166513621059067
+        },
+        "test": {
+          "accuracy": 0.4126666666666667,
+          "macro_f1": 0.4133236391967621,
+          "balanced_accuracy": 0.4125648932432959
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 7.262883597883597,
+            "test_mean": 7.159121693121694
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.17076719576719576,
+            "test_mean": 0.17107936507936505
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06253290284247624,
+            "test_mean": 0.06269419356376406
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8794444444444446,
+            "test_mean": 0.8804973544973546
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.56,
+          "macro_f1": 0.5652811677870877,
+          "balanced_accuracy": 0.5601469237832875
+        },
+        "test": {
+          "accuracy": 0.5166666666666667,
+          "macro_f1": 0.5215938170322519,
+          "balanced_accuracy": 0.5166331628869199
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 10.8747311827957,
+            "test_mean": 10.823483870967742
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.21526881720430108,
+            "test_mean": 0.21432258064516127
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05209682753489863,
+            "test_mean": 0.05226645961532029
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7297311827956989,
+            "test_mean": 0.7259569892473119
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5133333333333333,
+          "macro_f1": 0.5170669549983437,
+          "balanced_accuracy": 0.5134374043464953
+        },
+        "test": {
+          "accuracy": 0.5026666666666667,
+          "macro_f1": 0.5067963298693097,
+          "balanced_accuracy": 0.5025713337757133
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.260777777777779,
+            "test_mean": 13.19528888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.25,
+            "test_mean": 0.25128888888888884
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05056505397210518,
+            "test_mean": 0.05025151446428564
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5946666666666667,
+            "test_mean": 0.5913333333333334
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.51,
+          "macro_f1": 0.5115317417170544,
+          "balanced_accuracy": 0.5107438016528927
+        },
+        "test": {
+          "accuracy": 0.494,
+          "macro_f1": 0.4954314107616197,
+          "balanced_accuracy": 0.4937936687614661
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.99,
+            "test_mean": 24.655555555555562
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.4177777777777777,
+            "test_mean": 0.40977777777777774
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021980392226638893,
+            "test_mean": 0.023845762454904617
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.07444444444444444,
+            "test_mean": 0.08088888888888889
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.56,
+          "macro_f1": 0.5652811677870877,
+          "balanced_accuracy": 0.5601469237832875
+        },
+        "test": {
+          "accuracy": 0.5166666666666667,
+          "macro_f1": 0.5215938170322519,
+          "balanced_accuracy": 0.5166331628869199
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 10.8747311827957,
+            "test_mean": 10.82352688172043
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.21526881720430108,
+            "test_mean": 0.21432258064516127
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05209682753489863,
+            "test_mean": 0.05226543731106225
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7297311827956989,
+            "test_mean": 0.7259569892473119
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.42333333333333334,
+          "macro_f1": 0.42053774486438783,
+          "balanced_accuracy": 0.42366085093357825
+        },
+        "test": {
+          "accuracy": 0.43866666666666665,
+          "macro_f1": 0.4374765225586621,
+          "balanced_accuracy": 0.43851243217924196
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 5.093121693121693,
+            "test_mean": 5.012433862433862
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.17410052910052912,
+            "test_mean": 0.17966137566137566
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06403403101459382,
+            "test_mean": 0.0640442359952069
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9656349206349207,
+            "test_mean": 0.9664656084656085
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5766666666666667,
+          "macro_f1": 0.5834469839326242,
+          "balanced_accuracy": 0.5767064585246403
+        },
+        "test": {
+          "accuracy": 0.588,
+          "macro_f1": 0.5918687544043612,
+          "balanced_accuracy": 0.5878498380108513
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.05967741935484,
+            "test_mean": 9.071290322580644
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.22698924731182796,
+            "test_mean": 0.23470967741935483
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05126048486159053,
+            "test_mean": 0.0510085808320712
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8238709677419355,
+            "test_mean": 0.8189677419354839
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5883333333333334,
+          "macro_f1": 0.5931477583785106,
+          "balanced_accuracy": 0.5883685338230792
+        },
+        "test": {
+          "accuracy": 0.5473333333333333,
+          "macro_f1": 0.5490294279913089,
+          "balanced_accuracy": 0.5472159334868651
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 12.005333333333333,
+            "test_mean": 11.960444444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.26699999999999996,
+            "test_mean": 0.2687111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04964059308088488,
+            "test_mean": 0.04996496842900911
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6542222222222223,
+            "test_mean": 0.6490222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.515,
+          "macro_f1": 0.5178800534314454,
+          "balanced_accuracy": 0.5156718702173247
+        },
+        "test": {
+          "accuracy": 0.496,
+          "macro_f1": 0.4979976139787837,
+          "balanced_accuracy": 0.4958087747374995
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.721666666666668,
+            "test_mean": 24.34977777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.41944444444444445,
+            "test_mean": 0.4164444444444444
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02208170612083955,
+            "test_mean": 0.023524552289706964
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.09166666666666666,
+            "test_mean": 0.09955555555555554
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.0307873442869115,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5816666666666667,
+          "macro_f1": 0.587242272225033,
+          "balanced_accuracy": 0.5817569635751454
+        },
+        "test": {
+          "accuracy": 0.5833333333333334,
+          "macro_f1": 0.5869091048322974,
+          "balanced_accuracy": 0.5831902103907256
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.20763440860215,
+            "test_mean": 9.21331182795699
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.22795698924731178,
+            "test_mean": 0.23479569892473115
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.051027830956123205,
+            "test_mean": 0.05074888133554049
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8176881720430108,
+            "test_mean": 0.8133118279569893
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.42333333333333334,
+          "macro_f1": 0.4193104898077847,
+          "balanced_accuracy": 0.4232017141108049
+        },
+        "test": {
+          "accuracy": 0.43466666666666665,
+          "macro_f1": 0.43473312010226794,
+          "balanced_accuracy": 0.4345993208165815
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 4.0499206349206345,
+            "test_mean": 3.9853756613756612
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.18976190476190474,
+            "test_mean": 0.19448677248677246
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06527122061403973,
+            "test_mean": 0.06541540327778568
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9928042328042329,
+            "test_mean": 0.9933439153439153
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.6566666666666666,
+          "macro_f1": 0.6612206536462787,
+          "balanced_accuracy": 0.6564126109580655
+        },
+        "test": {
+          "accuracy": 0.6593333333333333,
+          "macro_f1": 0.6619954084406594,
+          "balanced_accuracy": 0.6592811975486943
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.213440860215053,
+            "test_mean": 8.202021505376345
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2564516129032258,
+            "test_mean": 0.2621720430107527
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.048682888018828564,
+            "test_mean": 0.04892265109926142
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8766129032258065,
+            "test_mean": 0.8732473118279571
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.6133333333333333,
+          "macro_f1": 0.6186053364097801,
+          "balanced_accuracy": 0.6134374043464953
+        },
+        "test": {
+          "accuracy": 0.5913333333333334,
+          "macro_f1": 0.5948110247156104,
+          "balanced_accuracy": 0.5912408759124088
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.361666666666666,
+            "test_mean": 11.374
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2946666666666667,
+            "test_mean": 0.28924444444444447
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.048153018414974214,
+            "test_mean": 0.048295275957716835
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6908888888888889,
+            "test_mean": 0.6832000000000001
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.52,
+          "macro_f1": 0.5215176816772316,
+          "balanced_accuracy": 0.5205999387817569
+        },
+        "test": {
+          "accuracy": 0.5066666666666667,
+          "macro_f1": 0.5075182047126376,
+          "balanced_accuracy": 0.5064893243295991
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.376666666666665,
+            "test_mean": 23.972888888888885
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.43111111111111106,
+            "test_mean": 0.4237777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021933651339366207,
+            "test_mean": 0.023319529364816845
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.11277777777777777,
+            "test_mean": 0.12177777777777778
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.031751500015244266,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.6466666666666666,
+          "macro_f1": 0.6521878666919285,
+          "balanced_accuracy": 0.6465870829507194
+        },
+        "test": {
+          "accuracy": 0.644,
+          "macro_f1": 0.6467043286901102,
+          "balanced_accuracy": 0.6439507787189195
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.46962365591398,
+            "test_mean": 8.487741935483871
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.25801075268817203,
+            "test_mean": 0.26243010752688173
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04812798820756456,
+            "test_mean": 0.04840070048615496
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8668817204301077,
+            "test_mean": 0.8621505376344085
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.405,
+          "macro_f1": 0.4031882295464214,
+          "balanced_accuracy": 0.4051729415365779
+        },
+        "test": {
+          "accuracy": 0.43133333333333335,
+          "macro_f1": 0.4305912013546008,
+          "balanced_accuracy": 0.4312814707834029
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 3.4171693121693125,
+            "test_mean": 3.354539682539682
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.20740740740740743,
+            "test_mean": 0.210031746031746
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06702792484293539,
+            "test_mean": 0.06733924423323737
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9991005291005293,
+            "test_mean": 0.9991851851851852
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.7583333333333333,
+          "macro_f1": 0.7618313866499812,
+          "balanced_accuracy": 0.7582491582491582
+        },
+        "test": {
+          "accuracy": 0.7213333333333334,
+          "macro_f1": 0.7236520906440089,
+          "balanced_accuracy": 0.721246926109528
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 7.871290322580646,
+            "test_mean": 7.889591397849462
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2991935483870968,
+            "test_mean": 0.3008387096774193
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04582590176213172,
+            "test_mean": 0.046210434730975865
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.910698924731183,
+            "test_mean": 0.9070752688172042
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.6933333333333334,
+          "macro_f1": 0.6964843864753033,
+          "balanced_accuracy": 0.6933578206305478
+        },
+        "test": {
+          "accuracy": 0.674,
+          "macro_f1": 0.6763999960092616,
+          "balanced_accuracy": 0.6739187712244818
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.306555555555555,
+            "test_mean": 11.298933333333334
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3403333333333333,
+            "test_mean": 0.33582222222222224
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.044646656417184405,
+            "test_mean": 0.044742892426252366
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7122222222222223,
+            "test_mean": 0.7067555555555556
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5383333333333333,
+          "macro_f1": 0.5393488123022094,
+          "balanced_accuracy": 0.538904193449648
+        },
+        "test": {
+          "accuracy": 0.5166666666666667,
+          "macro_f1": 0.5165247957552307,
+          "balanced_accuracy": 0.5165014247238379
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.013333333333332,
+            "test_mean": 23.627555555555553
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.44333333333333336,
+            "test_mean": 0.4315555555555555
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02159024459568577,
+            "test_mean": 0.02281718138098303
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.1361111111111111,
+            "test_mean": 0.14488888888888887
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.0328258940213336,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.755,
+          "macro_f1": 0.7578036682577959,
+          "balanced_accuracy": 0.7549739822467095
+        },
+        "test": {
+          "accuracy": 0.71,
+          "macro_f1": 0.7123922824687378,
+          "balanced_accuracy": 0.7099369608493696
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.297473118279571,
+            "test_mean": 8.301655913978495
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2982795698924732,
+            "test_mean": 0.3003225806451613
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04508775444841513,
+            "test_mean": 0.04548352518100893
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8951612903225807,
+            "test_mean": 0.891763440860215
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.39166666666666666,
+          "macro_f1": 0.3878527194785945,
+          "balanced_accuracy": 0.3917661463116009
+        },
+        "test": {
+          "accuracy": 0.42133333333333334,
+          "macro_f1": 0.41951375240630423,
+          "balanced_accuracy": 0.42135231663999373
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 2.932116402116402,
+            "test_mean": 2.875089947089948
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.22338624338624338,
+            "test_mean": 0.22604232804232804
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0685115861735016,
+            "test_mean": 0.06860954627284298
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9998677248677249,
+            "test_mean": 0.9998730158730159
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.79,
+          "macro_f1": 0.7904981952499291,
+          "balanced_accuracy": 0.7899908172635446
+        },
+        "test": {
+          "accuracy": 0.7826666666666666,
+          "macro_f1": 0.7825818819802948,
+          "balanced_accuracy": 0.7826173933408799
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 7.851290322580645,
+            "test_mean": 7.879935483870967
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3436559139784946,
+            "test_mean": 0.35137634408602153
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0421472515021601,
+            "test_mean": 0.04243783586095738
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9325806451612902,
+            "test_mean": 0.9281505376344085
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.725,
+          "macro_f1": 0.7256863819951849,
+          "balanced_accuracy": 0.7249158249158248
+        },
+        "test": {
+          "accuracy": 0.7193333333333334,
+          "macro_f1": 0.7193270112012699,
+          "balanced_accuracy": 0.7192659744720715
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.349444444444444,
+            "test_mean": 11.439244444444446
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.38622222222222224,
+            "test_mean": 0.3884
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.040306460750599696,
+            "test_mean": 0.03999068265358607
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.735,
+            "test_mean": 0.7258222222222223
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.5483333333333333,
+          "macro_f1": 0.5479468611224697,
+          "balanced_accuracy": 0.5490358126721764
+        },
+        "test": {
+          "accuracy": 0.526,
+          "macro_f1": 0.5264699599202831,
+          "balanced_accuracy": 0.5258206799640891
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.619444444444444,
+            "test_mean": 23.195555555555558
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.45166666666666666,
+            "test_mean": 0.4402222222222222
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021808415901226303,
+            "test_mean": 0.022750987724814976
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.1611111111111111,
+            "test_mean": 0.17311111111111108
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 31,
+        "effective_parameter": 0.03395011923546514,
+        "fwpd_diameter": 3.9632655045062575,
+        "validation": {
+          "accuracy": 0.785,
+          "macro_f1": 0.7859231916038705,
+          "balanced_accuracy": 0.7851239669421488
+        },
+        "test": {
+          "accuracy": 0.7746666666666666,
+          "macro_f1": 0.774821773728289,
+          "balanced_accuracy": 0.774591123775323
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.350752688172044,
+            "test_mean": 8.36625806451613
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3435483870967742,
+            "test_mean": 0.34997849462365593
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.041258870851929474,
+            "test_mean": 0.04166784902445732
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9152688172043012,
+            "test_mean": 0.9110752688172042
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 31.0,
+            "test_mean": 31.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "dataset": "sensorless",
+    "source_path": "/workspace/scratch/f0c1f05f714d/icbar_new/data/sensorless.npz",
+    "source_sha256": "5b4a0d159afe7dd45f958468bd62775590a3cbb30393031a376024440b669d82",
+    "source_rows": 58509,
+    "deduplicated_rows": 58509,
+    "features": 48,
+    "classes": 11,
+    "core_count": 512,
+    "scaler_count": 256,
+    "validation_count": 600,
+    "test_count": 1500,
+    "low_pool_count": 8192,
+    "requested_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "actual_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "partition_seed": 407,
+    "validation_seed": 408,
+    "test_seed": 409,
+    "scaler_seed": 410,
+    "memory_order": "random within class and proportional class interleaving",
+    "original_official_test": false,
+    "indices_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_indices.npz",
+    "indices_sha256": "7e3674204e4a0d91727e0b4e263df7f39430b331a5e5026ef8f8e53eeeee6555",
+    "seed": 1802,
+    "frozen_parameters": {
+      "partial": {
+        "parameter": 0.0,
+        "k": 63,
+        "accuracy": 0.42333333333333334,
+        "macro_f1": 0.4325444818469771,
+        "balanced_accuracy": 0.4235996326905418
+      },
+      "crest": {
+        "parameter": 0.1,
+        "k": 7,
+        "accuracy": 0.5366666666666666,
+        "macro_f1": 0.5406810934385844,
+        "balanced_accuracy": 0.536883991429446
+      },
+      "linear": {
+        "parameter": 0.03,
+        "k": 15,
+        "accuracy": 0.5216666666666666,
+        "macro_f1": 0.5289166642246405,
+        "balanced_accuracy": 0.5219467401285584
+      },
+      "fwpd": {
+        "parameter": 0.3,
+        "k": 7,
+        "accuracy": 0.53,
+        "macro_f1": 0.532374143083366,
+        "balanced_accuracy": 0.5302112029384756
+      },
+      "crest_logn": {
+        "parameter": 0.1,
+        "k": 7,
+        "accuracy": 0.5366666666666666,
+        "macro_f1": 0.5406810934385844,
+        "balanced_accuracy": 0.536883991429446
+      }
+    },
+    "freeze_record_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_1802_frozen.json",
+    "freeze_record_sha256": "f4d8522e332f676dd3d5f99c35967c4eb9f293bb56f2166c63463e697c9abee9",
+    "predictions_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_1802_predictions.npz",
+    "predictions_sha256": "2ef57ddcab1b8d3a0109af423d2c8f2e175b6ccda1d904aceef35506232d1a3c",
+    "elapsed_seconds": 4.748694059000627,
+    "sweep": [
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.4683333333333333,
+          "macro_f1": 0.4694189608513993,
+          "balanced_accuracy": 0.4685950413223141
+        },
+        "test": {
+          "accuracy": 0.452,
+          "macro_f1": 0.45372680147804106,
+          "balanced_accuracy": 0.45180822826808237
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.10325396825397,
+            "test_mean": 26.155417989417987
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.1679365079365079,
+            "test_mean": 0.16811640211640214
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.041813559350828644,
+            "test_mean": 0.0421032709419412
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5233333333333333,
+          "macro_f1": 0.5261865435728171,
+          "balanced_accuracy": 0.5237220691766146
+        },
+        "test": {
+          "accuracy": 0.51,
+          "macro_f1": 0.5119920154620932,
+          "balanced_accuracy": 0.5098169327452281
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.20738095238095,
+            "test_mean": 26.31361904761905
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.35357142857142854,
+            "test_mean": 0.35247619047619044
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023079683913272763,
+            "test_mean": 0.023310503553953907
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.4766666666666667,
+          "macro_f1": 0.4784959972205719,
+          "balanced_accuracy": 0.47707376798285883
+        },
+        "test": {
+          "accuracy": 0.4686666666666667,
+          "macro_f1": 0.4699955982396197,
+          "balanced_accuracy": 0.4685048206409305
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.20733333333333,
+            "test_mean": 26.292
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2693333333333333,
+            "test_mean": 0.2717777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02807421424736579,
+            "test_mean": 0.02826008083290524
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5183333333333333,
+          "macro_f1": 0.5179021633198854,
+          "balanced_accuracy": 0.5187940006121824
+        },
+        "test": {
+          "accuracy": 0.5106666666666667,
+          "macro_f1": 0.5120234652699631,
+          "balanced_accuracy": 0.5105048987079901
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.418333333333333,
+            "test_mean": 26.527523809523807
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3507142857142857,
+            "test_mean": 0.3487619047619047
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023060251984390476,
+            "test_mean": 0.023400652673095466
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.09534625892455924,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.52,
+          "macro_f1": 0.5225344624566929,
+          "balanced_accuracy": 0.5203856749311294
+        },
+        "test": {
+          "accuracy": 0.5113333333333333,
+          "macro_f1": 0.5129012760231357,
+          "balanced_accuracy": 0.5111587103321753
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.197142857142858,
+            "test_mean": 26.30342857142857
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3526190476190476,
+            "test_mean": 0.3525714285714286
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02310396117158234,
+            "test_mean": 0.02331176681248915
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.42833333333333334,
+          "macro_f1": 0.43093698733948355,
+          "balanced_accuracy": 0.4288031833486379
+        },
+        "test": {
+          "accuracy": 0.432,
+          "macro_f1": 0.436790077157399,
+          "balanced_accuracy": 0.4318181818181818
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.635555555555557,
+            "test_mean": 11.730190476190476
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.16933862433862434,
+            "test_mean": 0.1688359788359788
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05521215989476159,
+            "test_mean": 0.055553413059345635
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6922222222222223,
+            "test_mean": 0.6895661375661375
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5233333333333333,
+          "macro_f1": 0.5277607367547851,
+          "balanced_accuracy": 0.5237220691766147
+        },
+        "test": {
+          "accuracy": 0.5126666666666667,
+          "macro_f1": 0.513889012413865,
+          "balanced_accuracy": 0.5124809711542215
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.795952380952382,
+            "test_mean": 24.952476190476194
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3528571428571428,
+            "test_mean": 0.34961904761904755
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02473042213801472,
+            "test_mean": 0.024830633396371486
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.07547619047619046,
+            "test_mean": 0.07209523809523809
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5166666666666667,
+          "macro_f1": 0.5235617989055368,
+          "balanced_accuracy": 0.5168962350780532
+        },
+        "test": {
+          "accuracy": 0.49933333333333335,
+          "macro_f1": 0.5034405629489832,
+          "balanced_accuracy": 0.4991851750653812
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 16.490222222222226,
+            "test_mean": 16.582666666666668
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.25833333333333336,
+            "test_mean": 0.25386666666666663
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04195945639163256,
+            "test_mean": 0.04264819238781929
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.4573333333333333,
+            "test_mean": 0.4568888888888889
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5216666666666666,
+          "macro_f1": 0.5223787010101806,
+          "balanced_accuracy": 0.5219773492500767
+        },
+        "test": {
+          "accuracy": 0.5113333333333333,
+          "macro_f1": 0.5131579067032142,
+          "balanced_accuracy": 0.511168468714626
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.58,
+            "test_mean": 24.696380952380956
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.34285714285714275,
+            "test_mean": 0.3396190476190476
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.026648750807202998,
+            "test_mean": 0.02706678562877434
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.09023809523809523,
+            "test_mean": 0.09028571428571427
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.0980953270164985,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.52,
+          "macro_f1": 0.5244165627564054,
+          "balanced_accuracy": 0.5203856749311295
+        },
+        "test": {
+          "accuracy": 0.5133333333333333,
+          "macro_f1": 0.5144486250120548,
+          "balanced_accuracy": 0.5131494203520824
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.720714285714283,
+            "test_mean": 24.85380952380952
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3526190476190476,
+            "test_mean": 0.3498095238095238
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024945372859725642,
+            "test_mean": 0.025010230872425297
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.07904761904761903,
+            "test_mean": 0.07714285714285712
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.42333333333333334,
+          "macro_f1": 0.4325444818469771,
+          "balanced_accuracy": 0.4235996326905418
+        },
+        "test": {
+          "accuracy": 0.42933333333333334,
+          "macro_f1": 0.4350502300518045,
+          "balanced_accuracy": 0.429256606424919
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 7.538121693121693,
+            "test_mean": 7.613428571428571
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.17304232804232803,
+            "test_mean": 0.17251851851851852
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.059198693964216446,
+            "test_mean": 0.05965498324676796
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8751587301587301,
+            "test_mean": 0.8730052910052911
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5366666666666666,
+          "macro_f1": 0.5406810934385844,
+          "balanced_accuracy": 0.536883991429446
+        },
+        "test": {
+          "accuracy": 0.51,
+          "macro_f1": 0.513118354175493,
+          "balanced_accuracy": 0.5098218119364535
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.22047619047619,
+            "test_mean": 24.330761904761903
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3578571428571428,
+            "test_mean": 0.3512380952380952
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02500925149369453,
+            "test_mean": 0.02534704831047427
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.10666666666666666,
+            "test_mean": 0.1057142857142857
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5216666666666666,
+          "macro_f1": 0.5289166642246405,
+          "balanced_accuracy": 0.5219467401285584
+        },
+        "test": {
+          "accuracy": 0.5046666666666667,
+          "macro_f1": 0.511535171631507,
+          "balanced_accuracy": 0.5045376478394942
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 14.281111111111112,
+            "test_mean": 14.434266666666668
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.25677777777777777,
+            "test_mean": 0.2538666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.045293527357280254,
+            "test_mean": 0.045489141850670184
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5542222222222222,
+            "test_mean": 0.5511111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.53,
+          "macro_f1": 0.532374143083366,
+          "balanced_accuracy": 0.5302112029384756
+        },
+        "test": {
+          "accuracy": 0.526,
+          "macro_f1": 0.5281246723777211,
+          "balanced_accuracy": 0.5258694718763418
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.09809523809524,
+            "test_mean": 24.186666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3469047619047618,
+            "test_mean": 0.3429523809523809
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.026983810297790026,
+            "test_mean": 0.02732867196610286
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.11476190476190477,
+            "test_mean": 0.116
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5366666666666666,
+          "macro_f1": 0.5406810934385844,
+          "balanced_accuracy": 0.536883991429446
+        },
+        "test": {
+          "accuracy": 0.51,
+          "macro_f1": 0.513118354175493,
+          "balanced_accuracy": 0.5098218119364535
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.22047619047619,
+            "test_mean": 24.330761904761903
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3578571428571428,
+            "test_mean": 0.3512380952380952
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02500925149369453,
+            "test_mean": 0.02534704831047427
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.10666666666666666,
+            "test_mean": 0.1057142857142857
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.4633333333333333,
+          "macro_f1": 0.4690889181789629,
+          "balanced_accuracy": 0.46354453627180897
+        },
+        "test": {
+          "accuracy": 0.42933333333333334,
+          "macro_f1": 0.4346426964730161,
+          "balanced_accuracy": 0.4293200359108474
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 5.205899470899471,
+            "test_mean": 5.215280423280423
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.18195767195767193,
+            "test_mean": 0.18143915343915343
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06154243524112399,
+            "test_mean": 0.06194185716765268
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9661640211640212,
+            "test_mean": 0.9660846560846561
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5366666666666666,
+          "macro_f1": 0.541094653596625,
+          "balanced_accuracy": 0.536883991429446
+        },
+        "test": {
+          "accuracy": 0.5286666666666666,
+          "macro_f1": 0.5309518372209827,
+          "balanced_accuracy": 0.5285335102853351
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.486428571428572,
+            "test_mean": 23.52257142857143
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.35928571428571426,
+            "test_mean": 0.3589523809523809
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02519125063282748,
+            "test_mean": 0.025340613499106397
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.14857142857142858,
+            "test_mean": 0.15266666666666664
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5816666666666667,
+          "macro_f1": 0.5895045817709283,
+          "balanced_accuracy": 0.5819100091827365
+        },
+        "test": {
+          "accuracy": 0.5493333333333333,
+          "macro_f1": 0.5551614186890059,
+          "balanced_accuracy": 0.549313985713728
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 12.878555555555556,
+            "test_mean": 12.953866666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2706666666666666,
+            "test_mean": 0.2669777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.045719546770883926,
+            "test_mean": 0.04685831970406902
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6172222222222223,
+            "test_mean": 0.6167111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.54,
+          "macro_f1": 0.5428043599675139,
+          "balanced_accuracy": 0.5403122130394858
+        },
+        "test": {
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.5351794627800041,
+          "balanced_accuracy": 0.5332126546703618
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.70357142857143,
+            "test_mean": 23.68657142857143
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3526190476190476,
+            "test_mean": 0.3497142857142857
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.026857432575807683,
+            "test_mean": 0.02712025167704338
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.13738095238095235,
+            "test_mean": 0.144
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.10262448095637167,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5266666666666666,
+          "macro_f1": 0.5309735459830164,
+          "balanced_accuracy": 0.5268748086929905
+        },
+        "test": {
+          "accuracy": 0.526,
+          "macro_f1": 0.5278110722146895,
+          "balanced_accuracy": 0.525854834302666
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.658095238095235,
+            "test_mean": 23.754095238095235
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3583333333333333,
+            "test_mean": 0.35790476190476184
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025033577980828427,
+            "test_mean": 0.02520257246334638
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.13952380952380952,
+            "test_mean": 0.14076190476190473
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.44333333333333336,
+          "macro_f1": 0.44333008372431143,
+          "balanced_accuracy": 0.4430058157330885
+        },
+        "test": {
+          "accuracy": 0.44533333333333336,
+          "macro_f1": 0.4500462046970179,
+          "balanced_accuracy": 0.4454750380576915
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 4.161111111111111,
+            "test_mean": 4.1727936507936505
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.1955291005291005,
+            "test_mean": 0.19520634920634916
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06209082964551513,
+            "test_mean": 0.062428532248451594
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9933597883597886,
+            "test_mean": 0.9927407407407409
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5266666666666666,
+          "macro_f1": 0.5307939389504663,
+          "balanced_accuracy": 0.5269666360575451
+        },
+        "test": {
+          "accuracy": 0.546,
+          "macro_f1": 0.5478159529546066,
+          "balanced_accuracy": 0.5458692767086929
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.716190476190476,
+            "test_mean": 22.83495238095238
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3626190476190476,
+            "test_mean": 0.3697142857142856
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02552218357677616,
+            "test_mean": 0.025286430139804167
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.19476190476190477,
+            "test_mean": 0.194
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.605,
+          "macro_f1": 0.606869753857847,
+          "balanced_accuracy": 0.6050198959289869
+        },
+        "test": {
+          "accuracy": 0.59,
+          "macro_f1": 0.5951701885280148,
+          "balanced_accuracy": 0.5899576486201646
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 12.224555555555556,
+            "test_mean": 12.292044444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.29644444444444445,
+            "test_mean": 0.2929777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04453873939894967,
+            "test_mean": 0.04531716196801927
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6543333333333333,
+            "test_mean": 0.6536444444444446
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5366666666666666,
+          "macro_f1": 0.5401110865595812,
+          "balanced_accuracy": 0.536883991429446
+        },
+        "test": {
+          "accuracy": 0.5526666666666666,
+          "macro_f1": 0.5541148589848297,
+          "balanced_accuracy": 0.5525391311136266
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.24452380952381,
+            "test_mean": 23.208666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3630952380952381,
+            "test_mean": 0.36190476190476195
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02639212255321798,
+            "test_mean": 0.026631242365886768
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.16547619047619047,
+            "test_mean": 0.1722857142857143
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.10583833338414757,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5183333333333333,
+          "macro_f1": 0.5223363643113061,
+          "balanced_accuracy": 0.5186715641261096
+        },
+        "test": {
+          "accuracy": 0.538,
+          "macro_f1": 0.5389327724372104,
+          "balanced_accuracy": 0.5378576447168117
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.213809523809523,
+            "test_mean": 23.349523809523813
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.35952380952380947,
+            "test_mean": 0.3680952380952381
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025246190151997975,
+            "test_mean": 0.02486216353146093
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.16785714285714284,
+            "test_mean": 0.16704761904761903
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.48,
+          "macro_f1": 0.4805009831099519,
+          "balanced_accuracy": 0.4798898071625344
+        },
+        "test": {
+          "accuracy": 0.44133333333333336,
+          "macro_f1": 0.44327931682446325,
+          "balanced_accuracy": 0.44130332956009216
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 3.514391534391534,
+            "test_mean": 3.5214708994708994
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2149206349206349,
+            "test_mean": 0.21540740740740738
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06318056854621444,
+            "test_mean": 0.06322606671171845
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9988624338624338,
+            "test_mean": 0.9989206349206349
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5433333333333333,
+          "macro_f1": 0.5478768795937352,
+          "balanced_accuracy": 0.5435873890419345
+        },
+        "test": {
+          "accuracy": 0.5526666666666666,
+          "macro_f1": 0.5548439192493807,
+          "balanced_accuracy": 0.5525293727311762
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.103809523809524,
+            "test_mean": 22.028190476190478
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.37333333333333324,
+            "test_mean": 0.3835238095238095
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025134043373788398,
+            "test_mean": 0.024969579756437318
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.23428571428571426,
+            "test_mean": 0.24438095238095237
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.6916666666666667,
+          "macro_f1": 0.6954184572783991,
+          "balanced_accuracy": 0.6918579736761555
+        },
+        "test": {
+          "accuracy": 0.652,
+          "macro_f1": 0.654787143210159,
+          "balanced_accuracy": 0.6519428939458995
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 12.096555555555556,
+            "test_mean": 12.121822222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.34266666666666673,
+            "test_mean": 0.3359555555555556
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.041303874600264766,
+            "test_mean": 0.042000457094444166
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6780000000000002,
+            "test_mean": 0.6791555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.57,
+          "macro_f1": 0.5722721027277579,
+          "balanced_accuracy": 0.5701561065197429
+        },
+        "test": {
+          "accuracy": 0.5673333333333334,
+          "macro_f1": 0.5682792488692091,
+          "balanced_accuracy": 0.5672157383192161
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.784761904761904,
+            "test_mean": 22.722190476190473
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.38095238095238093,
+            "test_mean": 0.38
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025590061563111485,
+            "test_mean": 0.025895301976906402
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.19404761904761902,
+            "test_mean": 0.20352380952380947
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1094196467377787,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.5367015381281779,
+          "balanced_accuracy": 0.5335169880624426
+        },
+        "test": {
+          "accuracy": 0.548,
+          "macro_f1": 0.5491017628957632,
+          "balanced_accuracy": 0.5478599867285999
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.871190476190478,
+            "test_mean": 22.878666666666668
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3702380952380952,
+            "test_mean": 0.3783809523809524
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024697008983986014,
+            "test_mean": 0.02456015726427237
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.1919047619047619,
+            "test_mean": 0.19876190476190475
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.43666666666666665,
+          "macro_f1": 0.4339896427690556,
+          "balanced_accuracy": 0.43642485460667274
+        },
+        "test": {
+          "accuracy": 0.42133333333333334,
+          "macro_f1": 0.42054488255513633,
+          "balanced_accuracy": 0.42134743744876846
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 2.946719576719577,
+            "test_mean": 2.9414391534391533
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23074074074074077,
+            "test_mean": 0.23227513227513225
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06546172949687513,
+            "test_mean": 0.06588392703243033
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9998148148148148,
+            "test_mean": 0.999915343915344
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5583333333333333,
+          "macro_f1": 0.5600109949359161,
+          "balanced_accuracy": 0.558647076828895
+        },
+        "test": {
+          "accuracy": 0.5786666666666667,
+          "macro_f1": 0.5813916988559223,
+          "balanced_accuracy": 0.5785452203442757
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 21.45,
+            "test_mean": 21.34704761904762
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3935714285714285,
+            "test_mean": 0.3979047619047619
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024545708941295742,
+            "test_mean": 0.02486514497140334
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.27738095238095234,
+            "test_mean": 0.2898095238095238
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.7383333333333333,
+          "macro_f1": 0.7405176496336559,
+          "balanced_accuracy": 0.7384756657483931
+        },
+        "test": {
+          "accuracy": 0.7273333333333334,
+          "macro_f1": 0.7278286868991642,
+          "balanced_accuracy": 0.7272532105078262
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 12.178222222222221,
+            "test_mean": 12.225422222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3907777777777778,
+            "test_mean": 0.39071111111111106
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.03717301490985685,
+            "test_mean": 0.03762110432551967
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6983333333333334,
+            "test_mean": 0.6985333333333333
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5683333333333334,
+          "macro_f1": 0.5715741206028946,
+          "balanced_accuracy": 0.5684726048362412
+        },
+        "test": {
+          "accuracy": 0.5886666666666667,
+          "macro_f1": 0.5895782896737218,
+          "balanced_accuracy": 0.5885329247823882
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.327380952380953,
+            "test_mean": 22.293238095238095
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.39666666666666667,
+            "test_mean": 0.39895238095238095
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02494461022849594,
+            "test_mean": 0.025134036728136598
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.22428571428571425,
+            "test_mean": 0.23247619047619045
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.1,
+        "frozen_k": 7,
+        "effective_parameter": 0.11316706411821716,
+        "fwpd_diameter": 4.011178096131467,
+        "validation": {
+          "accuracy": 0.5516666666666666,
+          "macro_f1": 0.5548425324593468,
+          "balanced_accuracy": 0.5519130700948883
+        },
+        "test": {
+          "accuracy": 0.5633333333333334,
+          "macro_f1": 0.5656860662246104,
+          "balanced_accuracy": 0.5631952847495999
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.640952380952378,
+            "test_mean": 22.54352380952381
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.38499999999999995,
+            "test_mean": 0.3864761904761904
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023883362517559105,
+            "test_mean": 0.02422955985367298
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.2119047619047619,
+            "test_mean": 0.22428571428571425
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "dataset": "sensorless",
+    "source_path": "/workspace/scratch/f0c1f05f714d/icbar_new/data/sensorless.npz",
+    "source_sha256": "5b4a0d159afe7dd45f958468bd62775590a3cbb30393031a376024440b669d82",
+    "source_rows": 58509,
+    "deduplicated_rows": 58509,
+    "features": 48,
+    "classes": 11,
+    "core_count": 512,
+    "scaler_count": 256,
+    "validation_count": 600,
+    "test_count": 1500,
+    "low_pool_count": 8192,
+    "requested_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "actual_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "partition_seed": 407,
+    "validation_seed": 408,
+    "test_seed": 409,
+    "scaler_seed": 410,
+    "memory_order": "random within class and proportional class interleaving",
+    "original_official_test": false,
+    "indices_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_indices.npz",
+    "indices_sha256": "7e3674204e4a0d91727e0b4e263df7f39430b331a5e5026ef8f8e53eeeee6555",
+    "seed": 1803,
+    "frozen_parameters": {
+      "partial": {
+        "parameter": 0.0,
+        "k": 63,
+        "accuracy": 0.46,
+        "macro_f1": 0.45925853076197837,
+        "balanced_accuracy": 0.4597183960820324
+      },
+      "crest": {
+        "parameter": 0.03,
+        "k": 15,
+        "accuracy": 0.5433333333333333,
+        "macro_f1": 0.5496970524971334,
+        "balanced_accuracy": 0.5434343434343435
+      },
+      "linear": {
+        "parameter": 0.03,
+        "k": 7,
+        "accuracy": 0.5466666666666666,
+        "macro_f1": 0.5499077222795434,
+        "balanced_accuracy": 0.5465258647076828
+      },
+      "fwpd": {
+        "parameter": 0.3,
+        "k": 7,
+        "accuracy": 0.5333333333333333,
+        "macro_f1": 0.5371404155759856,
+        "balanced_accuracy": 0.5335782063054791
+      },
+      "crest_logn": {
+        "parameter": 0.03,
+        "k": 15,
+        "accuracy": 0.5433333333333333,
+        "macro_f1": 0.5496970524971334,
+        "balanced_accuracy": 0.5434343434343435
+      }
+    },
+    "freeze_record_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_1803_frozen.json",
+    "freeze_record_sha256": "d3de25e6a65ac18d592e19ba57c7c272e1042e92d387e17d078ac28b6dd532a3",
+    "predictions_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_sensorless_1803_predictions.npz",
+    "predictions_sha256": "4cbce8e13f4da0e06e5844c46c712d4b5519c30839248d0a0ff889ab7537d923",
+    "elapsed_seconds": 2.7959174330007954,
+    "sweep": [
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.44666666666666666,
+          "macro_f1": 0.44759398044142995,
+          "balanced_accuracy": 0.4469237832874197
+        },
+        "test": {
+          "accuracy": 0.436,
+          "macro_f1": 0.4393752604002124,
+          "balanced_accuracy": 0.43576544751941915
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 25.73637566137566,
+            "test_mean": 25.83847619047619
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.16915343915343914,
+            "test_mean": 0.16747089947089946
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04238574806502257,
+            "test_mean": 0.042735575725161845
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.47,
+          "macro_f1": 0.4761646965567721,
+          "balanced_accuracy": 0.4700948882767065
+        },
+        "test": {
+          "accuracy": 0.494,
+          "macro_f1": 0.49578989883523084,
+          "balanced_accuracy": 0.4938522190561692
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 25.715,
+            "test_mean": 25.83555555555555
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.27366666666666667,
+            "test_mean": 0.27422222222222226
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.028719399512641956,
+            "test_mean": 0.02873888489339087
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5216666666666666,
+          "macro_f1": 0.5234572230906038,
+          "balanced_accuracy": 0.5217936945209672
+        },
+        "test": {
+          "accuracy": 0.5066666666666667,
+          "macro_f1": 0.5056632677838652,
+          "balanced_accuracy": 0.5065234786681759
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 25.906190476190478,
+            "test_mean": 26.050476190476193
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3552380952380952,
+            "test_mean": 0.34819047619047616
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023751998293169197,
+            "test_mean": 0.02363314397029934
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5266666666666666,
+          "macro_f1": 0.5278638012319427,
+          "balanced_accuracy": 0.5269054178145087
+        },
+        "test": {
+          "accuracy": 0.508,
+          "macro_f1": 0.5076183576980224,
+          "balanced_accuracy": 0.5078701354463484
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 26.14666666666667,
+            "test_mean": 26.287714285714284
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3516666666666666,
+            "test_mean": 0.348
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023881940419918722,
+            "test_mean": 0.023661409982435763
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.02860387767736777,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.47,
+          "macro_f1": 0.4761221114770265,
+          "balanced_accuracy": 0.4700948882767065
+        },
+        "test": {
+          "accuracy": 0.494,
+          "macro_f1": 0.4958542169143845,
+          "balanced_accuracy": 0.4938570982473945
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 25.712666666666667,
+            "test_mean": 25.832044444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.27377777777777773,
+            "test_mean": 0.27426666666666666
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.028723433568245835,
+            "test_mean": 0.028736347031262183
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.4533333333333333,
+          "macro_f1": 0.45531444038825397,
+          "balanced_accuracy": 0.4532598714416896
+        },
+        "test": {
+          "accuracy": 0.41933333333333334,
+          "macro_f1": 0.42000035913830447,
+          "balanced_accuracy": 0.41935672742886143
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.335925925925926,
+            "test_mean": 11.411989417989417
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.17185185185185187,
+            "test_mean": 0.16696296296296295
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0557579869441885,
+            "test_mean": 0.055626636193542876
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.694973544973545,
+            "test_mean": 0.6946560846560846
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5133333333333333,
+          "macro_f1": 0.5186556795586786,
+          "balanced_accuracy": 0.5137128864401591
+        },
+        "test": {
+          "accuracy": 0.526,
+          "macro_f1": 0.5277569138440087,
+          "balanced_accuracy": 0.5258841094500175
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.339111111111112,
+            "test_mean": 13.626533333333334
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.25388888888888883,
+            "test_mean": 0.25088888888888894
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04556302449603875,
+            "test_mean": 0.04502042535212305
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6042222222222222,
+            "test_mean": 0.5937777777777777
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5166666666666667,
+          "macro_f1": 0.5220201434918177,
+          "balanced_accuracy": 0.5164983164983163
+        },
+        "test": {
+          "accuracy": 0.5226666666666666,
+          "macro_f1": 0.5231409548774901,
+          "balanced_accuracy": 0.5226296889027675
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 16.300238095238097,
+            "test_mean": 16.79590476190476
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3138095238095238,
+            "test_mean": 0.31066666666666665
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04004384653509727,
+            "test_mean": 0.0403668766649706
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.44928571428571423,
+            "test_mean": 0.43276190476190474
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.52,
+          "macro_f1": 0.5223918470033188,
+          "balanced_accuracy": 0.5201101928374656
+        },
+        "test": {
+          "accuracy": 0.5113333333333333,
+          "macro_f1": 0.5112731329787671,
+          "balanced_accuracy": 0.5111879854795269
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 24.322142857142858,
+            "test_mean": 24.564285714285717
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3438095238095238,
+            "test_mean": 0.33971428571428564
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.027121950028286802,
+            "test_mean": 0.02710713150653811
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.08952380952380952,
+            "test_mean": 0.0839047619047619
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.029428598104949546,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5133333333333333,
+          "macro_f1": 0.5184063983082323,
+          "balanced_accuracy": 0.5137434955616773
+        },
+        "test": {
+          "accuracy": 0.528,
+          "macro_f1": 0.5295835744047666,
+          "balanced_accuracy": 0.5278943362348257
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.206444444444445,
+            "test_mean": 13.493422222222224
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.25388888888888883,
+            "test_mean": 0.25044444444444447
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04579125748823087,
+            "test_mean": 0.04523174006905821
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6101111111111112,
+            "test_mean": 0.5998666666666667
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.46,
+          "macro_f1": 0.45925853076197837,
+          "balanced_accuracy": 0.4597183960820324
+        },
+        "test": {
+          "accuracy": 0.44333333333333336,
+          "macro_f1": 0.44042002205652186,
+          "balanced_accuracy": 0.44333307310980125
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 7.40637566137566,
+            "test_mean": 7.472761904761905
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.1762169312169312,
+            "test_mean": 0.17383068783068778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.05909993552026296,
+            "test_mean": 0.05900798422634286
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.877910052910053,
+            "test_mean": 0.8767301587301587
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5433333333333333,
+          "macro_f1": 0.5496970524971334,
+          "balanced_accuracy": 0.5434343434343435
+        },
+        "test": {
+          "accuracy": 0.5433333333333333,
+          "macro_f1": 0.5453221582805993,
+          "balanced_accuracy": 0.5432589094031773
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.279777777777777,
+            "test_mean": 11.416222222222224
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.26699999999999996,
+            "test_mean": 0.2635111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04553984287215603,
+            "test_mean": 0.04505195651153723
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7137777777777777,
+            "test_mean": 0.7095111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5466666666666666,
+          "macro_f1": 0.5499077222795434,
+          "balanced_accuracy": 0.5465258647076828
+        },
+        "test": {
+          "accuracy": 0.5286666666666666,
+          "macro_f1": 0.5308926104769839,
+          "balanced_accuracy": 0.5286018189624887
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 14.930952380952382,
+            "test_mean": 15.511333333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3295238095238095,
+            "test_mean": 0.3163809523809524
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04125655815493138,
+            "test_mean": 0.04111948462504716
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5145238095238095,
+            "test_mean": 0.49295238095238086
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5333333333333333,
+          "macro_f1": 0.5371404155759856,
+          "balanced_accuracy": 0.5335782063054791
+        },
+        "test": {
+          "accuracy": 0.524,
+          "macro_f1": 0.5245553876855727,
+          "balanced_accuracy": 0.5238738826652094
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.882142857142856,
+            "test_mean": 24.115333333333332
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3476190476190476,
+            "test_mean": 0.34419047619047616
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.027149122981354593,
+            "test_mean": 0.027044225029115167
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.11333333333333333,
+            "test_mean": 0.108
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5433333333333333,
+          "macro_f1": 0.5496970524971334,
+          "balanced_accuracy": 0.5434343434343435
+        },
+        "test": {
+          "accuracy": 0.5433333333333333,
+          "macro_f1": 0.5453221582805993,
+          "balanced_accuracy": 0.5432589094031773
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 11.279777777777777,
+            "test_mean": 11.416222222222224
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.26699999999999996,
+            "test_mean": 0.2635111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04553984287215603,
+            "test_mean": 0.04505195651153723
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7137777777777777,
+            "test_mean": 0.7095111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.4633333333333333,
+          "macro_f1": 0.45690538001205055,
+          "balanced_accuracy": 0.4625650443832262
+        },
+        "test": {
+          "accuracy": 0.44533333333333336,
+          "macro_f1": 0.4416579883412433,
+          "balanced_accuracy": 0.4453432998946095
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 5.068677248677248,
+            "test_mean": 5.123777777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.1812169312169312,
+            "test_mean": 0.18051851851851847
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06169809745102332,
+            "test_mean": 0.06160283411369122
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9680687830687831,
+            "test_mean": 0.9674285714285715
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5916666666666667,
+          "macro_f1": 0.5962340589994118,
+          "balanced_accuracy": 0.5915518824609733
+        },
+        "test": {
+          "accuracy": 0.594,
+          "macro_f1": 0.5941796007522239,
+          "balanced_accuracy": 0.5940220149108083
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 10.056333333333333,
+            "test_mean": 10.121288888888888
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.28622222222222227,
+            "test_mean": 0.2832888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.044361568483213584,
+            "test_mean": 0.04437983268797398
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7843333333333333,
+            "test_mean": 0.7844000000000001
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5866666666666667,
+          "macro_f1": 0.5871722102172913,
+          "balanced_accuracy": 0.5866850321395775
+        },
+        "test": {
+          "accuracy": 0.56,
+          "macro_f1": 0.560459612233961,
+          "balanced_accuracy": 0.5599750185409267
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 14.397857142857143,
+            "test_mean": 14.751428571428573
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3516666666666666,
+            "test_mean": 0.3349523809523809
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04028510243720596,
+            "test_mean": 0.04063587149055231
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.549047619047619,
+            "test_mean": 0.5357142857142857
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.56,
+          "macro_f1": 0.5615790389862018,
+          "balanced_accuracy": 0.5602081420263239
+        },
+        "test": {
+          "accuracy": 0.532,
+          "macro_f1": 0.5328059737806171,
+          "balanced_accuracy": 0.5318903938483158
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 23.374285714285712,
+            "test_mean": 23.643619047619048
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3611904761904761,
+            "test_mean": 0.35104761904761894
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.026596179114477262,
+            "test_mean": 0.02671348072606183
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.14285714285714285,
+            "test_mean": 0.13457142857142856
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.0307873442869115,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5866666666666667,
+          "macro_f1": 0.5921265238280596,
+          "balanced_accuracy": 0.5866238138965412
+        },
+        "test": {
+          "accuracy": 0.5913333333333334,
+          "macro_f1": 0.5920359037782869,
+          "balanced_accuracy": 0.5913433389281392
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 10.229666666666667,
+            "test_mean": 10.307733333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.286,
+            "test_mean": 0.28337777777777784
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04411854005108277,
+            "test_mean": 0.04401638719737529
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7771111111111111,
+            "test_mean": 0.7762666666666668
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.46166666666666667,
+          "macro_f1": 0.4611204173249988,
+          "balanced_accuracy": 0.46134067952249763
+        },
+        "test": {
+          "accuracy": 0.448,
+          "macro_f1": 0.4503767730187882,
+          "balanced_accuracy": 0.44797318396502595
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 4.028174603174604,
+            "test_mean": 4.055470899470898
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.19764550264550262,
+            "test_mean": 0.1966878306878307
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06291487335212648,
+            "test_mean": 0.06313940693587852
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9929629629629628,
+            "test_mean": 0.9935767195767196
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.6383333333333333,
+          "macro_f1": 0.6399756989831349,
+          "balanced_accuracy": 0.6381083562901746
+        },
+        "test": {
+          "accuracy": 0.6386666666666667,
+          "macro_f1": 0.6408106704834523,
+          "balanced_accuracy": 0.6386568562395097
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.388333333333334,
+            "test_mean": 9.504977777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.318,
+            "test_mean": 0.3194666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.04223087615685331,
+            "test_mean": 0.04205897780921724
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8326666666666667,
+            "test_mean": 0.829288888888889
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.6083333333333333,
+          "macro_f1": 0.6118317879642385,
+          "balanced_accuracy": 0.6083562901744718
+        },
+        "test": {
+          "accuracy": 0.5846666666666667,
+          "macro_f1": 0.5869148949223759,
+          "balanced_accuracy": 0.5846686053319802
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 14.161428571428571,
+            "test_mean": 14.491238095238097
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.37619047619047613,
+            "test_mean": 0.36904761904761896
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.03797494385347125,
+            "test_mean": 0.03843218287506273
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5723809523809524,
+            "test_mean": 0.5608571428571428
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5583333333333333,
+          "macro_f1": 0.5605863954145145,
+          "balanced_accuracy": 0.558647076828895
+        },
+        "test": {
+          "accuracy": 0.5413333333333333,
+          "macro_f1": 0.5415044074260978,
+          "balanced_accuracy": 0.5412145282797923
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.996190476190478,
+            "test_mean": 23.257238095238097
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3714285714285714,
+            "test_mean": 0.3626666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.026288965896570256,
+            "test_mean": 0.026382330624652763
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.1661904761904762,
+            "test_mean": 0.15885714285714284
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.031751500015244266,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.6416666666666667,
+          "macro_f1": 0.6442614739287693,
+          "balanced_accuracy": 0.6414141414141414
+        },
+        "test": {
+          "accuracy": 0.6266666666666667,
+          "macro_f1": 0.6291431579521357,
+          "balanced_accuracy": 0.6266296498692377
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.780333333333333,
+            "test_mean": 9.860222222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.31855555555555554,
+            "test_mean": 0.3188888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.041668681962622536,
+            "test_mean": 0.04152693498167726
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8153333333333334,
+            "test_mean": 0.8141333333333334
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.42833333333333334,
+          "macro_f1": 0.4291502148642381,
+          "balanced_accuracy": 0.42806856443220087
+        },
+        "test": {
+          "accuracy": 0.45266666666666666,
+          "macro_f1": 0.4533459106776336,
+          "balanced_accuracy": 0.4526864826886295
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 3.4244973544973543,
+            "test_mean": 3.4387089947089953
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.21547619047619046,
+            "test_mean": 0.215978835978836
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0645306108742164,
+            "test_mean": 0.06461735343806958
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9986243386243385,
+            "test_mean": 0.999132275132275
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.7016666666666667,
+          "macro_f1": 0.7027713733205587,
+          "balanced_accuracy": 0.7015916743189471
+        },
+        "test": {
+          "accuracy": 0.6973333333333334,
+          "macro_f1": 0.698653531212073,
+          "balanced_accuracy": 0.6972461844724619
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.105555555555556,
+            "test_mean": 9.133377777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.362,
+            "test_mean": 0.3643555555555556
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.039103216206861864,
+            "test_mean": 0.0395928526053826
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8642222222222222,
+            "test_mean": 0.8655111111111109
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.645,
+          "macro_f1": 0.6478849665869822,
+          "balanced_accuracy": 0.6447811447811448
+        },
+        "test": {
+          "accuracy": 0.6453333333333333,
+          "macro_f1": 0.6458948352586877,
+          "balanced_accuracy": 0.6453462274093447
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.983333333333333,
+            "test_mean": 14.386380952380952
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.41642857142857137,
+            "test_mean": 0.41238095238095235
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0348838482180699,
+            "test_mean": 0.034913966562776344
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.5976190476190476,
+            "test_mean": 0.5850476190476189
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5733333333333334,
+          "macro_f1": 0.5751015214880492,
+          "balanced_accuracy": 0.5734312825221916
+        },
+        "test": {
+          "accuracy": 0.5613333333333334,
+          "macro_f1": 0.5601760252049357,
+          "balanced_accuracy": 0.5612289706858191
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.570238095238096,
+            "test_mean": 22.827714285714286
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3861904761904761,
+            "test_mean": 0.3783809523809523
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02584259734134234,
+            "test_mean": 0.025741683366220618
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.19214285714285714,
+            "test_mean": 0.1857142857142857
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.0328258940213336,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.7033333333333334,
+          "macro_f1": 0.7046179920313871,
+          "balanced_accuracy": 0.7031833486378941
+        },
+        "test": {
+          "accuracy": 0.6853333333333333,
+          "macro_f1": 0.6872718335388885,
+          "balanced_accuracy": 0.6852677700144425
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.594333333333333,
+            "test_mean": 9.654044444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.36188888888888887,
+            "test_mean": 0.3617777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.03852554150670767,
+            "test_mean": 0.03891244212057855
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8436666666666668,
+            "test_mean": 0.8434222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.41,
+          "macro_f1": 0.4063891514731257,
+          "balanced_accuracy": 0.409947964493419
+        },
+        "test": {
+          "accuracy": 0.4,
+          "macro_f1": 0.3985787783750505,
+          "balanced_accuracy": 0.40001073422069555
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 2.9085978835978836,
+            "test_mean": 2.9308465608465606
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.22682539682539685,
+            "test_mean": 0.22617989417989415
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06698932956135462,
+            "test_mean": 0.06693470832405898
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9998148148148148,
+            "test_mean": 0.999904761904762
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.7666666666666667,
+          "macro_f1": 0.7668121896706814,
+          "balanced_accuracy": 0.766727884909703
+        },
+        "test": {
+          "accuracy": 0.7573333333333333,
+          "macro_f1": 0.7569459149605421,
+          "balanced_accuracy": 0.7572895116905421
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.958111111111112,
+            "test_mean": 8.997644444444443
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.4101111111111111,
+            "test_mean": 0.40777777777777785
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.03714030241386758,
+            "test_mean": 0.03728874299691783
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8921111111111111,
+            "test_mean": 0.8924
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 7,
+        "effective_parameter": 0.03,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.7,
+          "macro_f1": 0.70155370515992,
+          "balanced_accuracy": 0.699846954392409
+        },
+        "test": {
+          "accuracy": 0.6646666666666666,
+          "macro_f1": 0.6649716342910362,
+          "balanced_accuracy": 0.6646629454701589
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 13.994047619047619,
+            "test_mean": 14.40942857142857
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.45285714285714285,
+            "test_mean": 0.44076190476190474
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.03231597153780361,
+            "test_mean": 0.03282558030120673
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.6197619047619048,
+            "test_mean": 0.605047619047619
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.3,
+        "frozen_k": 7,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.5983333333333334,
+          "macro_f1": 0.6011863953644658,
+          "balanced_accuracy": 0.598408325681053
+        },
+        "test": {
+          "accuracy": 0.5586666666666666,
+          "macro_f1": 0.5592541634510912,
+          "balanced_accuracy": 0.5585454155119247
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 22.15,
+            "test_mean": 22.412285714285716
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3976190476190476,
+            "test_mean": 0.3908571428571428
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025405049995031383,
+            "test_mean": 0.025236337635666132
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.22142857142857145,
+            "test_mean": 0.21333333333333335
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 7.0,
+            "test_mean": 7.0
+          }
+        }
+      },
+      {
+        "dataset": "sensorless",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 8704,
+        "lowcoverage_added": 8192,
+        "frozen_parameter": 0.03,
+        "frozen_k": 15,
+        "effective_parameter": 0.03395011923546514,
+        "fwpd_diameter": 4.135074209819867,
+        "validation": {
+          "accuracy": 0.7566666666666667,
+          "macro_f1": 0.7568286283769351,
+          "balanced_accuracy": 0.7566880930517296
+        },
+        "test": {
+          "accuracy": 0.742,
+          "macro_f1": 0.7423229394616508,
+          "balanced_accuracy": 0.7419249385221905
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.56088888888889,
+            "test_mean": 9.64471111111111
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.40355555555555556,
+            "test_mean": 0.40457777777777776
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.03640958211157057,
+            "test_mean": 0.0365855033016867
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.8675555555555557,
+            "test_mean": 0.8662222222222223
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 15.0,
+            "test_mean": 15.0
+          }
+        }
+      }
+    ]
+  }
+]

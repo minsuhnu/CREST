@@ -1,0 +1,131 @@
+{
+  "reported_at_utc": "2026-11-25T13:22:52.347510+00:00",
+  "purpose": "Record completed pre-package checks; no new experiment or manuscript change was performed for this report.",
+  "data_checks": {
+    "all_six_npz_sha256_matched_manifest": true,
+    "all_features_finite": true,
+    "datasets": [
+      {
+        "name": "pendigits",
+        "file": "data/pendigits.npz",
+        "shape": [
+          10992,
+          16
+        ],
+        "sha256": "48c7a59627e60cbb39644eaf3793e03bb81ef2f4ad460666310752cc61d618eb"
+      },
+      {
+        "name": "letter",
+        "file": "data/letter.npz",
+        "shape": [
+          20000,
+          16
+        ],
+        "sha256": "5b8ec0ff6f58eda9f47bedf5454a74182091a2123cccdbc988ee6aac55ef9eef"
+      },
+      {
+        "name": "drybean",
+        "file": "data/drybean.npz",
+        "shape": [
+          13611,
+          16
+        ],
+        "sha256": "d4663c7b0b187c1df4d50d9c6163190d93f9cb30bd05e2a4005f28ff6ece0e34"
+      },
+      {
+        "name": "satimage",
+        "file": "data/satimage.npz",
+        "shape": [
+          6435,
+          36
+        ],
+        "sha256": "0e114d1ef6fb5c664565dcfecf5ef068bc299afd1718e3cbdc00e130b5bb7c05"
+      },
+      {
+        "name": "optdigits",
+        "file": "data/optdigits.npz",
+        "shape": [
+          5620,
+          64
+        ],
+        "sha256": "bb58042a192e6e854492f3a070d9ae8c899e74733d7b298ef0f3ebdf8a37604e"
+      },
+      {
+        "name": "sensorless",
+        "file": "data/sensorless.npz",
+        "shape": [
+          58509,
+          48
+        ],
+        "sha256": "5b4a0d159afe7dd45f958468bd62775590a3cbb30393031a376024440b669d82"
+      }
+    ]
+  },
+  "frozen_case_checks": {
+    "case_count": 120,
+    "format_versions": [
+      2
+    ],
+    "required_files_per_case": [
+      "summary.json",
+      "selected_before_test.json",
+      "validation_grid.json",
+      "predictions.npz",
+      "split_and_masks.npz",
+      "neighbors_k15.npz"
+    ],
+    "required_file_count": 720,
+    "missing_required_files": []
+  },
+  "expansion_summary_check": {
+    "command": "python code/summarize_expansion.py --check --verify-predictions",
+    "exactly_matching_numeric_fields": 1533,
+    "existing_summary_overwritten": false,
+    "prediction_case_split_outputs_verified": 630,
+    "verified_metrics": [
+      "accuracy",
+      "macro_f1",
+      "balanced_accuracy"
+    ],
+    "saved_labels_match_source_ids": true,
+    "float32_re_argmax_disagreements": 34,
+    "authoritative_prediction_fields": [
+      "*_val_prediction",
+      "*_test_prediction"
+    ],
+    "metric_correction_needed": false
+  },
+  "dependencies_and_documentation": {
+    "added_requirement": "openpyxl==3.1.5",
+    "science_dependencies_complete": true,
+    "external_pdf_rendering_dependencies": "Pandoc, LibreOffice, fontconfig, licensed fonts and the external documents renderer; described in code/build_paper_README.txt.",
+    "data_readme_aligned_with_compact_delivery": true,
+    "raw_archives_in_compact_package": false,
+    "unused_candidate_npz_in_compact_package": false
+  },
+  "package_size_estimate_before_this_report_and_last_readme_patch": {
+    "archive_created": false,
+    "estimated_file_count": 844,
+    "uncompressed_bytes": 188447916,
+    "uncompressed_MiB": 179.71793746948242,
+    "estimated_zip_deflate6_bytes": 177554310,
+    "estimated_zip_deflate6_MiB": 169.3289852142334,
+    "method": "Sum of per-file raw DEFLATE level6 compressed lengths plus ZIP filename/header estimates. Final ZIP size may vary slightly.",
+    "exclusions": [
+      "data/raw/**",
+      "data/covertype.npz",
+      "data/shuttle.npz",
+      "venue/fonts/**",
+      "venue/Templates.zip",
+      "review/layout*/**",
+      "review/doc_pipeline/**",
+      "review/Bardenet_Maillard_2015.pdf",
+      "review/Bardenet_Maillard_2015.txt",
+      "results/expansion_initial_zero_overlap_ineligible/**",
+      "**/__pycache__/**",
+      "results/frozen/*/*/summary_v1_before_precision_correction.json"
+    ],
+    "optional_historical_precision_summaries": 43,
+    "note": "Adding this small JSON audit and the final documentation patch changes the package count/size marginally; the earlier 844-file estimate is preserved rather than represented as a newly measured total."
+  }
+}

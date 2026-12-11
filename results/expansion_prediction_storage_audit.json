@@ -1,0 +1,277 @@
+{
+  "all_recorded_metrics_match_authoritative_saved_predictions": true,
+  "prediction_field": "*_val_prediction and *_test_prediction were computed from float64 probabilities before float32 storage in expansion.py",
+  "probability_field": "*_proba is compressed as float32; do not derive authoritative tie-breaking from it",
+  "cases_with_float32_argmax_disagreements": [
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N512",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.51,
+      "float32_argmax_accuracy": 0.51
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "partial_N768",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.19,
+      "float32_argmax_accuracy": 0.19
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "partial_N768",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.16466666666666666,
+      "float32_argmax_accuracy": 0.16466666666666666
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N768",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5083333333333333,
+      "float32_argmax_accuracy": 0.5083333333333333
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "partial_N1024",
+      "subset": "test",
+      "cast_argmax_disagreements": 3,
+      "authoritative_accuracy": 0.176,
+      "float32_argmax_accuracy": 0.17666666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N1024",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5083333333333333,
+      "float32_argmax_accuracy": 0.5083333333333333
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "partial_N1536",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.21666666666666667,
+      "float32_argmax_accuracy": 0.21666666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "partial_N1536",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.18533333333333332,
+      "float32_argmax_accuracy": 0.18533333333333332
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N1536",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.51,
+      "float32_argmax_accuracy": 0.51
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N2560",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5033333333333333,
+      "float32_argmax_accuracy": 0.5033333333333333
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N4608",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.49833333333333335,
+      "float32_argmax_accuracy": 0.49833333333333335
+    },
+    {
+      "dataset": "letter",
+      "seed": 1801,
+      "prefix": "crest_logn_N8704",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5,
+      "float32_argmax_accuracy": 0.5
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "fwpd_N512",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5106666666666667,
+      "float32_argmax_accuracy": 0.5106666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "fwpd_N768",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5046666666666667,
+      "float32_argmax_accuracy": 0.5046666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "fwpd_N1024",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.51,
+      "float32_argmax_accuracy": 0.51
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "crest_logn_N1024",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5006666666666667,
+      "float32_argmax_accuracy": 0.5006666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "crest_logn_N1536",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5033333333333333,
+      "float32_argmax_accuracy": 0.5033333333333333
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "fwpd_N2560",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5073333333333333,
+      "float32_argmax_accuracy": 0.5073333333333333
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "crest_logn_N2560",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5066666666666667,
+      "float32_argmax_accuracy": 0.5066666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "crest_logn_N4608",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5106666666666667,
+      "float32_argmax_accuracy": 0.5106666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "fwpd_N8704",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5086666666666667,
+      "float32_argmax_accuracy": 0.5086666666666667
+    },
+    {
+      "dataset": "letter",
+      "seed": 1802,
+      "prefix": "crest_logn_N8704",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5113333333333333,
+      "float32_argmax_accuracy": 0.5113333333333333
+    },
+    {
+      "dataset": "letter",
+      "seed": 1803,
+      "prefix": "partial_N768",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.185,
+      "float32_argmax_accuracy": 0.185
+    },
+    {
+      "dataset": "letter",
+      "seed": 1803,
+      "prefix": "partial_N1536",
+      "subset": "test",
+      "cast_argmax_disagreements": 3,
+      "authoritative_accuracy": 0.20466666666666666,
+      "float32_argmax_accuracy": 0.204
+    },
+    {
+      "dataset": "letter",
+      "seed": 1803,
+      "prefix": "linear_N4608",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.5066666666666667,
+      "float32_argmax_accuracy": 0.505
+    },
+    {
+      "dataset": "pendigits",
+      "seed": 1802,
+      "prefix": "partial_N2560",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.46,
+      "float32_argmax_accuracy": 0.4593333333333333
+    },
+    {
+      "dataset": "pendigits",
+      "seed": 1802,
+      "prefix": "partial_N4608",
+      "subset": "val",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.515,
+      "float32_argmax_accuracy": 0.515
+    },
+    {
+      "dataset": "pendigits",
+      "seed": 1802,
+      "prefix": "partial_N4608",
+      "subset": "test",
+      "cast_argmax_disagreements": 2,
+      "authoritative_accuracy": 0.44266666666666665,
+      "float32_argmax_accuracy": 0.44266666666666665
+    },
+    {
+      "dataset": "pendigits",
+      "seed": 1803,
+      "prefix": "partial_N6638",
+      "subset": "test",
+      "cast_argmax_disagreements": 1,
+      "authoritative_accuracy": 0.48333333333333334,
+      "float32_argmax_accuracy": 0.484
+    }
+  ],
+  "total_changed_predictions": 34,
+  "metric_correction_needed": false,
+  "checked_case_split_outputs": 630,
+  "checked_metrics": [
+    "accuracy",
+    "macro_f1",
+    "balanced_accuracy"
+  ],
+  "saved_labels_match_original_source_ids": true
+}

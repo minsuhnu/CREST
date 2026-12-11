@@ -1,0 +1,77 @@
+{
+  "partial": {
+    "parameter": 0,
+    "k": 63,
+    "voting": "uniform",
+    "accuracy": 0.34
+  },
+  "crest": {
+    "parameter": 0.03,
+    "k": 63,
+    "voting": "distance",
+    "accuracy": 0.5383333333333333
+  },
+  "linear": {
+    "parameter": 0.03,
+    "k": 7,
+    "voting": "distance",
+    "accuracy": 0.5183333333333333
+  },
+  "query_radius": {
+    "parameter": 0.03,
+    "k": 7,
+    "voting": "distance",
+    "accuracy": 0.5333333333333333
+  },
+  "variance": {
+    "parameter": 2,
+    "k": 63,
+    "voting": "uniform",
+    "accuracy": 0.4866666666666667
+  },
+  "heom": {
+    "parameter": 0,
+    "k": 3,
+    "voting": "distance",
+    "accuracy": 0.42333333333333334
+  },
+  "fwpd": {
+    "parameter": 0.3,
+    "k": 15,
+    "voting": "distance",
+    "accuracy": 0.52
+  },
+  "hgb": {
+    "leaves": 15,
+    "l2": 1.0,
+    "accuracy": 0.5066666666666667,
+    "seconds": 2.24512979300016
+  },
+  "extra_trees": {
+    "max_features": "sqrt",
+    "accuracy": 0.47,
+    "seconds": 0.5623227989999577
+  },
+  "mean_impute": {
+    "k": 15,
+    "voting": "distance",
+    "accuracy": 0.38166666666666665
+  },
+  "knn_impute": {
+    "k": 15,
+    "voting": "distance",
+    "accuracy": 0.36833333333333335
+  },
+  "partial_hgb": {
+    "retrieval_weight": 0.75,
+    "accuracy": 0.5233333333333333
+  },
+  "fwpd_hgb": {
+    "retrieval_weight": 0.75,
+    "accuracy": 0.57
+  },
+  "crest_hgb": {
+    "retrieval_weight": 0.75,
+    "accuracy": 0.5566666666666666
+  }
+}

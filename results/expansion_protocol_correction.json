@@ -1,0 +1,16 @@
+{
+  "reason": "Parent clarified the source-defined FWPD zero-overlap behavior after initial first seed. Correct FWPD distance is alpha when no shared feature, squared for inverse-distance voting. Other algorithms exclude zero-overlap candidates.",
+  "initial_run_interrupted": true,
+  "final_run_repeats_all_datasets_seeds": true,
+  "changed": "FWPD zero-overlap score only and its explanatory metadata",
+  "unchanged": "partitions,masks,scaler,grids,anchor,sweep sizes,all non-FWPD algorithms",
+  "initial_outputs_preserved": [
+    "expansion_letter_1802_frozen.json",
+    "expansion_letter_1801_frozen.json",
+    "expansion_letter.json",
+    "expansion_letter_1801.json",
+    "expansion_letter_1801_predictions.npz",
+    "expansion_letter_indices.npz"
+  ],
+  "final_results": "top-level expansion_<dataset>_<seed>.json"
+}

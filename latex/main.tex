@@ -1,0 +1,436 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=21mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,array,calc,xcolor,microtype,fancyhdr,titlesec}
+\usepackage[hypertexnames=false]{hyperref}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\definecolor{ink}{HTML}{17354A}
+\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink,
+  pdftitle={CREST for Reliable Retrieval from Incomplete Memories},
+  pdfauthor={Yongchen Wang, Xicheng Zeng}}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{0.7em}{}
+\setlength{\emergencystretch}{3em}\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\setlength{\tabcolsep}{3pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{ink} CREST}\fancyhead[R]{\small Research manuscript}\fancyfoot[C]{\thepage}
+\title{\bfseries\color{ink} CREST for Reliable Retrieval\\from Incomplete Memories}
+\author{\href{https://github.com/minsuhnu}{Yongchen Wang}
+  \and \href{https://github.com/Helio-Gleamfield}{Xicheng Zeng}}\date{}
+\newcounter{crestfigure}
+\newcommand{\crestcaption}[2]{\refstepcounter{crestfigure}\label{#1}%
+  \textbf{Figure \thecrestfigure.} #2\par}
+\begin{document}
+\maketitle
+
+\textbf{Abstract.} Retrieval makes stored examples an active component
+of modern tabular prediction. When feature availability varies across
+examples, however, a small observed distance can reflect insufficient
+evidence. Enlarging such a memory can intensify the selection of
+accidentally close neighbors. We introduce Coverage-Regularized Evidence
+Selection for Tabular learning, CREST, which adjusts partial distances
+using the finite-population uncertainty associated with their shared
+coordinates. The rule requires one scalar coefficient, preserves
+ordinary retrieval under complete observation, and admits a simultaneous
+nearest-selection bound under a conservative calibration. A frozen
+evaluation on six public datasets compares CREST with partial distances,
+classical missing-feature penalties, imputation, and tree ensembles.
+Under heterogeneous missingness, CREST reaches 74.02\% mean accuracy
+against 61.56\% for partial-distance retrieval. Its integration with
+histogram boosting reaches 78.04\%. In a separate memory-expansion
+study, ordinary retrieval loses 24.40 and 25.13 percentage points on
+Letter and Pendigits, while CREST preserves performance. These results
+support coverage-aware evidence selection as a practical component of
+reliable memory-based AI.
+
+\textbf{Keywords.} retrieval-augmented learning, incomplete tabular
+data, nearest neighbors, uncertainty, reliable artificial intelligence
+
+\section{Introduction}\label{introduction}
+
+Retrieval-augmented tabular learners use training examples at inference
+time. TabR learns a nearest-neighbor component, LoCalPFN constructs
+local contexts, and TabPFN demonstrates effective in-context
+prediction.\textsuperscript{{[}1{]}{[}2{]}{[}3{]}} These developments
+raise an operational question: when stored examples are incomplete, does
+adding more of them necessarily improve predictive evidence?
+
+A candidate agreeing with a query on one feature may receive a smaller
+partial distance than a genuinely close candidate observed across many
+features. Averaging shared-coordinate discrepancies aligns their
+numerical scales without aligning their reliability. Enlarging a memory
+creates more opportunities to select such weakly supported coincidences.
+Selection can therefore fail even when individual distance estimates are
+unbiased.
+
+Prior work addresses incomplete comparisons through partial
+distances,\textsuperscript{{[}4{]}} conditional missing-value
+moments,\textsuperscript{{[}5{]}} tunable feature-weighted penalties in
+FWPD,\textsuperscript{{[}6{]}} and maximal missing-coordinate
+discrepancies in HEOM.\textsuperscript{{[}7{]}} We develop a
+finite-population coverage correction and test its value against these
+established ideas. Our contributions are a controlled memory-expansion
+study, CREST's simple retrieval rule and conservative selection
+guarantee, and a reproducible six-dataset evaluation. The concentration
+analysis adapts established sampling-without-replacement
+results.\textsuperscript{{[}8{]}}
+
+\clearpage\section{Coverage regularized
+retrieval}\label{coverage-regularized-retrieval}
+
+Let a labeled memory contain \(N\) bounded vectors
+\(z_{i} \in \lbrack 0,1\rbrack^{d}\), with \(d \geq 2\). A query
+\(x \in \lbrack 0,1\rbrack^{d}\) and each memory row have
+observed-coordinate sets \(O_{x}\) and \(O_{i}\). Define their shared
+set \(S_{i} = O_{x} \cap O_{i}\), its size \(s_{i}\), and the conceptual
+complete-coordinate discrepancy \(\Delta_{i}\). Only the
+shared-coordinate estimate is used by the predictor:
+
+\begin{equation}{\widehat{\Delta}}_{i} = \frac{1}{s_{i}}\sum_{j \in S_{i}}^{}\left( x_{j} - z_{ij} \right)^{2},\quad\quad\Delta_{i} = \frac{1}{d}\sum_{j = 1}^{d}\left( x_{j} - z_{ij} \right)^{2}.\tag{1}\end{equation}
+
+Under coordinate-homogeneous MCAR masks, shared coordinates form a
+uniform subset conditional on its size. Row-specific observation
+probabilities may differ. For fixed transformed vectors, the partial
+mean is unbiased. Writing \(V_{i}\) for the coordinate-discrepancy
+variance with denominator \(d - 1\) gives
+
+\begin{equation}Var\left( {\widehat{\Delta}}_{i} \mid s_{i} \right) = \frac{d - s_{i}}{d\, s_{i}}V_{i}.\tag{2}\end{equation}
+
+The finite population is the fixed coordinate-discrepancy vector. Mask
+randomness drives its sampling variance; feature values need not be
+mutually independent. CREST avoids estimating the unknown
+complete-coordinate variance.
+
+A plug-in variance can be misleading after selection. For discrepancies
+\((0,0,1,1)\), conditional on observing two coordinates, sampling the
+two zeros has probability \(1/6\). The observed mean and sample variance
+then vanish while the full mean is \(1/2\). Retaining a support term
+protects against this falsely reassuring agreement.
+
+\textbf{Retrieval rule.} CREST ranks eligible candidates by
+
+\begin{equation}R_{i}(\lambda) = {\widehat{\Delta}}_{i} + \lambda c_{i},\quad\quad c_{i} = \sqrt{\frac{d - s_{i}}{d\, s_{i}}},\quad s_{i} > 0.\tag{3}\end{equation}
+
+The correction decreases to zero at complete observation. Zero-overlap
+candidates are ineligible, with the training class prior used if none
+remains. The \(k\) smallest scores supply uniform votes or weights
+\(\left\lbrack \max\left( R_{i},\epsilon \right) \right\rbrack^{- 1/2}\),
+where \(\epsilon > 0\) guards numerical division. Validation selects
+\(k\), voting, and \(\lambda\). Integration with a global predictor uses
+\(p = \alpha p_{CREST} + (1 - \alpha)p_{global}\), with
+validation-selected \(\alpha\).
+
+\textbf{Proposition 1.} Fix bounded vectors and a feature transformation
+independent of the query and memory masks. Conditional on row-specific
+rates, suppose masks are independent Bernoulli variables with one rate
+per row. For \(0 < \delta < 1\), set \(E = \{ i:s_{i} > 0\}\) and
+
+\begin{equation}\lambda_{cert} = \sqrt{\log(2N/\delta)},\quad\quad r_{i} = \lambda_{cert}c_{i}.\tag{4}\end{equation}
+
+With probability at least \(1 - \delta\), either \(E\) is empty or the
+candidate
+\(h = \arg\min_{i \in E}\left( {\widehat{\Delta}}_{i} + r_{i} \right)\)
+satisfies
+
+\begin{equation}\Delta_{h} \leq \min_{i \in E}\left( \Delta_{i} + 2r_{i} \right) \leq \Delta_{i_{*}} + 2r_{i_{*}},\quad i_{*} \in \arg\min_{i \in E}\Delta_{i}.\tag{5}\end{equation}
+
+\textbf{Proof.} For a uniform subset of size \(s\), the
+Hoeffding-Serfling bound has a finite-population factor \(\rho_{s}\)
+satisfying \(\rho_{s} \leq 2(1 - s/d)\) for
+\(s < d\).\textsuperscript{{[}8{]}} Applying both tails with error
+probability \(\delta/(2N)\) gives
+\(\left| {\widehat{\Delta}}_{i} - \Delta_{i} \right| \leq r_{i}\). Full
+overlap is exact. Averaging over random overlap sizes and taking a union
+bound over all \(N\) memory rows gives simultaneous coverage on eligible
+rows. Their common query mask does not require independence between
+these events. On this event,
+\(\Delta_{h} \leq {\widehat{\Delta}}_{h} + r_{h} \leq {\widehat{\Delta}}_{i} + r_{i} \leq \Delta_{i} + 2r_{i}\)
+for every eligible \(i\), proving the claim.
+
+The probability is joint over query and memory masks and concerns the
+first selected distance. Experiments use validation-selected
+coefficients, separately from the conservative confidence calibration.
+
+Mask/value matrix products compute shared counts and discrepancies.
+CREST adds \(O(N)\) scoring per query to an \(O(Nd)\) scan, with no
+imputation model. Query blocking avoids a query-by-memory-by-feature
+tensor.
+
+Unlike FWPD's training-pair diameter, the CREST score needs no
+normalization across all memory pairs. Its geometry can be reused across
+coefficients and neighbor budgets. Labels enter voting and validation
+selection; the pairwise correction itself uses only observed values and
+masks.
+
+\clearpage\section{Experimental protocol}\label{experimental-protocol}
+
+We use Pendigits, Letter, Dry Bean, Satimage, Optdigits, and Sensorless
+from UCI,\textsuperscript{{[}9{]}} spanning 5,620--58,509 original rows
+and 16--64 features. Exact feature duplicates are removed before
+partitioning. Official splits are retained where available, including
+writer-separated digit tests. Dry Bean and Sensorless use stratified
+random-row splits.
+
+Memory, validation, and test caps are 3,000, 600, and 1,500 rows.
+Optdigits provides 2802 memory rows. A disjoint 256-row training bank
+supplies observed-only 1st/99th percentile scaling, clipped to
+\(\lbrack 0,1\rbrack\), with independent calibration masks. Primary
+memory/query rows independently receive missing-cell probabilities 0.15
+or 0.75 equiprobably. Five mask seeds vary missing cells and scaler
+masks on fixed row partitions. Secondary tests use missing-cell
+probabilities 0, 0.2, 0.5, and 0.7, and contiguous half-feature blocks,
+with three seeds each.
+
+Only feature visibility is corrupted: values and class labels remain
+those of the source observations. Calibration banks have 25\% missing
+cells in the primary and secondary study and 15\% in expansion.
+Configurations are saved before test prediction. The package retains row
+identities, masks, validation grids, exact predicted classes, and source
+hashes for independent reconstruction.
+
+Identical incomplete inputs feed partial retrieval, HEOM, FWPD, mean/kNN
+imputation followed by kNN, native-missing-value histogram gradient
+boosting, HGB,\textsuperscript{{[}10{]}} and ExtraTrees with median
+imputation and indicators.\textsuperscript{{[}11{]}} Retrieval searches
+\(k \in \{ 3,7,15,31,63\}\) and uniform/distance voting. CREST and
+linear penalties search \(\lambda \in \{ 0,.01,.03,.1,.3,1\}\). FWPD
+searches weights \(\{ 0,.1,.3,.5,.7,.9\}\), retaining its original
+shared-distance normalization, exact training-pair diameter, feature
+frequencies, and zero-overlap behavior. HGB searches six leaf/L2
+configurations, and ExtraTrees two feature-subsampling settings.
+Validation accuracy selects every configuration. Partial, FWPD, and
+CREST integrations share mixing weights
+\(\alpha \in \{ 0,.25,.5,.75,1\}\).
+
+Accuracy means weight datasets equally. Standard deviations describe
+mask/scaler repetitions. Geometry diagnostics use fixed \(k = 15\) and
+omit zero-observation queries. Hidden complete values enter
+evaluator-side diagnostics only. Scripts, exact predictions, macro-F1,
+provenance, and complete configurations accompany the paper. Runs use
+scikit-learn 1.8 and two computational threads per process.
+
+Figure~\ref{fig:overview} illustrates how the coverage correction can
+change the retrieval order and shows the primary benchmark averages.
+
+\par\medskip
+\noindent\makebox[\linewidth][c]{%
+  \includegraphics[width=0.92\linewidth]{../figures/crest_overview.pdf}}\par
+\crestcaption{fig:overview}{Coverage-aware evidence selection.
+(A) The query shares one coordinate with A and five with B.
+(B) The coverage correction ranks B first in this toy example.
+(C) Frozen test accuracy under heterogeneous missingness, averaged over
+five mask/scaler seeds per dataset and equally weighted across six datasets.}
+
+\clearpage\section{Results}\label{results}
+
+\subsection{Predictive performance}\label{predictive-performance}
+
+Table 1 reports the frozen heterogeneous-missingness results. CREST
+improves average accuracy over partial-distance retrieval by
+\textbf{12.46 percentage points}, and its mean macro-F1 changes from
+0.606 to 0.738. Relative to the closest FWPD control, its average
+accuracy difference is +0.85 points. The HGB integration reaches
+78.04\%, compared with 74.67\% for HGB and 77.89\% for the corresponding
+FWPD integration. This comparison measures the usefulness of corrected
+retrieval within the same global/local combination.
+
+\textbf{Table 1. Test accuracy (\%) under heterogeneous missingness,
+mean \(\pm\) sample SD over five mask/scaler repetitions. Mean gives equal
+dataset weights.}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1428}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1714}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1714}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1714}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1714}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1714}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Dataset}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Partial}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{FWPD}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{HGB}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{CREST}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{CREST + HGB}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Pendigits & 58.43 \(\pm\) 0.87 & 77.15 \(\pm\) 1.30 & 72.28 \(\pm\) 0.87 & 77.97 \(\pm\) 1.01 &
+77.92 \(\pm\) 0.84 \\
+Letter & 32.35 \(\pm\) 1.09 & 49.40 \(\pm\) 1.87 & 46.40 \(\pm\) 1.55 & 49.56 \(\pm\) 1.86 &
+51.57 \(\pm\) 2.23 \\
+Dry Bean & 80.45 \(\pm\) 1.04 & 86.13 \(\pm\) 0.69 & 84.83 \(\pm\) 0.94 & 86.13 \(\pm\) 0.39 &
+86.04 \(\pm\) 0.80 \\
+Satimage & 79.93 \(\pm\) 1.04 & 84.72 \(\pm\) 0.73 & 84.37 \(\pm\) 0.70 & 85.36 \(\pm\) 0.54 &
+85.96 \(\pm\) 0.48 \\
+Optdigits & 64.35 \(\pm\) 1.40 & 84.48 \(\pm\) 1.12 & 79.97 \(\pm\) 1.68 & 84.67 \(\pm\) 0.54 &
+85.57 \(\pm\) 0.65 \\
+Sensorless & 53.84 \(\pm\) 1.92 & 57.13 \(\pm\) 1.23 & 80.17 \(\pm\) 0.55 & 60.41 \(\pm\) 1.35 &
+81.17 \(\pm\) 0.26 \\
+Mean & 61.56 & 73.17 & 74.67 & 74.02 & 78.04 \\
+\end{longtable}
+
+CREST improves over partial retrieval on all 6 datasets. HGB supplies
+strong global evidence on Sensorless, while corrected retrieval
+contributes local discrimination on image- and shape-feature tasks. The
+mixture selects their balance on validation data.
+
+\subsection{Evidence quality during memory
+expansion}\label{evidence-quality-during-memory-expansion}
+
+The expansion study starts from 512 rows with 10\% missing cells and
+adds nested subsets with 80\% missing cells. Queries have 40\% missing
+cells. Parameters are selected once at 1,024 memory rows and then
+frozen. The maximum memory sizes are 8,704 for Letter and Sensorless and
+6,638 for Pendigits. All methods share the same ordered rows and masks.
+Figure~\ref{fig:expansion} reports all three masking repetitions.
+
+\clearpage\begin{center}\includegraphics[width=\linewidth]{../figures/expansion.pdf}\end{center}
+
+\crestcaption{fig:expansion}{Memory expansion with increasingly many sparse rows.
+Lines show mean test accuracy and bands one standard deviation over
+three masks. Parameters are frozen at the 1024-row anchor.}
+
+Letter partial retrieval falls from 43.49\% to 19.09\%, while CREST
+changes from 50.40\% to 51.18\%. Pendigits partial retrieval falls from
+72.36\% to 47.22\%, while CREST changes from 86.42\% to 86.22\%. On
+Sensorless, CREST increases from 48.27\% to 70.62\%, compared with
+FWPD's 50.36\% to 55.78\%. CREST's final Sensorless standard deviation
+is 11.12 points, retained in the uncertainty band. Linear penalization
+is a strong control, ending at 49.84\%, 86.07\%, and 70.38\% on Letter,
+Pendigits, and Sensorless. The comparison supports calibrated coverage
+correction rather than indiscriminate exclusion of incomplete examples.
+
+The fixed-budget audit uses 15 neighbors for every method. At maximum
+Letter memory, partial retrieval shares only 1.18 coordinates per
+neighbor and reaches 6.72\% neighbor-label purity. CREST raises these to
+7.93 coordinates and 24.28\% purity. On Pendigits, purity increases from
+22.27\% to 70.97\%, while complete-feature mean squared discrepancy
+falls from 0.1353 to 0.0385. On Sensorless, 73.23\% of CREST-selected
+neighbors come from the sparse additions, showing that useful incomplete
+evidence remains accessible.
+
+\textbf{Mechanism controls.} Table 2 compares corrections and
+alternative learners. Variance-only uses the empirical standard error,
+query-radius replaces \(d\) by the query's observed feature count, and
+linear replaces \(c_{i}\) by \(1 - s_{i}/d\). The memory and neighbor
+grid are shared.
+
+\textbf{Table 2. Aggregate controls on the primary benchmark. Neighbor
+purity uses a common 15-neighbor budget and excludes queries with no
+observed feature.}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2983}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2105}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2105}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 6\tabcolsep) * \real{0.2807}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Method}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Accuracy (\%)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Macro-F1 (\%)}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\textbf{Purity at 15 (\%)}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+HEOM & 63.55 & 62.88 & 48.26 \\
+Linear support & 73.44 & 73.17 & 59.80 \\
+Variance only & 68.19 & 67.72 & 42.15 \\
+Query radius & 73.86 & 73.59 & 59.73 \\
+CREST & 74.02 & 73.80 & 60.38 \\
+Mean impute + kNN & 59.52 & 59.16 & -- \\
+kNN impute + kNN & 60.36 & 60.34 & -- \\
+ExtraTrees & 71.09 & 70.49 & -- \\
+\end{longtable}
+
+Across uniform missing-cell probabilities 0, 0.2, 0.5, and 0.7, CREST
+mean accuracy is 88.86\%, 85.43\%, 75.75\%, 63.98\%. The corresponding
+FWPD results are 88.86\%, 85.38\%, 75.89\%, 63.62\%. Under contiguous
+half-feature deletion, CREST, FWPD, and HGB obtain 73.77\%, 74.01\%,
+79.35\%, respectively. All 90 secondary cases are retained in the
+reproducibility package.
+
+\clearpage\section{Conclusion}\label{conclusion}
+
+CREST couples proximity with observed support through a
+finite-population correction. Its conservative selection guarantee and
+controlled memory-expansion results offer a concrete foundation for
+reliable evidence retrieval, while its scalar interface enables
+integration with global predictors.
+
+\textbf{Scope and outlook.} The study covers numerical public tables,
+controlled missingness, and exact memory scans. Predictive strengths
+depend on geometry, and anchor-selected coefficients vary on Sensorless.
+Extending calibration to value-dependent missingness, learned
+representations, approximate indexes, and tabular foundation models
+offers a direct next step. The conservative guarantee applies to
+distance selection under the stated mask assumptions.
+
+\section*{Acknowledgements}\label{acknowledgements}
+
+\textbf{AI assistance disclosure.} ChatGPT (GPT-6 Astra Pro) supported
+planning, coding, literature retrieval, analysis, visualization, and
+drafting. Observations come from the cited UCI datasets; accompanying
+Python scripts produced the numerical results.
+
+\section*{References}\label{references}
+
+{[}1{]} Gorishniy Y, Rubachev I, Kartashev N, Shlenskii D, Kotelnikov A,
+Babenko A. TabR: Tabular Deep Learning Meets Nearest Neighbors. ICLR.
+2024. doi:10.48550/arXiv.2307.14338.
+
+{[}2{]} Thomas V, Ma J, Hosseinzadeh R, Golestan K, Yu G, Volkovs M,
+Caterini A. Retrieval \& Fine-Tuning for In-Context Tabular Models.
+NeurIPS. 2024;37. doi:10.52202/079017-3442.
+
+{[}3{]} Hollmann N, Müller S, Purucker L, et al.~Accurate predictions on
+small data with a tabular foundation model. Nature. 2025;637:319-326.
+doi:10.1038/s41586-024-08328-6.
+
+{[}4{]} Dixon JK. Pattern recognition with partly missing data. IEEE
+Trans Syst Man Cybern. 1979;9:617-621. doi:10.1109/TSMC.1979.4310090.
+
+{[}5{]} Eirola E, Doquire G, Verleysen M, Lendasse A. Distance
+estimation in numerical data sets with missing values. Inf Sci.
+2013;240:115-128. doi:10.1016/j.ins.2013.03.043.
+
+{[}6{]} Datta S, Misra D, Das S. A feature weighted penalty based
+dissimilarity measure for k-nearest neighbor classification with missing
+features. Pattern Recognit Lett. 2016;80:231-237.
+doi:10.1016/j.patrec.2016.06.023.
+
+{[}7{]} Wilson DR, Martinez TR. Improved heterogeneous distance
+functions. J Artif Intell Res. 1997;6:1-34. doi:10.1613/jair.346.
+
+{[}8{]} Bardenet R, Maillard OA. Concentration inequalities for sampling
+without replacement. Bernoulli. 2015;21:1361-1385.
+doi:10.3150/14-BEJ605.
+
+{[}9{]} Kelly M, Longjohn R, Nottingham K. The UCI Machine Learning
+Repository. University of California, Irvine. 2023.
+https://archive.ics.uci.edu. Dataset DOIs: Pendigits, 10.24432/C5MG6K;
+Letter, 10.24432/C5ZP40; Dry Bean, 10.24432/C50S4B; Satimage,
+10.24432/C55887; Optdigits, 10.24432/C50P49; Sensorless,
+10.24432/C5VP5F.
+
+{[}10{]} Pedregosa F, Varoquaux G, Gramfort A, et al.~Scikit-learn:
+Machine learning in Python. J Mach Learn Res. 2011;12:2825-2830.
+https://jmlr.org/papers/v12/pedregosa11a.html.
+
+{[}11{]} Geurts P, Ernst D, Wehenkel L. Extremely randomized trees. Mach
+Learn. 2006;63:3-42. doi:10.1007/s10994-006-6226-1.
+
+\end{document}

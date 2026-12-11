@@ -1,0 +1,4772 @@
+[
+  {
+    "dataset": "pendigits",
+    "source_path": "/workspace/scratch/f0c1f05f714d/icbar_new/data/pendigits.npz",
+    "source_sha256": "48c7a59627e60cbb39644eaf3793e03bb81ef2f4ad460666310752cc61d618eb",
+    "source_rows": 10992,
+    "deduplicated_rows": 10992,
+    "features": 16,
+    "classes": 10,
+    "core_count": 512,
+    "scaler_count": 256,
+    "validation_count": 600,
+    "test_count": 1500,
+    "low_pool_count": 6126,
+    "requested_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "actual_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      6126
+    ],
+    "partition_seed": 407,
+    "validation_seed": 408,
+    "test_seed": 409,
+    "scaler_seed": 410,
+    "memory_order": "random within class and proportional class interleaving",
+    "original_official_test": true,
+    "indices_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_indices.npz",
+    "indices_sha256": "6ed52e3dd818483101658b003e6c6a8aea8b77f832e8a8c1284c1c8d1a5461e7",
+    "seed": 1801,
+    "frozen_parameters": {
+      "partial": {
+        "parameter": 0.0,
+        "k": 63,
+        "accuracy": 0.43666666666666665,
+        "macro_f1": 0.3941035225985331,
+        "balanced_accuracy": 0.4311457174638488
+      },
+      "crest": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.93,
+        "macro_f1": 0.9292124501740002,
+        "balanced_accuracy": 0.9291434927697442
+      },
+      "linear": {
+        "parameter": 0.1,
+        "k": 3,
+        "accuracy": 0.93,
+        "macro_f1": 0.9288933977429581,
+        "balanced_accuracy": 0.9290322580645162
+      },
+      "fwpd": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.9266666666666666,
+        "macro_f1": 0.9251891757164484,
+        "balanced_accuracy": 0.9254727474972191
+      },
+      "crest_logn": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.93,
+        "macro_f1": 0.9292124501740002,
+        "balanced_accuracy": 0.9291434927697442
+      }
+    },
+    "freeze_record_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_1801_frozen.json",
+    "freeze_record_sha256": "1061a07c2fcff3e478387ad6e062a5b53a7c8214d76508a39dfe3a674df0e2eb",
+    "predictions_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_1801_predictions.npz",
+    "predictions_sha256": "2eb533f7e1208cae2a96961e56f4351ab6ac126a6d6e3587587c49e941aee866",
+    "elapsed_seconds": 2.419623503999901,
+    "sweep": [
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.8033333333333333,
+          "macro_f1": 0.7932539094733587,
+          "balanced_accuracy": 0.8003337041156842
+        },
+        "test": {
+          "accuracy": 0.7206666666666667,
+          "macro_f1": 0.7102384530581409,
+          "balanced_accuracy": 0.7196581196581197
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.477671957671959,
+            "test_mean": 8.495798941798942
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.49309523809523814,
+            "test_mean": 0.4612380952380953
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.07069842905909926,
+            "test_mean": 0.06971358486962698
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9292124501740002,
+          "balanced_accuracy": 0.9291434927697442
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8628968343909401,
+          "balanced_accuracy": 0.863568376068376
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.265,
+            "test_mean": 9.281777777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.8224444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021662861032204495,
+            "test_mean": 0.02505510092630155
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9283333333333333,
+          "macro_f1": 0.9272161727034212,
+          "balanced_accuracy": 0.9274193548387097
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8608647795046573,
+          "balanced_accuracy": 0.8615918803418804
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.156666666666666,
+            "test_mean": 9.161777777777779
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.89,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021429187000936104,
+            "test_mean": 0.025305941384492645
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9283333333333333,
+          "macro_f1": 0.927207723146988,
+          "balanced_accuracy": 0.9274193548387097
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8619740761949132,
+          "balanced_accuracy": 0.8628739316239317
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.979444444444443,
+            "test_mean": 8.988666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8872222222222221,
+            "test_mean": 0.82
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0214074672673208,
+            "test_mean": 0.02501903599272999
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.28603877677367767,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9292531315188697,
+          "balanced_accuracy": 0.9291434927697442
+        },
+        "test": {
+          "accuracy": 0.8633333333333333,
+          "macro_f1": 0.8636264986062014,
+          "balanced_accuracy": 0.8642628205128204
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.251666666666667,
+            "test_mean": 9.269333333333334
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8894444444444444,
+            "test_mean": 0.8237777777777777
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021659168881985047,
+            "test_mean": 0.024978820888739497
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.435,
+          "macro_f1": 0.42256872038810744,
+          "balanced_accuracy": 0.4329810901001113
+        },
+        "test": {
+          "accuracy": 0.36933333333333335,
+          "macro_f1": 0.35813571087299134,
+          "balanced_accuracy": 0.3679487179487179
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 3.5522486772486777,
+            "test_mean": 3.4629206349206347
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3784391534391534,
+            "test_mean": 0.3506137566137566
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.11663628701179746,
+            "test_mean": 0.11736997528177089
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.716984126984127,
+            "test_mean": 0.7315978835978837
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9292124501740002,
+          "balanced_accuracy": 0.9291434927697442
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8628968343909401,
+          "balanced_accuracy": 0.863568376068376
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.265,
+            "test_mean": 9.281555555555554
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.8224444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021662861032204495,
+            "test_mean": 0.02507680044343902
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0002222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9237087849092462,
+          "balanced_accuracy": 0.9239710789766408
+        },
+        "test": {
+          "accuracy": 0.86,
+          "macro_f1": 0.8600544557336361,
+          "balanced_accuracy": 0.8609508547008546
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.108333333333333,
+            "test_mean": 9.084666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8883333333333333,
+            "test_mean": 0.8202222222222222
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02185148044127143,
+            "test_mean": 0.026183644099988867
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.01,
+            "test_mean": 0.015555555555555552
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9283333333333333,
+          "macro_f1": 0.9273555533465816,
+          "balanced_accuracy": 0.9274193548387097
+        },
+        "test": {
+          "accuracy": 0.8566666666666667,
+          "macro_f1": 0.8562402601419811,
+          "balanced_accuracy": 0.8574252136752136
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.887777777777776,
+            "test_mean": 8.846444444444446
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8838888888888887,
+            "test_mean": 0.8124444444444445
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02243613548602702,
+            "test_mean": 0.02679405357502401
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.018333333333333333,
+            "test_mean": 0.027999999999999994
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.29428598104949544,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9292124501740002,
+          "balanced_accuracy": 0.9291434927697442
+        },
+        "test": {
+          "accuracy": 0.8633333333333333,
+          "macro_f1": 0.8635866448522226,
+          "balanced_accuracy": 0.8642628205128204
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.260555555555555,
+            "test_mean": 9.276222222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.8233333333333334
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021641701168070238,
+            "test_mean": 0.024997708632921178
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0002222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.43666666666666665,
+          "macro_f1": 0.3941035225985331,
+          "balanced_accuracy": 0.4311457174638488
+        },
+        "test": {
+          "accuracy": 0.384,
+          "macro_f1": 0.35707445332232546,
+          "balanced_accuracy": 0.3795405982905983
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 2.098015873015873,
+            "test_mean": 2.024571428571429
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.29478835978835977,
+            "test_mean": 0.2749206349206349
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.1331622419533906,
+            "test_mean": 0.13393863848529797
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9124338624338626,
+            "test_mean": 0.9231746031746032
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9292124501740002,
+          "balanced_accuracy": 0.9291434927697442
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8628968343909401,
+          "balanced_accuracy": 0.863568376068376
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.265,
+            "test_mean": 9.280666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.8224444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021650437934117184,
+            "test_mean": 0.025075701773373614
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0004444444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9288933977429581,
+          "balanced_accuracy": 0.9290322580645162
+        },
+        "test": {
+          "accuracy": 0.8586666666666667,
+          "macro_f1": 0.8587053037093935,
+          "balanced_accuracy": 0.8595085470085471
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.092222222222222,
+            "test_mean": 9.074
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8894444444444444,
+            "test_mean": 0.818888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02211730607630064,
+            "test_mean": 0.02627823252127402
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.014444444444444444,
+            "test_mean": 0.01888888888888889
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9266666666666666,
+          "macro_f1": 0.9251891757164484,
+          "balanced_accuracy": 0.9254727474972191
+        },
+        "test": {
+          "accuracy": 0.8546666666666667,
+          "macro_f1": 0.8543574627782512,
+          "balanced_accuracy": 0.8553418803418802
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.863333333333333,
+            "test_mean": 8.812222222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8855555555555554,
+            "test_mean": 0.8104444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022151327037718146,
+            "test_mean": 0.027127055153250694
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.025,
+            "test_mean": 0.03622222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9292124501740002,
+          "balanced_accuracy": 0.9291434927697442
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8628968343909401,
+          "balanced_accuracy": 0.863568376068376
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.265,
+            "test_mean": 9.280666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.8224444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021650437934117184,
+            "test_mean": 0.025075701774201462
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0004444444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.4666666666666667,
+          "macro_f1": 0.4244516001803576,
+          "balanced_accuracy": 0.46151279199110123
+        },
+        "test": {
+          "accuracy": 0.43,
+          "macro_f1": 0.396224398243199,
+          "balanced_accuracy": 0.4261752136752137
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.4163756613756615,
+            "test_mean": 1.3815238095238092
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.24880952380952379,
+            "test_mean": 0.23330158730158732
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.14091256155538812,
+            "test_mean": 0.14150931661091154
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9862433862433861,
+            "test_mean": 0.9904232804232803
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8628968343909401,
+          "balanced_accuracy": 0.863568376068376
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.263333333333334,
+            "test_mean": 9.279555555555556
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8911111111111111,
+            "test_mean": 0.8224444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021596438948892883,
+            "test_mean": 0.025078128835600285
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0016666666666666668,
+            "test_mean": 0.0006666666666666666
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9333333333333333,
+          "macro_f1": 0.9324179290578026,
+          "balanced_accuracy": 0.9324805339265853
+        },
+        "test": {
+          "accuracy": 0.86,
+          "macro_f1": 0.8600260164510761,
+          "balanced_accuracy": 0.8608440170940173
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.08,
+            "test_mean": 9.070666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8888888888888887,
+            "test_mean": 0.82
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022067579520969757,
+            "test_mean": 0.025929309529355828
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.019444444444444445,
+            "test_mean": 0.021555555555555553
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.935,
+          "macro_f1": 0.9339936140941008,
+          "balanced_accuracy": 0.9340934371523917
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8569782211976994,
+          "balanced_accuracy": 0.8579059829059827
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.828333333333333,
+            "test_mean": 8.758
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8838888888888887,
+            "test_mean": 0.8117777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02276433709103407,
+            "test_mean": 0.027089198052469225
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.03444444444444444,
+            "test_mean": 0.04755555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.307873442869115,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8621901528375371,
+          "balanced_accuracy": 0.8628739316239316
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.272222222222224,
+            "test_mean": 9.29
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8911111111111111,
+            "test_mean": 0.822
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02148396611627605,
+            "test_mean": 0.025109633611101245
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0016666666666666668,
+            "test_mean": 0.0002222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.49,
+          "macro_f1": 0.43960024714757395,
+          "balanced_accuracy": 0.4836484983314794
+        },
+        "test": {
+          "accuracy": 0.4553333333333333,
+          "macro_f1": 0.4098766533410553,
+          "balanced_accuracy": 0.44989316239316235
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.197116402116402,
+            "test_mean": 1.18621164021164
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23796296296296296,
+            "test_mean": 0.22223280423280423
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.14042080269919502,
+            "test_mean": 0.14059940531897167
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9987830687830687,
+            "test_mean": 0.9993862433862435
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.8633333333333333,
+          "macro_f1": 0.8635743934395508,
+          "balanced_accuracy": 0.8642094017094017
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.262777777777776,
+            "test_mean": 9.278888888888888
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8916666666666667,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02155527487397194,
+            "test_mean": 0.025089076371863483
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0022222222222222222,
+            "test_mean": 0.0011111111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9287610184100087,
+          "balanced_accuracy": 0.9290322580645162
+        },
+        "test": {
+          "accuracy": 0.8593333333333333,
+          "macro_f1": 0.8595233504879282,
+          "balanced_accuracy": 0.8601495726495727
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.069444444444443,
+            "test_mean": 9.055777777777777
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8872222222222221,
+            "test_mean": 0.8197777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02206953536356903,
+            "test_mean": 0.02625517423099114
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.022777777777777775,
+            "test_mean": 0.026888888888888886
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9286777859244749,
+          "balanced_accuracy": 0.9289210233592881
+        },
+        "test": {
+          "accuracy": 0.8593333333333333,
+          "macro_f1": 0.8593984675186281,
+          "balanced_accuracy": 0.8599358974358975
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.777777777777779,
+            "test_mean": 8.728444444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8111111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022940134898914645,
+            "test_mean": 0.02773243748024106
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.048888888888888885,
+            "test_mean": 0.06177777777777777
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.31751500015244266,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8628677118861481,
+          "balanced_accuracy": 0.8635149572649572
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.278888888888888,
+            "test_mean": 9.29888888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8911111111111111,
+            "test_mean": 0.8211111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02153825201197631,
+            "test_mean": 0.025162065131175852
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0022222222222222222,
+            "test_mean": 0.0004444444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.5416666666666666,
+          "macro_f1": 0.5031130379531945,
+          "balanced_accuracy": 0.5378754171301445
+        },
+        "test": {
+          "accuracy": 0.4693333333333333,
+          "macro_f1": 0.42848746856965036,
+          "balanced_accuracy": 0.4657585470085469
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.1,
+            "test_mean": 1.09410582010582
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23870370370370372,
+            "test_mean": 0.21934391534391534
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.1368551624767364,
+            "test_mean": 0.1375770929578751
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.999920634920635,
+            "test_mean": 0.999925925925926
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.8633333333333333,
+          "macro_f1": 0.8636034512789068,
+          "balanced_accuracy": 0.8642094017094017
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.262777777777776,
+            "test_mean": 9.275777777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8916666666666667,
+            "test_mean": 0.823111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021553530395030975,
+            "test_mean": 0.025064924800768495
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0027777777777777775,
+            "test_mean": 0.0022222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.935,
+          "macro_f1": 0.9339793880500018,
+          "balanced_accuracy": 0.9340934371523917
+        },
+        "test": {
+          "accuracy": 0.8586666666666667,
+          "macro_f1": 0.8588513530659274,
+          "balanced_accuracy": 0.8595085470085471
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.064444444444444,
+            "test_mean": 9.038222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8894444444444444,
+            "test_mean": 0.82
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021840095483284028,
+            "test_mean": 0.025901717372031674
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.02722222222222222,
+            "test_mean": 0.03311111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9231805935066475,
+          "balanced_accuracy": 0.9237486095661847
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8575396737257437,
+          "balanced_accuracy": 0.8582264957264958
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.749444444444443,
+            "test_mean": 8.684222222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8766666666666667,
+            "test_mean": 0.81
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02329324548365548,
+            "test_mean": 0.02762328973888523
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.06166666666666667,
+            "test_mean": 0.07622222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.32825894021333607,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8621607190685946,
+          "balanced_accuracy": 0.8628205128205128
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.28888888888889,
+            "test_mean": 9.306
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.821111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02171442443091008,
+            "test_mean": 0.02517896713751058
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0027777777777777775,
+            "test_mean": 0.0017777777777777776
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "partial",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.56,
+          "macro_f1": 0.5243837281654331,
+          "balanced_accuracy": 0.5557285873192437
+        },
+        "test": {
+          "accuracy": 0.48,
+          "macro_f1": 0.440483809096214,
+          "balanced_accuracy": 0.476655982905983
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.0812698412698412,
+            "test_mean": 1.0774285714285712
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.24177248677248675,
+            "test_mean": 0.22112169312169308
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13612520494158306,
+            "test_mean": 0.13616273930463843
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 1.0,
+            "test_mean": 0.999968253968254
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.8633333333333333,
+          "macro_f1": 0.8636034512789068,
+          "balanced_accuracy": 0.8642094017094017
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.262777777777776,
+            "test_mean": 9.272666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8916666666666667,
+            "test_mean": 0.8233333333333334
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021556208262013064,
+            "test_mean": 0.02504615687682397
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0033333333333333335,
+            "test_mean": 0.0031111111111111105
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "linear",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9383333333333334,
+          "macro_f1": 0.937320221053626,
+          "balanced_accuracy": 0.9374304783092324
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8576035918210184,
+          "balanced_accuracy": 0.8581196581196581
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.057222222222224,
+            "test_mean": 9.030888888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8916666666666667,
+            "test_mean": 0.820888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021641750674591297,
+            "test_mean": 0.02590433071201874
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.031111111111111107,
+            "test_mean": 0.03666666666666667
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "fwpd",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9234165895710997,
+          "balanced_accuracy": 0.9239710789766409
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8619410449657934,
+          "balanced_accuracy": 0.8623931623931623
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.723888888888888,
+            "test_mean": 8.648888888888887
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8772222222222221,
+            "test_mean": 0.8115555555555555
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023167203613815624,
+            "test_mean": 0.027507977151001492
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.07055555555555555,
+            "test_mean": 0.08666666666666667
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1801,
+        "method": "crest_logn",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3347574375936657,
+        "fwpd_diameter": 2.920269294215561,
+        "validation": {
+          "accuracy": 0.9316666666666666,
+          "macro_f1": 0.9310390121467291,
+          "balanced_accuracy": 0.9308676307007786
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8607280421350021,
+          "balanced_accuracy": 0.861431623931624
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.292222222222222,
+            "test_mean": 9.310222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8905555555555554,
+            "test_mean": 0.8202222222222223
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02172815669845376,
+            "test_mean": 0.02516055773426261
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0033333333333333335,
+            "test_mean": 0.0022222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "dataset": "pendigits",
+    "source_path": "/workspace/scratch/f0c1f05f714d/icbar_new/data/pendigits.npz",
+    "source_sha256": "48c7a59627e60cbb39644eaf3793e03bb81ef2f4ad460666310752cc61d618eb",
+    "source_rows": 10992,
+    "deduplicated_rows": 10992,
+    "features": 16,
+    "classes": 10,
+    "core_count": 512,
+    "scaler_count": 256,
+    "validation_count": 600,
+    "test_count": 1500,
+    "low_pool_count": 6126,
+    "requested_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "actual_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      6126
+    ],
+    "partition_seed": 407,
+    "validation_seed": 408,
+    "test_seed": 409,
+    "scaler_seed": 410,
+    "memory_order": "random within class and proportional class interleaving",
+    "original_official_test": true,
+    "indices_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_indices.npz",
+    "indices_sha256": "6ed52e3dd818483101658b003e6c6a8aea8b77f832e8a8c1284c1c8d1a5461e7",
+    "seed": 1802,
+    "frozen_parameters": {
+      "partial": {
+        "parameter": 0.0,
+        "k": 63,
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.39106041451738005,
+        "balanced_accuracy": 0.4271412680756395
+      },
+      "crest": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.925,
+        "macro_f1": 0.9243919518600412,
+        "balanced_accuracy": 0.9246384872080089
+      },
+      "linear": {
+        "parameter": 0.1,
+        "k": 3,
+        "accuracy": 0.9283333333333333,
+        "macro_f1": 0.9278845786263229,
+        "balanced_accuracy": 0.92797552836485
+      },
+      "fwpd": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.925,
+        "macro_f1": 0.9250484594192528,
+        "balanced_accuracy": 0.924972191323693
+      },
+      "crest_logn": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.925,
+        "macro_f1": 0.9243919518600412,
+        "balanced_accuracy": 0.9246384872080089
+      }
+    },
+    "freeze_record_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_1802_frozen.json",
+    "freeze_record_sha256": "d067d49ebaeb1a65532be7e194eaa456114a8e4a23fe3263030cd20763ff0ec3",
+    "predictions_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_1802_predictions.npz",
+    "predictions_sha256": "45fa48398c386cd044a4cdeb6bbb0592bef3724fa5de0ee3ca76344be6d2d6dd",
+    "elapsed_seconds": 2.374310567000066,
+    "sweep": [
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.7883333333333333,
+          "macro_f1": 0.7768811055818186,
+          "balanced_accuracy": 0.78559510567297
+        },
+        "test": {
+          "accuracy": 0.7213333333333334,
+          "macro_f1": 0.7104579293868982,
+          "balanced_accuracy": 0.7202457264957264
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.571931216931215,
+            "test_mean": 8.648931216931217
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.49322751322751324,
+            "test_mean": 0.4618941798941799
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.06908895040315295,
+            "test_mean": 0.06838322466264957
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8560723346518658,
+          "balanced_accuracy": 0.8595619658119658
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.303333333333333,
+            "test_mean": 9.381555555555558
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02183746388285524,
+            "test_mean": 0.023816756472405463
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9296390124071099,
+          "balanced_accuracy": 0.9296996662958845
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8562186773225271,
+          "balanced_accuracy": 0.8595085470085471
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.2,
+            "test_mean": 9.281333333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8827777777777777,
+            "test_mean": 0.8237777777777777
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021558984651540717,
+            "test_mean": 0.023864291003491318
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9299248230277877,
+          "balanced_accuracy": 0.9299221357063404
+        },
+        "test": {
+          "accuracy": 0.8633333333333333,
+          "macro_f1": 0.8622869184166368,
+          "balanced_accuracy": 0.8645833333333334
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.033333333333333,
+            "test_mean": 9.120222222222223
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8811111111111111,
+            "test_mean": 0.826888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02119307029681901,
+            "test_mean": 0.023816222045467128
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.28603877677367767,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9216666666666666,
+          "macro_f1": 0.9210190511496865,
+          "balanced_accuracy": 0.9213014460511679
+        },
+        "test": {
+          "accuracy": 0.8566666666666667,
+          "macro_f1": 0.854820345272454,
+          "balanced_accuracy": 0.8581730769230769
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.29388888888889,
+            "test_mean": 9.372666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8811111111111113,
+            "test_mean": 0.8222222222222222
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021786186628871492,
+            "test_mean": 0.023786700183318726
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.42833333333333334,
+          "macro_f1": 0.40216721570649067,
+          "balanced_accuracy": 0.42330367074527253
+        },
+        "test": {
+          "accuracy": 0.4033333333333333,
+          "macro_f1": 0.3760365985251762,
+          "balanced_accuracy": 0.39791666666666664
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 3.6782010582010587,
+            "test_mean": 3.6762010582010585
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3886243386243386,
+            "test_mean": 0.36914285714285716
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.11249675934907619,
+            "test_mean": 0.11077194891278706
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7104232804232804,
+            "test_mean": 0.717005291005291
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8560723346518658,
+          "balanced_accuracy": 0.8595619658119658
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.300555555555556,
+            "test_mean": 9.381111111111112
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021817747105119956,
+            "test_mean": 0.02381543551426795
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0002222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9283333333333333,
+          "macro_f1": 0.9279514854275268,
+          "balanced_accuracy": 0.92797552836485
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8590664958027832,
+          "balanced_accuracy": 0.8622329059829059
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.159444444444444,
+            "test_mean": 9.230666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8811111111111111,
+            "test_mean": 0.8224444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021923173354524705,
+            "test_mean": 0.024494105567017366
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.007222222222222222,
+            "test_mean": 0.010444444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9249908754016183,
+          "balanced_accuracy": 0.9248609566184649
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8609518827523734,
+          "balanced_accuracy": 0.8632478632478632
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.934444444444443,
+            "test_mean": 8.98488888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8733333333333333,
+            "test_mean": 0.8217777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02252543438019024,
+            "test_mean": 0.025198517605558864
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.01833333333333333,
+            "test_mean": 0.02666666666666666
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.29428598104949544,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9233333333333333,
+          "macro_f1": 0.9226546036625161,
+          "balanced_accuracy": 0.9229143492769746
+        },
+        "test": {
+          "accuracy": 0.8586666666666667,
+          "macro_f1": 0.8568728209316687,
+          "balanced_accuracy": 0.8602029914529915
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.297222222222222,
+            "test_mean": 9.37888888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8811111111111111,
+            "test_mean": 0.8228888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021803064811974762,
+            "test_mean": 0.02379258739617136
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0002222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.43333333333333335,
+          "macro_f1": 0.39106041451738005,
+          "balanced_accuracy": 0.4271412680756395
+        },
+        "test": {
+          "accuracy": 0.38866666666666666,
+          "macro_f1": 0.3492452380984812,
+          "balanced_accuracy": 0.3828525641025641
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 2.262962962962963,
+            "test_mean": 2.2123174603174607
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.30931216931216926,
+            "test_mean": 0.2946560846560846
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.12959630880406295,
+            "test_mean": 0.12858874105524135
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9022751322751321,
+            "test_mean": 0.9114920634920636
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8554233094013753,
+          "balanced_accuracy": 0.8588675213675213
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.300555555555556,
+            "test_mean": 9.380222222222224
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021817747105119956,
+            "test_mean": 0.023812864871902595
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0004444444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9283333333333333,
+          "macro_f1": 0.9278845786263229,
+          "balanced_accuracy": 0.92797552836485
+        },
+        "test": {
+          "accuracy": 0.8593333333333333,
+          "macro_f1": 0.8577669376442811,
+          "balanced_accuracy": 0.8608440170940173
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.145555555555557,
+            "test_mean": 9.217777777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022027858035225004,
+            "test_mean": 0.024429384352742795
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.010555555555555556,
+            "test_mean": 0.014444444444444442
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9250484594192528,
+          "balanced_accuracy": 0.924972191323693
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8595513681012148,
+          "balanced_accuracy": 0.8618589743589744
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.903333333333334,
+            "test_mean": 8.956666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.87,
+            "test_mean": 0.8215555555555555
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022828073566779496,
+            "test_mean": 0.02544124139545278
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.02666666666666667,
+            "test_mean": 0.03511111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8554233094013753,
+          "balanced_accuracy": 0.8588675213675213
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.300555555555556,
+            "test_mean": 9.380222222222224
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021817747105119956,
+            "test_mean": 0.023812864871902595
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0004444444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.44166666666666665,
+          "macro_f1": 0.4054685202634051,
+          "balanced_accuracy": 0.4364293659621802
+        },
+        "test": {
+          "accuracy": 0.4146666666666667,
+          "macro_f1": 0.387068663664361,
+          "balanced_accuracy": 0.4113782051282051
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.5047883597883596,
+            "test_mean": 1.4865079365079363
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2616402116402117,
+            "test_mean": 0.2497142857142857
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13748420209480972,
+            "test_mean": 0.1363486764948204
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9853703703703703,
+            "test_mean": 0.9873121693121694
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8560724868993732,
+          "balanced_accuracy": 0.8595619658119658
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.300555555555556,
+            "test_mean": 9.379555555555557
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8816666666666667,
+            "test_mean": 0.8228888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021817747105119956,
+            "test_mean": 0.023727398791660866
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0005555555555555556,
+            "test_mean": 0.0011111111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9295944581618588,
+          "balanced_accuracy": 0.9296996662958843
+        },
+        "test": {
+          "accuracy": 0.8593333333333333,
+          "macro_f1": 0.8578456678215858,
+          "balanced_accuracy": 0.8608440170940173
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.139444444444445,
+            "test_mean": 9.204
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8805555555555554,
+            "test_mean": 0.8215555555555555
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022288030569131177,
+            "test_mean": 0.02449210206036352
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.012777777777777777,
+            "test_mean": 0.01955555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.92,
+          "macro_f1": 0.9196934489207317,
+          "balanced_accuracy": 0.9196885428253614
+        },
+        "test": {
+          "accuracy": 0.8653333333333333,
+          "macro_f1": 0.8643418651797834,
+          "balanced_accuracy": 0.8666666666666666
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.863888888888889,
+            "test_mean": 8.916666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.87,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022972612996689148,
+            "test_mean": 0.0252708661671107
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.03666666666666667,
+            "test_mean": 0.04577777777777777
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.307873442869115,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9233333333333333,
+          "macro_f1": 0.9226897851992458,
+          "balanced_accuracy": 0.9229143492769744
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8554362055813106,
+          "balanced_accuracy": 0.8589209401709402
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.312222222222221,
+            "test_mean": 9.385777777777779
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8805555555555554,
+            "test_mean": 0.8228888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02188059088463585,
+            "test_mean": 0.023749831940771803
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0011111111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.5016666666666667,
+          "macro_f1": 0.46594135858098673,
+          "balanced_accuracy": 0.49727474972191327
+        },
+        "test": {
+          "accuracy": 0.46,
+          "macro_f1": 0.4277560091895477,
+          "balanced_accuracy": 0.455448717948718
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.2148677248677249,
+            "test_mean": 1.2126666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.24216931216931215,
+            "test_mean": 0.22988359788359788
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13873804485987104,
+            "test_mean": 0.13769519612145803
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9991798941798942,
+            "test_mean": 0.9992804232804233
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8560724868993732,
+          "balanced_accuracy": 0.8595619658119658
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.296111111111111,
+            "test_mean": 9.379555555555557
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8827777777777777,
+            "test_mean": 0.8228888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0217067868857541,
+            "test_mean": 0.023735684310810436
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0022222222222222222,
+            "test_mean": 0.0013333333333333333
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9296459296198408,
+          "balanced_accuracy": 0.9296996662958843
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8604274581743621,
+          "balanced_accuracy": 0.8636217948717949
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.136666666666667,
+            "test_mean": 9.188
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8805555555555554,
+            "test_mean": 0.8215555555555557
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0221121673244569,
+            "test_mean": 0.024446450495368078
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.015555555555555553,
+            "test_mean": 0.025333333333333333
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9133333333333333,
+          "macro_f1": 0.9130473817987035,
+          "balanced_accuracy": 0.9129032258064516
+        },
+        "test": {
+          "accuracy": 0.86,
+          "macro_f1": 0.8592132403160495,
+          "balanced_accuracy": 0.8613782051282051
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.831666666666667,
+            "test_mean": 8.863333333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8666666666666667,
+            "test_mean": 0.8193333333333334
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023195385976384084,
+            "test_mean": 0.025939733678578505
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.048888888888888885,
+            "test_mean": 0.06155555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.31751500015244266,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.92,
+          "macro_f1": 0.9191742888877631,
+          "balanced_accuracy": 0.9194660734149055
+        },
+        "test": {
+          "accuracy": 0.856,
+          "macro_f1": 0.8539009580371358,
+          "balanced_accuracy": 0.857638888888889
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.318333333333333,
+            "test_mean": 9.395555555555555
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8805555555555554,
+            "test_mean": 0.822
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021888415629251135,
+            "test_mean": 0.023828160599908894
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0016666666666666668,
+            "test_mean": 0.0013333333333333333
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.515,
+          "macro_f1": 0.4841958885252152,
+          "balanced_accuracy": 0.5106229143492771
+        },
+        "test": {
+          "accuracy": 0.44266666666666665,
+          "macro_f1": 0.4058668525042501,
+          "balanced_accuracy": 0.43808760683760684
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.1065079365079364,
+            "test_mean": 1.1049312169312169
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2357936507936508,
+            "test_mean": 0.22020105820105815
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13572504073854474,
+            "test_mean": 0.1355122172744186
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.999920634920635,
+            "test_mean": 0.999904761904762
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8560724868993732,
+          "balanced_accuracy": 0.8595619658119658
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.295,
+            "test_mean": 9.377777777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8827777777777777,
+            "test_mean": 0.8224444444444445
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021604199553839864,
+            "test_mean": 0.02380537782319718
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0033333333333333335,
+            "test_mean": 0.0026666666666666666
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9296459296198408,
+          "balanced_accuracy": 0.9296996662958843
+        },
+        "test": {
+          "accuracy": 0.8613333333333333,
+          "macro_f1": 0.859819031682914,
+          "balanced_accuracy": 0.8630341880341881
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.13,
+            "test_mean": 9.176666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8794444444444444,
+            "test_mean": 0.822888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022108018290665415,
+            "test_mean": 0.024272320952162977
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.018333333333333333,
+            "test_mean": 0.029555555555555554
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.92,
+          "macro_f1": 0.9197619666895183,
+          "balanced_accuracy": 0.9196885428253616
+        },
+        "test": {
+          "accuracy": 0.86,
+          "macro_f1": 0.8593493582198644,
+          "balanced_accuracy": 0.861111111111111
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.806666666666667,
+            "test_mean": 8.801111111111112
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8711111111111113,
+            "test_mean": 0.8184444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02272744826041162,
+            "test_mean": 0.026140374017775882
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.06,
+            "test_mean": 0.08044444444444444
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.32825894021333607,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9183333333333333,
+          "macro_f1": 0.9175143486780994,
+          "balanced_accuracy": 0.9178531701890991
+        },
+        "test": {
+          "accuracy": 0.8546666666666667,
+          "macro_f1": 0.8525850639090995,
+          "balanced_accuracy": 0.8563568376068377
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.327222222222224,
+            "test_mean": 9.402888888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8805555555555556,
+            "test_mean": 0.8208888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.021929314077521363,
+            "test_mean": 0.023915411186921923
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0022222222222222222,
+            "test_mean": 0.0022222222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "partial",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.5216666666666666,
+          "macro_f1": 0.48120905626613275,
+          "balanced_accuracy": 0.5160734149054506
+        },
+        "test": {
+          "accuracy": 0.4533333333333333,
+          "macro_f1": 0.4164417107960722,
+          "balanced_accuracy": 0.44813034188034184
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.0797089947089948,
+            "test_mean": 1.0778201058201058
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23886243386243383,
+            "test_mean": 0.22176719576719575
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.1340805609264071,
+            "test_mean": 0.13447635497239532
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.999973544973545,
+            "test_mean": 0.9999470899470899
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.925,
+          "macro_f1": 0.9243919518600412,
+          "balanced_accuracy": 0.9246384872080089
+        },
+        "test": {
+          "accuracy": 0.8586666666666667,
+          "macro_f1": 0.8567187198479793,
+          "balanced_accuracy": 0.8602564102564102
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.291666666666666,
+            "test_mean": 9.374666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8827777777777777,
+            "test_mean": 0.8226666666666667
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02170453017318828,
+            "test_mean": 0.02373520610936814
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0044444444444444444,
+            "test_mean": 0.004
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "linear",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.93,
+          "macro_f1": 0.9297090582875412,
+          "balanced_accuracy": 0.9296996662958845
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8608885100010267,
+          "balanced_accuracy": 0.8637820512820513
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.127777777777776,
+            "test_mean": 9.170666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8788888888888887,
+            "test_mean": 0.8228888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.022216266246719494,
+            "test_mean": 0.024320159615224435
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.020555555555555553,
+            "test_mean": 0.03266666666666666
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "fwpd",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9133333333333333,
+          "macro_f1": 0.9131766041965577,
+          "balanced_accuracy": 0.9130144605116796
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8600949395605031,
+          "balanced_accuracy": 0.8616987179487179
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.758888888888889,
+            "test_mean": 8.764444444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8655555555555556,
+            "test_mean": 0.8177777777777777
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023135071508586406,
+            "test_mean": 0.026405936404752233
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.07388888888888888,
+            "test_mean": 0.0922222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1802,
+        "method": "crest_logn",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3347574375936657,
+        "fwpd_diameter": 2.8710398873810004,
+        "validation": {
+          "accuracy": 0.9183333333333333,
+          "macro_f1": 0.9175143486780994,
+          "balanced_accuracy": 0.9178531701890991
+        },
+        "test": {
+          "accuracy": 0.8546666666666667,
+          "macro_f1": 0.8525726167530736,
+          "balanced_accuracy": 0.8563568376068377
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.331666666666667,
+            "test_mean": 9.408
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8794444444444446,
+            "test_mean": 0.8215555555555555
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02214148701685998,
+            "test_mean": 0.023820402147248388
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0027777777777777775,
+            "test_mean": 0.002888888888888889
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "dataset": "pendigits",
+    "source_path": "/workspace/scratch/f0c1f05f714d/icbar_new/data/pendigits.npz",
+    "source_sha256": "48c7a59627e60cbb39644eaf3793e03bb81ef2f4ad460666310752cc61d618eb",
+    "source_rows": 10992,
+    "deduplicated_rows": 10992,
+    "features": 16,
+    "classes": 10,
+    "core_count": 512,
+    "scaler_count": 256,
+    "validation_count": 600,
+    "test_count": 1500,
+    "low_pool_count": 6126,
+    "requested_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "actual_additions": [
+      0,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      6126
+    ],
+    "partition_seed": 407,
+    "validation_seed": 408,
+    "test_seed": 409,
+    "scaler_seed": 410,
+    "memory_order": "random within class and proportional class interleaving",
+    "original_official_test": true,
+    "indices_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_indices.npz",
+    "indices_sha256": "6ed52e3dd818483101658b003e6c6a8aea8b77f832e8a8c1284c1c8d1a5461e7",
+    "seed": 1803,
+    "frozen_parameters": {
+      "partial": {
+        "parameter": 0.0,
+        "k": 63,
+        "accuracy": 0.40166666666666667,
+        "macro_f1": 0.38435020013240667,
+        "balanced_accuracy": 0.40016685205784197
+      },
+      "crest": {
+        "parameter": 0.1,
+        "k": 3,
+        "accuracy": 0.895,
+        "macro_f1": 0.8935275422435053,
+        "balanced_accuracy": 0.8934927697441601
+      },
+      "linear": {
+        "parameter": 0.1,
+        "k": 3,
+        "accuracy": 0.885,
+        "macro_f1": 0.8833549199926921,
+        "balanced_accuracy": 0.8835928809788653
+      },
+      "fwpd": {
+        "parameter": 0.3,
+        "k": 3,
+        "accuracy": 0.8883333333333333,
+        "macro_f1": 0.8867597146724442,
+        "balanced_accuracy": 0.8869299221357064
+      },
+      "crest_logn": {
+        "parameter": 0.1,
+        "k": 3,
+        "accuracy": 0.895,
+        "macro_f1": 0.8935275422435053,
+        "balanced_accuracy": 0.8934927697441601
+      }
+    },
+    "freeze_record_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_1803_frozen.json",
+    "freeze_record_sha256": "999b36a279a89f78afb8e8eef563a022cf534c1542d9587faf9442af38f6da68",
+    "predictions_file": "/workspace/scratch/f0c1f05f714d/icbar_new/results/expansion_pendigits_1803_predictions.npz",
+    "predictions_sha256": "600a00491024b943ae92d19d10968a8484ae691e30d7ebb8e34c11511c2d2ffa",
+    "elapsed_seconds": 2.400293579999925,
+    "sweep": [
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.7883333333333333,
+          "macro_f1": 0.7788185930905663,
+          "balanced_accuracy": 0.785817575083426
+        },
+        "test": {
+          "accuracy": 0.7286666666666667,
+          "macro_f1": 0.717346368540076,
+          "balanced_accuracy": 0.7275641025641026
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.372169312169312,
+            "test_mean": 8.554962962962964
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.4906349206349206,
+            "test_mean": 0.4615132275132275
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.07106868499801272,
+            "test_mean": 0.06944116641352416
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8916666666666667,
+          "macro_f1": 0.8897409268752172,
+          "balanced_accuracy": 0.8900444938820911
+        },
+        "test": {
+          "accuracy": 0.872,
+          "macro_f1": 0.8710274530777296,
+          "balanced_accuracy": 0.8724358974358974
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.809444444444445,
+            "test_mean": 8.948888888888888
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8583333333333333,
+            "test_mean": 0.8217777777777777
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023482859237636954,
+            "test_mean": 0.02430473570360078
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8866666666666667,
+          "macro_f1": 0.8846969898137484,
+          "balanced_accuracy": 0.8852057842046719
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8605588498998312,
+          "balanced_accuracy": 0.8626068376068377
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.070555555555556,
+            "test_mean": 9.238222222222221
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8566666666666667,
+            "test_mean": 0.822
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023713111330548098,
+            "test_mean": 0.024230004129517407
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8933333333333333,
+          "macro_f1": 0.8914953374534809,
+          "balanced_accuracy": 0.8918798665183537
+        },
+        "test": {
+          "accuracy": 0.8666666666666667,
+          "macro_f1": 0.8649880611380866,
+          "balanced_accuracy": 0.8669871794871795
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.861666666666666,
+            "test_mean": 9.030888888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.855,
+            "test_mean": 0.8224444444444445
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023626727406452927,
+            "test_mean": 0.0239756306198736
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 512,
+        "lowcoverage_added": 0,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.09534625892455924,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8916666666666667,
+          "macro_f1": 0.8897409268752172,
+          "balanced_accuracy": 0.8900444938820911
+        },
+        "test": {
+          "accuracy": 0.8726666666666667,
+          "macro_f1": 0.8717270419451102,
+          "balanced_accuracy": 0.8730769230769232
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.792222222222222,
+            "test_mean": 8.932222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8577777777777779,
+            "test_mean": 0.8222222222222222
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02360453478578064,
+            "test_mean": 0.024333419870585203
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0,
+            "test_mean": 0.0
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.4033333333333333,
+          "macro_f1": 0.38957813515211903,
+          "balanced_accuracy": 0.40433815350389324
+        },
+        "test": {
+          "accuracy": 0.37266666666666665,
+          "macro_f1": 0.35652842056549366,
+          "balanced_accuracy": 0.37361111111111106
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 3.5539682539682538,
+            "test_mean": 3.513005291005291
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.3772222222222222,
+            "test_mean": 0.35768253968253966
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.11533332617194565,
+            "test_mean": 0.11498922616716416
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.7107407407407408,
+            "test_mean": 0.7275238095238095
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8933333333333333,
+          "macro_f1": 0.8918151440745289,
+          "balanced_accuracy": 0.8917686318131256
+        },
+        "test": {
+          "accuracy": 0.8693333333333333,
+          "macro_f1": 0.8681439243879927,
+          "balanced_accuracy": 0.8697649572649573
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.749444444444443,
+            "test_mean": 8.884222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8588888888888889,
+            "test_mean": 0.8193333333333334
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023763613710697327,
+            "test_mean": 0.02482769103224079
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.014444444444444444,
+            "test_mean": 0.014666666666666666
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8866666666666667,
+          "macro_f1": 0.8849371414946997,
+          "balanced_accuracy": 0.8852057842046719
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8590830984339439,
+          "balanced_accuracy": 0.8612713675213675
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.009444444444444,
+            "test_mean": 9.209555555555555
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.856111111111111,
+            "test_mean": 0.8208888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024277441271373795,
+            "test_mean": 0.024574676235516867
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.014444444444444444,
+            "test_mean": 0.006888888888888888
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.885,
+          "macro_f1": 0.8829953808891631,
+          "balanced_accuracy": 0.8834816462736373
+        },
+        "test": {
+          "accuracy": 0.8613333333333333,
+          "macro_f1": 0.859797514520052,
+          "balanced_accuracy": 0.8617521367521366
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.757222222222222,
+            "test_mean": 8.910666666666666
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.851111111111111,
+            "test_mean": 0.814888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024460978899151088,
+            "test_mean": 0.025565944041435917
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.024444444444444442,
+            "test_mean": 0.025111111111111105
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 768,
+        "lowcoverage_added": 256,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.0980953270164985,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8933333333333333,
+          "macro_f1": 0.8918151440745289,
+          "balanced_accuracy": 0.8917686318131256
+        },
+        "test": {
+          "accuracy": 0.8693333333333333,
+          "macro_f1": 0.8681671960465996,
+          "balanced_accuracy": 0.8697115384615385
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.745,
+            "test_mean": 8.871777777777778
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8588888888888889,
+            "test_mean": 0.8188888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023754363189347916,
+            "test_mean": 0.024951036254978846
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.014444444444444444,
+            "test_mean": 0.015777777777777776
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.40166666666666667,
+          "macro_f1": 0.38435020013240667,
+          "balanced_accuracy": 0.40016685205784197
+        },
+        "test": {
+          "accuracy": 0.3993333333333333,
+          "macro_f1": 0.37647886955070586,
+          "balanced_accuracy": 0.39983974358974356
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 2.1541534391534394,
+            "test_mean": 2.092296296296296
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.2952380952380952,
+            "test_mean": 0.2816825396825397
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13169706356588495,
+            "test_mean": 0.13167793555486768
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9027777777777779,
+            "test_mean": 0.9161164021164022
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.895,
+          "macro_f1": 0.8935275422435053,
+          "balanced_accuracy": 0.8934927697441601
+        },
+        "test": {
+          "accuracy": 0.87,
+          "macro_f1": 0.8688484786924324,
+          "balanced_accuracy": 0.8704059829059829
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.722777777777777,
+            "test_mean": 8.862
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8566666666666667,
+            "test_mean": 0.818888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024179236244720716,
+            "test_mean": 0.025150739663590986
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.022777777777777775,
+            "test_mean": 0.01955555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.885,
+          "macro_f1": 0.8833549199926921,
+          "balanced_accuracy": 0.8835928809788653
+        },
+        "test": {
+          "accuracy": 0.8606666666666667,
+          "macro_f1": 0.8590085289947964,
+          "balanced_accuracy": 0.8612179487179488
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.005,
+            "test_mean": 9.195333333333334
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8555555555555554,
+            "test_mean": 0.8193333333333334
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024077897491450936,
+            "test_mean": 0.024850451386637162
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.01722222222222222,
+            "test_mean": 0.010888888888888889
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8883333333333333,
+          "macro_f1": 0.8867597146724442,
+          "balanced_accuracy": 0.8869299221357064
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8609393803569713,
+          "balanced_accuracy": 0.8630341880341881
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.715,
+            "test_mean": 8.873333333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8472222222222221,
+            "test_mean": 0.8144444444444445
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025069824292117526,
+            "test_mean": 0.025825417693911324
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.03555555555555556,
+            "test_mean": 0.034
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 1024,
+        "lowcoverage_added": 512,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.895,
+          "macro_f1": 0.8935275422435053,
+          "balanced_accuracy": 0.8934927697441601
+        },
+        "test": {
+          "accuracy": 0.87,
+          "macro_f1": 0.8688484786924324,
+          "balanced_accuracy": 0.8704059829059829
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.722777777777777,
+            "test_mean": 8.862
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8566666666666667,
+            "test_mean": 0.818888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024179236244720716,
+            "test_mean": 0.025150739663590986
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.022777777777777775,
+            "test_mean": 0.01955555555555555
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.425,
+          "macro_f1": 0.3988196438307492,
+          "balanced_accuracy": 0.42352614015572854
+        },
+        "test": {
+          "accuracy": 0.40066666666666667,
+          "macro_f1": 0.3831972346492312,
+          "balanced_accuracy": 0.4011217948717949
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.4285978835978836,
+            "test_mean": 1.414899470899471
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.244021164021164,
+            "test_mean": 0.2342328042328042
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13982074919201076,
+            "test_mean": 0.13986965394903111
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9863756613756615,
+            "test_mean": 0.9889735449735451
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8916666666666667,
+          "macro_f1": 0.8901880612571645,
+          "balanced_accuracy": 0.8902669632925472
+        },
+        "test": {
+          "accuracy": 0.868,
+          "macro_f1": 0.8670269174834315,
+          "balanced_accuracy": 0.8683760683760683
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.685,
+            "test_mean": 8.821333333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8572222222222223,
+            "test_mean": 0.8148888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024075727582288285,
+            "test_mean": 0.025656592322720422
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.032777777777777774,
+            "test_mean": 0.029777777777777775
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.89,
+          "macro_f1": 0.8888433085441815,
+          "balanced_accuracy": 0.8887652947719689
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8613853075162649,
+          "balanced_accuracy": 0.8633012820512821
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 9.001111111111111,
+            "test_mean": 9.186222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8566666666666667,
+            "test_mean": 0.8197777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024489364455867975,
+            "test_mean": 0.024845944519258208
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.020555555555555553,
+            "test_mean": 0.014
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8933333333333333,
+          "macro_f1": 0.8921381832625326,
+          "balanced_accuracy": 0.8919911012235818
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8555326976462885,
+          "balanced_accuracy": 0.8575320512820512
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.670555555555557,
+            "test_mean": 8.84222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.846111111111111,
+            "test_mean": 0.8124444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025261506151614915,
+            "test_mean": 0.026038941217172474
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.04833333333333333,
+            "test_mean": 0.043555555555555556
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 1536,
+        "lowcoverage_added": 1024,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.10262448095637167,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8933333333333333,
+          "macro_f1": 0.8918300740551279,
+          "balanced_accuracy": 0.8918798665183537
+        },
+        "test": {
+          "accuracy": 0.868,
+          "macro_f1": 0.8669624707018775,
+          "balanced_accuracy": 0.8684294871794872
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.700555555555557,
+            "test_mean": 8.842222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8583333333333333,
+            "test_mean": 0.816
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023944271639920772,
+            "test_mean": 0.02544913685239024
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.030555555555555555,
+            "test_mean": 0.028
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.48833333333333334,
+          "macro_f1": 0.4595044942832532,
+          "balanced_accuracy": 0.48526140155728587
+        },
+        "test": {
+          "accuracy": 0.44866666666666666,
+          "macro_f1": 0.4312548683804831,
+          "balanced_accuracy": 0.44823717948717945
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.193015873015873,
+            "test_mean": 1.1944021164021164
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23293650793650794,
+            "test_mean": 0.21974603174603172
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.14031905331939618,
+            "test_mean": 0.14015629043780936
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9986772486772486,
+            "test_mean": 0.999174603174603
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.89,
+          "macro_f1": 0.8885921201385925,
+          "balanced_accuracy": 0.888654060066741
+        },
+        "test": {
+          "accuracy": 0.866,
+          "macro_f1": 0.8648162538033652,
+          "balanced_accuracy": 0.866346153846154
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.655555555555557,
+            "test_mean": 8.757777777777779
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.856111111111111,
+            "test_mean": 0.812888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023764978006171684,
+            "test_mean": 0.02611275648905171
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.042777777777777776,
+            "test_mean": 0.0451111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.885,
+          "macro_f1": 0.8834799161098086,
+          "balanced_accuracy": 0.8837041156840935
+        },
+        "test": {
+          "accuracy": 0.862,
+          "macro_f1": 0.8606279856428957,
+          "balanced_accuracy": 0.8626068376068377
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.992222222222223,
+            "test_mean": 9.177777777777777
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8583333333333333,
+            "test_mean": 0.8204444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023940767266580627,
+            "test_mean": 0.024855502370744943
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.02444444444444444,
+            "test_mean": 0.018222222222222223
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8883333333333333,
+          "macro_f1": 0.8867777644352289,
+          "balanced_accuracy": 0.8869299221357064
+        },
+        "test": {
+          "accuracy": 0.8573333333333333,
+          "macro_f1": 0.8550341421198313,
+          "balanced_accuracy": 0.8574252136752136
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.635,
+            "test_mean": 8.777333333333333
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8427777777777778,
+            "test_mean": 0.8117777777777777
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025076616967303882,
+            "test_mean": 0.026290338213245074
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.05944444444444444,
+            "test_mean": 0.0611111111111111
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 2560,
+        "lowcoverage_added": 2048,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.10583833338414757,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8916666666666667,
+          "macro_f1": 0.890191084124265,
+          "balanced_accuracy": 0.8902669632925473
+        },
+        "test": {
+          "accuracy": 0.866,
+          "macro_f1": 0.8646111248147633,
+          "balanced_accuracy": 0.8663995726495726
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.69,
+            "test_mean": 8.814222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8566666666666667,
+            "test_mean": 0.8164444444444443
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02376650704536587,
+            "test_mean": 0.025576389421398442
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.03777777777777777,
+            "test_mean": 0.03777777777777778
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.535,
+          "macro_f1": 0.5024995117788603,
+          "balanced_accuracy": 0.5308676307007787
+        },
+        "test": {
+          "accuracy": 0.4846666666666667,
+          "macro_f1": 0.45130384803545,
+          "balanced_accuracy": 0.48210470085470086
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.0980952380952382,
+            "test_mean": 1.1023174603174601
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23656084656084658,
+            "test_mean": 0.22240211640211638
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.136892206075961,
+            "test_mean": 0.13636057779019473
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.999920634920635,
+            "test_mean": 0.9999470899470899
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8866666666666667,
+          "macro_f1": 0.8848952647603083,
+          "balanced_accuracy": 0.885094549499444
+        },
+        "test": {
+          "accuracy": 0.8613333333333333,
+          "macro_f1": 0.8596735683974586,
+          "balanced_accuracy": 0.8614850427350428
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.627777777777776,
+            "test_mean": 8.69511111111111
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.855,
+            "test_mean": 0.8122222222222223
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023863390850213665,
+            "test_mean": 0.02600950943430265
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.05277777777777777,
+            "test_mean": 0.06488888888888887
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8833333333333333,
+          "macro_f1": 0.8815470445547877,
+          "balanced_accuracy": 0.8818687430478308
+        },
+        "test": {
+          "accuracy": 0.86,
+          "macro_f1": 0.8584742894929395,
+          "balanced_accuracy": 0.860576923076923
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.99388888888889,
+            "test_mean": 9.165111111111113
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.86,
+            "test_mean": 0.8197777777777778
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023525574991169074,
+            "test_mean": 0.02481229897547099
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.028888888888888888,
+            "test_mean": 0.023555555555555552
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.89,
+          "macro_f1": 0.8883730865083713,
+          "balanced_accuracy": 0.8885428253615129
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8558870109993999,
+          "balanced_accuracy": 0.857852564102564
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.611666666666666,
+            "test_mean": 8.712222222222222
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.845,
+            "test_mean": 0.808888888888889
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.024681395087391138,
+            "test_mean": 0.026625968207294744
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0711111111111111,
+            "test_mean": 0.07822222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 4608,
+        "lowcoverage_added": 4096,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1094196467377787,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8916666666666667,
+          "macro_f1": 0.8897809033061481,
+          "balanced_accuracy": 0.8900444938820913
+        },
+        "test": {
+          "accuracy": 0.8646666666666667,
+          "macro_f1": 0.8632386759681477,
+          "balanced_accuracy": 0.864903846153846
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.687777777777777,
+            "test_mean": 8.790666666666667
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8566666666666667,
+            "test_mean": 0.817111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023895857137007016,
+            "test_mean": 0.02540999037813809
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.045,
+            "test_mean": 0.050666666666666665
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "partial",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.0,
+        "frozen_k": 63,
+        "effective_parameter": 0.0,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.5316666666666666,
+          "macro_f1": 0.4891495705290338,
+          "balanced_accuracy": 0.5261957730812014
+        },
+        "test": {
+          "accuracy": 0.48333333333333334,
+          "macro_f1": 0.44240972800775136,
+          "balanced_accuracy": 0.47943376068376065
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 1.0788624338624337,
+            "test_mean": 1.0817142857142856
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.23698412698412702,
+            "test_mean": 0.2211957671957672
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.13590114976993942,
+            "test_mean": 0.13592324635339162
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.9999470899470899,
+            "test_mean": 0.999978835978836
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 63.0,
+            "test_mean": 63.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8883333333333333,
+          "macro_f1": 0.8867828781045954,
+          "balanced_accuracy": 0.8868186874304783
+        },
+        "test": {
+          "accuracy": 0.8646666666666667,
+          "macro_f1": 0.8628959763286185,
+          "balanced_accuracy": 0.8647970085470085
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.612222222222224,
+            "test_mean": 8.664888888888889
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8544444444444446,
+            "test_mean": 0.8122222222222223
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.02397369895492577,
+            "test_mean": 0.026107629729848772
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.05888888888888888,
+            "test_mean": 0.0762222222222222
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "linear",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8816666666666667,
+          "macro_f1": 0.8796527732645745,
+          "balanced_accuracy": 0.8801446051167963
+        },
+        "test": {
+          "accuracy": 0.8626666666666667,
+          "macro_f1": 0.8613109826663423,
+          "balanced_accuracy": 0.8632478632478632
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.97888888888889,
+            "test_mean": 9.158444444444445
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8544444444444443,
+            "test_mean": 0.8215555555555555
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.0240747234903069,
+            "test_mean": 0.024699698467014565
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.033888888888888885,
+            "test_mean": 0.027333333333333328
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "fwpd",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.3,
+        "frozen_k": 3,
+        "effective_parameter": 0.3,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.8866666666666667,
+          "macro_f1": 0.8853477320639522,
+          "balanced_accuracy": 0.8853170189099
+        },
+        "test": {
+          "accuracy": 0.858,
+          "macro_f1": 0.8560580834391214,
+          "balanced_accuracy": 0.8580128205128206
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.586666666666666,
+            "test_mean": 8.677777777777777
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8405555555555556,
+            "test_mean": 0.81
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.025199103974737225,
+            "test_mean": 0.026768979486078023
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.0811111111111111,
+            "test_mean": 0.09088888888888888
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      },
+      {
+        "dataset": "pendigits",
+        "seed": 1803,
+        "method": "crest_logn",
+        "memory_n": 6638,
+        "lowcoverage_added": 6126,
+        "frozen_parameter": 0.1,
+        "frozen_k": 3,
+        "effective_parameter": 0.1115858125312219,
+        "fwpd_diameter": 2.805683981063112,
+        "validation": {
+          "accuracy": 0.89,
+          "macro_f1": 0.8882489521568628,
+          "balanced_accuracy": 0.8884315906562849
+        },
+        "test": {
+          "accuracy": 0.8673333333333333,
+          "macro_f1": 0.8659377430555425,
+          "balanced_accuracy": 0.8675747863247864
+        },
+        "diagnostics": {
+          "neighbor_overlap_mean": {
+            "validation_mean": 8.682222222222224,
+            "test_mean": 8.773111111111112
+          },
+          "neighbor_label_purity": {
+            "validation_mean": 0.8555555555555556,
+            "test_mean": 0.819111111111111
+          },
+          "neighbor_clean_mse": {
+            "validation_mean": 0.023996617252317567,
+            "test_mean": 0.02545495825157397
+          },
+          "neighbor_lowcoverage_fraction": {
+            "validation_mean": 0.048333333333333325,
+            "test_mean": 0.058666666666666666
+          },
+          "valid_neighbor_count": {
+            "validation_mean": 3.0,
+            "test_mean": 3.0
+          }
+        }
+      }
+    ]
+  }
+]

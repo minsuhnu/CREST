@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/
+data/downloads/
+data/dataset_manifest_rebuilt.json
+latex/*.aux
+latex/*.log
+latex/*.out
+latex/*.pdf
+latex/*.fls
+latex/*.fdb_latexmk
+latex/*.synctex.gz

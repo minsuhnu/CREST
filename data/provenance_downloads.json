@@ -1,0 +1,125 @@
+[
+  {
+    "name": "letter",
+    "uci_id": 59,
+    "url": "https://archive.ics.uci.edu/static/public/59/letter+recognition.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/59/letter+recognition",
+    "bytes": 387167,
+    "sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+    "members": [
+      "Index",
+      "letter-recognition.data",
+      "letter-recognition.data.Z",
+      "letter-recognition.names"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "pendigits",
+    "uci_id": 81,
+    "url": "https://archive.ics.uci.edu/static/public/81/pen+based+recognition+of+handwritten+digits.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/81/pen+based+recognition+of+handwritten+digits",
+    "bytes": 1668118,
+    "sha256": "1e02bea023613c2b11c9492f6f34caf975420455934f3527d270cee9a1f03b64",
+    "members": [
+      "pendigits-orig.names",
+      "pendigits-orig.tes.Z",
+      "pendigits-orig.tra.Z",
+      "pendigits.names",
+      "pendigits.tes",
+      "pendigits.tra"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "optdigits",
+    "uci_id": 80,
+    "url": "https://archive.ics.uci.edu/static/public/80/optical+recognition+of+handwritten+digits.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+    "bytes": 591292,
+    "sha256": "0d7b054fea010270e9b3f06411c654c5e59547732ad626381980baffe0a23fb0",
+    "members": [
+      "optdigits-orig.cv.Z",
+      "optdigits-orig.names",
+      "optdigits-orig.tra.Z",
+      "optdigits-orig.wdep.Z",
+      "optdigits-orig.windep.Z",
+      "optdigits.names",
+      "optdigits.tes",
+      "optdigits.tra",
+      "readme.txt"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "satimage",
+    "uci_id": 146,
+    "url": "https://archive.ics.uci.edu/static/public/146/statlog+landsat+satellite.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/146/statlog+landsat+satellite",
+    "bytes": 103388,
+    "sha256": "7c54e0e11c872a1b0b647da370d596dcb06746159cce4121d92ccd70b7d7ce3c",
+    "members": [
+      "Index",
+      "sat.doc",
+      "sat.trn",
+      "sat.tst"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "drybean",
+    "uci_id": 602,
+    "url": "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/602/dry+bean+dataset",
+    "bytes": 4738776,
+    "sha256": "0a64eff5be87f48c3dbbfc0a12a56c5d5b5167ef8e61cd45d69b3e7c7130c06f",
+    "members": [
+      "DryBeanDataset/",
+      "DryBeanDataset/Dry_Bean_Dataset.arff",
+      "DryBeanDataset/Dry_Bean_Dataset.txt",
+      "DryBeanDataset/Dry_Bean_Dataset.xlsx"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "shuttle",
+    "uci_id": 148,
+    "url": "https://archive.ics.uci.edu/static/public/148/statlog+shuttle.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/148/statlog+shuttle",
+    "bytes": 430418,
+    "sha256": "a03e1f23755093eff5b8d9656f944ae3240a376065cf4360d090f5fe0aff9bef",
+    "members": [
+      "Index",
+      "shuttle.doc",
+      "shuttle.trn.Z",
+      "shuttle.tst"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "covertype",
+    "uci_id": 31,
+    "url": "https://archive.ics.uci.edu/static/public/31/covertype.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/31/covertype",
+    "bytes": 11251206,
+    "sha256": "89a975c2457cd48e824238ae43c5a3cb762e42c4b4078d9b44a4514055105f6d",
+    "members": [
+      "covtype.data.gz",
+      "covtype.info",
+      "old_covtype.info"
+    ],
+    "downloaded_utc": "2026-11-25"
+  },
+  {
+    "name": "sensorless",
+    "uci_id": 325,
+    "url": "https://archive.ics.uci.edu/static/public/325/dataset+for+sensorless+drive+diagnosis.zip",
+    "landing": "https://archive.ics.uci.edu/dataset/325/dataset+for+sensorless+drive+diagnosis",
+    "bytes": 25620028,
+    "sha256": "fbce04b326362156f007838cec6b12ab462113a467e7cc529f43471065460c77",
+    "members": [
+      "Sensorless_drive_diagnosis.txt"
+    ],
+    "downloaded_utc": "2026-11-25"
+  }
+]

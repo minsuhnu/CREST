@@ -1,0 +1,1538 @@
+{
+  "purpose": "exploratory validation-only baseline pilot",
+  "test_predictions_computed": false,
+  "split_seed": 407,
+  "mask_seed": 147,
+  "cap_train": 3000,
+  "cap_val": 600,
+  "cap_test": 1000,
+  "threads": 2,
+  "datasets": {
+    "pendigits": {
+      "hetero": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 16,
+        "observed_train_fraction": 0.5411666666666667,
+        "observed_validation_fraction": 0.5463541666666667,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.7616666666666667,
+            "macro_f1": 0.7615583495976764,
+            "balanced_accuracy": 0.7615684093437153,
+            "fit_plus_validation_seconds": 0.905051003999688,
+            "warnings": [
+              "Could not find the number of physical cores for the following reason:\nfound 0 physical cores < 1\nReturning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use."
+            ]
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.7483333333333333,
+            "macro_f1": 0.7483405310553618,
+            "balanced_accuracy": 0.7483314794215795,
+            "fit_plus_validation_seconds": 1.449080112000047,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.7266666666666667,
+            "macro_f1": 0.7249244289411572,
+            "balanced_accuracy": 0.7265850945494995,
+            "fit_plus_validation_seconds": 1.107341866999377,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.675,
+            "macro_f1": 0.6679105006594136,
+            "balanced_accuracy": 0.6734705228031146,
+            "fit_plus_validation_seconds": 0.07600193599955674,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.6233333333333333,
+            "macro_f1": 0.6202676100637681,
+            "balanced_accuracy": 0.6231368186874305,
+            "fit_plus_validation_seconds": 0.0062999679994391045,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.6583333333333333,
+            "macro_f1": 0.6554027063725691,
+            "balanced_accuracy": 0.6577864293659621,
+            "fit_plus_validation_seconds": 0.005214761000388535,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.6633333333333333,
+            "macro_f1": 0.6593756031734748,
+            "balanced_accuracy": 0.6624026696329255,
+            "fit_plus_validation_seconds": 0.005741502000091714,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.64,
+            "macro_f1": 0.6338312184773839,
+            "balanced_accuracy": 0.6388209121245829,
+            "fit_plus_validation_seconds": 0.007530333999966388,
+            "warnings": []
+          }
+        ]
+      },
+      "0.5": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 16,
+        "observed_train_fraction": 0.5002708333333333,
+        "observed_validation_fraction": 0.5083333333333333,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.85,
+            "macro_f1": 0.8494021158435219,
+            "balanced_accuracy": 0.8492769744160178,
+            "fit_plus_validation_seconds": 0.902188686000045,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8583333333333333,
+            "macro_f1": 0.8575600378170127,
+            "balanced_accuracy": 0.857563959955506,
+            "fit_plus_validation_seconds": 1.4160349519997908,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.8066666666666666,
+            "macro_f1": 0.8030380092604694,
+            "balanced_accuracy": 0.8061179087875416,
+            "fit_plus_validation_seconds": 1.1032810110000355,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.76,
+            "macro_f1": 0.7547996811165716,
+            "balanced_accuracy": 0.7583982202447164,
+            "fit_plus_validation_seconds": 0.0735430559998349,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.6983333333333334,
+            "macro_f1": 0.692413117118567,
+            "balanced_accuracy": 0.696829810901001,
+            "fit_plus_validation_seconds": 0.004636303000552289,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7233333333333334,
+            "macro_f1": 0.7153599490146133,
+            "balanced_accuracy": 0.7218020022246942,
+            "fit_plus_validation_seconds": 0.005019618000005721,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7,
+            "macro_f1": 0.6902857263658599,
+            "balanced_accuracy": 0.6982202447163515,
+            "fit_plus_validation_seconds": 0.0057101430002148845,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.675,
+            "macro_f1": 0.6609375436587754,
+            "balanced_accuracy": 0.6729143492769744,
+            "fit_plus_validation_seconds": 0.008814339000309701,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    "letter": {
+      "hetero": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 16,
+        "observed_train_fraction": 0.5411666666666667,
+        "observed_validation_fraction": 0.5463541666666667,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.4866666666666667,
+            "macro_f1": 0.4791695726073192,
+            "balanced_accuracy": 0.4834812714991743,
+            "fit_plus_validation_seconds": 2.074004473000059,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.49166666666666664,
+            "macro_f1": 0.4847987411491902,
+            "balanced_accuracy": 0.4887371750159474,
+            "fit_plus_validation_seconds": 3.4419030179997208,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.4666666666666667,
+            "macro_f1": 0.4639742179129672,
+            "balanced_accuracy": 0.4638618329666923,
+            "fit_plus_validation_seconds": 1.6819759279997015,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.355,
+            "macro_f1": 0.3478436483533595,
+            "balanced_accuracy": 0.35469643314911864,
+            "fit_plus_validation_seconds": 0.08412147800027014,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.36833333333333335,
+            "macro_f1": 0.36984699026075146,
+            "balanced_accuracy": 0.36832023262330166,
+            "fit_plus_validation_seconds": 0.005852307000168366,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.39,
+            "macro_f1": 0.39136714800679445,
+            "balanced_accuracy": 0.38890906408169845,
+            "fit_plus_validation_seconds": 0.005106038000121771,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.3883333333333333,
+            "macro_f1": 0.3886332080695716,
+            "balanced_accuracy": 0.3867391006265687,
+            "fit_plus_validation_seconds": 0.00762489499993535,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.3566666666666667,
+            "macro_f1": 0.3612852966121831,
+            "balanced_accuracy": 0.35587156236772616,
+            "fit_plus_validation_seconds": 0.009816572000090673,
+            "warnings": []
+          }
+        ]
+      },
+      "0.5": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 16,
+        "observed_train_fraction": 0.5002708333333333,
+        "observed_validation_fraction": 0.5083333333333333,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.5483333333333333,
+            "macro_f1": 0.5516837746378133,
+            "balanced_accuracy": 0.5477996619748539,
+            "fit_plus_validation_seconds": 2.200635190999492,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.5116666666666667,
+            "macro_f1": 0.5122712926994647,
+            "balanced_accuracy": 0.5111180464888905,
+            "fit_plus_validation_seconds": 3.496106601000065,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.4483333333333333,
+            "macro_f1": 0.4494027546297206,
+            "balanced_accuracy": 0.44817439593654435,
+            "fit_plus_validation_seconds": 1.6457644130005065,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.355,
+            "macro_f1": 0.3424474412852762,
+            "balanced_accuracy": 0.35366475596015245,
+            "fit_plus_validation_seconds": 0.07118650000029447,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.32,
+            "macro_f1": 0.31698834722621133,
+            "balanced_accuracy": 0.31979727433691624,
+            "fit_plus_validation_seconds": 0.00471059499977855,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.3283333333333333,
+            "macro_f1": 0.3272514955330435,
+            "balanced_accuracy": 0.32931616976374006,
+            "fit_plus_validation_seconds": 0.004596433000187972,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.365,
+            "macro_f1": 0.36947318704846166,
+            "balanced_accuracy": 0.36513744567453005,
+            "fit_plus_validation_seconds": 0.006271942000239505,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.37833333333333335,
+            "macro_f1": 0.3862151860742996,
+            "balanced_accuracy": 0.37778744060713365,
+            "fit_plus_validation_seconds": 0.008822501999929955,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    "drybean": {
+      "hetero": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 16,
+        "observed_train_fraction": 0.5411666666666667,
+        "observed_validation_fraction": 0.5463541666666667,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.855,
+            "macro_f1": 0.8564209436704464,
+            "balanced_accuracy": 0.8470289216469215,
+            "fit_plus_validation_seconds": 0.8082722649996867,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8516666666666667,
+            "macro_f1": 0.8573764624118282,
+            "balanced_accuracy": 0.8470711122942075,
+            "fit_plus_validation_seconds": 1.1900133839999398,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.8283333333333334,
+            "macro_f1": 0.8318833937828206,
+            "balanced_accuracy": 0.8228809909461697,
+            "fit_plus_validation_seconds": 0.8577956389999599,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.8016666666666666,
+            "macro_f1": 0.8074119380182865,
+            "balanced_accuracy": 0.7838751576092717,
+            "fit_plus_validation_seconds": 0.06442585499917186,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7433333333333333,
+            "macro_f1": 0.7552905121087544,
+            "balanced_accuracy": 0.750285724765067,
+            "fit_plus_validation_seconds": 0.00609328800055664,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7766666666666666,
+            "macro_f1": 0.7811055533769995,
+            "balanced_accuracy": 0.7663972655283826,
+            "fit_plus_validation_seconds": 0.006225697000445507,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7516666666666667,
+            "macro_f1": 0.7570356608764727,
+            "balanced_accuracy": 0.7344076656834491,
+            "fit_plus_validation_seconds": 0.007148842000788136,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7366666666666667,
+            "macro_f1": 0.7387093993518964,
+            "balanced_accuracy": 0.707714386244168,
+            "fit_plus_validation_seconds": 0.009257034000256681,
+            "warnings": []
+          }
+        ]
+      },
+      "0.5": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 16,
+        "observed_train_fraction": 0.5002708333333333,
+        "observed_validation_fraction": 0.5083333333333333,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8933333333333333,
+            "macro_f1": 0.8998882009701823,
+            "balanced_accuracy": 0.897114665621484,
+            "fit_plus_validation_seconds": 0.8049881440001627,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8983333333333333,
+            "macro_f1": 0.9064136349418741,
+            "balanced_accuracy": 0.9040406510398586,
+            "fit_plus_validation_seconds": 1.2073286189997816,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.8783333333333333,
+            "macro_f1": 0.886220114401327,
+            "balanced_accuracy": 0.8828851363025482,
+            "fit_plus_validation_seconds": 1.0381156899993584,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.8583333333333333,
+            "macro_f1": 0.8727259798439491,
+            "balanced_accuracy": 0.8626438059981433,
+            "fit_plus_validation_seconds": 0.05702980200021557,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.75,
+            "macro_f1": 0.7631441248665857,
+            "balanced_accuracy": 0.7505998129643882,
+            "fit_plus_validation_seconds": 0.004875222000009671,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.775,
+            "macro_f1": 0.7886759104508415,
+            "balanced_accuracy": 0.7707756168031195,
+            "fit_plus_validation_seconds": 0.004640839999410673,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7633333333333333,
+            "macro_f1": 0.7748176157298314,
+            "balanced_accuracy": 0.7507175026172603,
+            "fit_plus_validation_seconds": 0.005472917999213678,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.745,
+            "macro_f1": 0.7560670929571905,
+            "balanced_accuracy": 0.725953233912762,
+            "fit_plus_validation_seconds": 0.007025206999969669,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    "satimage": {
+      "hetero": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 36,
+        "observed_train_fraction": 0.5420555555555555,
+        "observed_validation_fraction": 0.5480092592592593,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8466666666666667,
+            "macro_f1": 0.8149155552403259,
+            "balanced_accuracy": 0.8057377501984986,
+            "fit_plus_validation_seconds": 0.7628543459995853,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.845,
+            "macro_f1": 0.8111186848140126,
+            "balanced_accuracy": 0.8014633239779977,
+            "fit_plus_validation_seconds": 1.078304840999408,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.82,
+            "macro_f1": 0.7812828866547502,
+            "balanced_accuracy": 0.7667539530250461,
+            "fit_plus_validation_seconds": 2.1107971579995137,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.77,
+            "macro_f1": 0.7007432913608963,
+            "balanced_accuracy": 0.6941515713709404,
+            "fit_plus_validation_seconds": 0.12738777499998832,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7283333333333334,
+            "macro_f1": 0.6825349651375401,
+            "balanced_accuracy": 0.6705907716912853,
+            "fit_plus_validation_seconds": 0.0054365539999707835,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7316666666666667,
+            "macro_f1": 0.675381349703636,
+            "balanced_accuracy": 0.6605521798111674,
+            "fit_plus_validation_seconds": 0.005067892000624852,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.73,
+            "macro_f1": 0.655764174428494,
+            "balanced_accuracy": 0.6407829226152777,
+            "fit_plus_validation_seconds": 0.005701643000065815,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.6966666666666667,
+            "macro_f1": 0.6176857476831485,
+            "balanced_accuracy": 0.6058841531420402,
+            "fit_plus_validation_seconds": 0.00826628799950413,
+            "warnings": []
+          }
+        ]
+      },
+      "0.5": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 36,
+        "observed_train_fraction": 0.5015925925925926,
+        "observed_validation_fraction": 0.5020833333333333,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8416666666666667,
+            "macro_f1": 0.8107052268755149,
+            "balanced_accuracy": 0.804741763765975,
+            "fit_plus_validation_seconds": 0.8557408410006246,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.845,
+            "macro_f1": 0.8150186826495299,
+            "balanced_accuracy": 0.8087345333126698,
+            "fit_plus_validation_seconds": 1.1743240209998476,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.85,
+            "macro_f1": 0.812449779468785,
+            "balanced_accuracy": 0.803039991447915,
+            "fit_plus_validation_seconds": 2.555192370000441,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.805,
+            "macro_f1": 0.7496747294217861,
+            "balanced_accuracy": 0.7446108278830215,
+            "fit_plus_validation_seconds": 0.10512425700017047,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7466666666666667,
+            "macro_f1": 0.7055689318836014,
+            "balanced_accuracy": 0.6998639251023696,
+            "fit_plus_validation_seconds": 0.009674079999967944,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7666666666666667,
+            "macro_f1": 0.72298814411864,
+            "balanced_accuracy": 0.713303359231459,
+            "fit_plus_validation_seconds": 0.007212599000013142,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.775,
+            "macro_f1": 0.7203897114762424,
+            "balanced_accuracy": 0.7146873771048385,
+            "fit_plus_validation_seconds": 0.007977335000759922,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7683333333333333,
+            "macro_f1": 0.7099570528115658,
+            "balanced_accuracy": 0.7050104833211951,
+            "fit_plus_validation_seconds": 0.008662556999297522,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    "optdigits": {
+      "hetero": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 64,
+        "observed_train_fraction": 0.541984375,
+        "observed_validation_fraction": 0.5440625,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.835,
+            "macro_f1": 0.8336981701358168,
+            "balanced_accuracy": 0.8351926461053996,
+            "fit_plus_validation_seconds": 1.3817361759993219,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8216666666666667,
+            "macro_f1": 0.8210757550294205,
+            "balanced_accuracy": 0.8217717884597574,
+            "fit_plus_validation_seconds": 2.5550761200001944,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.7133333333333334,
+            "macro_f1": 0.7137011345743819,
+            "balanced_accuracy": 0.7137760489024729,
+            "fit_plus_validation_seconds": 3.252781395999591,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.7866666666666666,
+            "macro_f1": 0.785599403139235,
+            "balanced_accuracy": 0.7872098731129017,
+            "fit_plus_validation_seconds": 0.15386416099954658,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.675,
+            "macro_f1": 0.675634921903493,
+            "balanced_accuracy": 0.6747957766046124,
+            "fit_plus_validation_seconds": 0.006210016000295582,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.71,
+            "macro_f1": 0.7142773060236063,
+            "balanced_accuracy": 0.7099416504584607,
+            "fit_plus_validation_seconds": 0.006247541999982786,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.7133333333333334,
+            "macro_f1": 0.7191245268528945,
+            "balanced_accuracy": 0.7134972677595628,
+            "fit_plus_validation_seconds": 0.007119531000171264,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.71,
+            "macro_f1": 0.7168774566959314,
+            "balanced_accuracy": 0.7099416504584607,
+            "fit_plus_validation_seconds": 0.009067061000678223,
+            "warnings": []
+          }
+        ]
+      },
+      "0.5": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 64,
+        "observed_train_fraction": 0.501046875,
+        "observed_validation_fraction": 0.5020052083333333,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8866666666666667,
+            "macro_f1": 0.8862460311280055,
+            "balanced_accuracy": 0.8869241455959991,
+            "fit_plus_validation_seconds": 1.4822421609997036,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8883333333333333,
+            "macro_f1": 0.887819489075202,
+            "balanced_accuracy": 0.8885088450495507,
+            "fit_plus_validation_seconds": 2.189656587999707,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.815,
+            "macro_f1": 0.8137035808081239,
+            "balanced_accuracy": 0.8152991571732888,
+            "fit_plus_validation_seconds": 3.8498115860002144,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.845,
+            "macro_f1": 0.8439899530494597,
+            "balanced_accuracy": 0.8453065666388812,
+            "fit_plus_validation_seconds": 0.11898517899953731,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.79,
+            "macro_f1": 0.7878681343977861,
+            "balanced_accuracy": 0.7904047420579792,
+            "fit_plus_validation_seconds": 0.006305027000053087,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.8266666666666667,
+            "macro_f1": 0.8255399526828555,
+            "balanced_accuracy": 0.8271353153653793,
+            "fit_plus_validation_seconds": 0.006429803999708383,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.8483333333333334,
+            "macro_f1": 0.8464351090247904,
+            "balanced_accuracy": 0.8488320829860146,
+            "fit_plus_validation_seconds": 0.007659287000024051,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.85,
+            "macro_f1": 0.8500989420365468,
+            "balanced_accuracy": 0.8505260720570529,
+            "fit_plus_validation_seconds": 0.010839388000022154,
+            "warnings": []
+          }
+        ]
+      }
+    },
+    "sensorless": {
+      "hetero": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 48,
+        "observed_train_fraction": 0.5400277777777778,
+        "observed_validation_fraction": 0.5517708333333333,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.7866666666666666,
+            "macro_f1": 0.7873801250367006,
+            "balanced_accuracy": 0.7867156412610957,
+            "fit_plus_validation_seconds": 2.387003711000034,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.7683333333333333,
+            "macro_f1": 0.7689811323508902,
+            "balanced_accuracy": 0.7683807774716868,
+            "fit_plus_validation_seconds": 3.595456102000753,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.7466666666666667,
+            "macro_f1": 0.7452830630097467,
+            "balanced_accuracy": 0.7466176920722376,
+            "fit_plus_validation_seconds": 2.5042273250001017,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.5116666666666667,
+            "macro_f1": 0.5103521293873735,
+            "balanced_accuracy": 0.5119681665136211,
+            "fit_plus_validation_seconds": 0.20177325700024085,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.35333333333333333,
+            "macro_f1": 0.36336824574186743,
+            "balanced_accuracy": 0.35368839914294453,
+            "fit_plus_validation_seconds": 0.0074154529993393226,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.38,
+            "macro_f1": 0.3936429515270081,
+            "balanced_accuracy": 0.38025711662075296,
+            "fit_plus_validation_seconds": 0.007598627999868768,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.38666666666666666,
+            "macro_f1": 0.3977942783337482,
+            "balanced_accuracy": 0.3868074686256504,
+            "fit_plus_validation_seconds": 0.008585608999965189,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.37833333333333335,
+            "macro_f1": 0.3898697786969682,
+            "balanced_accuracy": 0.37860422405876953,
+            "fit_plus_validation_seconds": 0.01026869399993302,
+            "warnings": []
+          }
+        ]
+      },
+      "0.5": {
+        "train_count": 3000,
+        "val_count": 600,
+        "features": 48,
+        "observed_train_fraction": 0.5010069444444445,
+        "observed_validation_fraction": 0.5031597222222223,
+        "results": [
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 15,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.8916666666666667,
+            "macro_f1": 0.8920060012290044,
+            "balanced_accuracy": 0.8917355371900826,
+            "fit_plus_validation_seconds": 2.310555217000001,
+            "warnings": []
+          },
+          {
+            "method": "HistGradientBoostingClassifier",
+            "params": {
+              "max_iter": 150,
+              "max_leaf_nodes": 31,
+              "l2_regularization": 1.0,
+              "learning_rate": 0.1,
+              "random_state": 407,
+              "early_stopping": false
+            },
+            "accuracy": 0.88,
+            "macro_f1": 0.8807386078592426,
+            "balanced_accuracy": 0.8800734618916436,
+            "fit_plus_validation_seconds": 3.5278039030008586,
+            "warnings": []
+          },
+          {
+            "method": "ExtraTreesClassifier",
+            "params": {
+              "n_estimators": 200,
+              "max_features": 1.0,
+              "random_state": 407,
+              "n_jobs": 2,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.8266666666666667,
+            "macro_f1": 0.8280710820320124,
+            "balanced_accuracy": 0.8265381083562903,
+            "fit_plus_validation_seconds": 2.919972011999562,
+            "warnings": []
+          },
+          {
+            "method": "LogisticRegression",
+            "params": {
+              "C": 1.0,
+              "max_iter": 1000,
+              "random_state": 407,
+              "preprocess": "observed-train median imputation + missing indicators"
+            },
+            "accuracy": 0.5233333333333333,
+            "macro_f1": 0.5233308227632254,
+            "balanced_accuracy": 0.5236608509335782,
+            "fit_plus_validation_seconds": 0.18843975799973123,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 3,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.2816666666666667,
+            "macro_f1": 0.2979801585966546,
+            "balanced_accuracy": 0.28191000918273645,
+            "fit_plus_validation_seconds": 0.007422154999403574,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 7,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.35205165043616443,
+            "balanced_accuracy": 0.33370064279155187,
+            "fit_plus_validation_seconds": 0.007584539000163204,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 15,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.35,
+            "macro_f1": 0.3672644700689221,
+            "balanced_accuracy": 0.35032139577594124,
+            "fit_plus_validation_seconds": 0.008574584000598406,
+            "warnings": []
+          },
+          {
+            "method": "KNeighborsClassifier",
+            "params": {
+              "n_neighbors": 31,
+              "weights": "distance",
+              "n_jobs": 2,
+              "preprocess": "observed-train mean imputation, no indicator"
+            },
+            "accuracy": 0.3333333333333333,
+            "macro_f1": 0.3459555710262454,
+            "balanced_accuracy": 0.3335475971839608,
+            "fit_plus_validation_seconds": 0.010280301999955554,
+            "warnings": []
+          }
+        ]
+      }
+    }
+  }
+}
